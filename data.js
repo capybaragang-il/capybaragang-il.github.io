@@ -1,7 +1,321 @@
 // נוצר אוטומטית ע"י הבוט (website-export.js) – לא לערוך ידנית
 window.CAPY_DATA = {
-  "updatedAt": 1796220825688,
+  "updatedAt": 1796221054209,
   "invite": "https://discord.gg/w8H8GUQJgv",
+  "apiUrl": "https://reliance-explaining-draw-preservation.trycloudflare.com",
+  "clientId": "1563896983662366722",
+  "birthdays": [
+    {
+      "name": "VIP | ƳARIƝØS🔥",
+      "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
+      "text": "30 בדצמבר",
+      "day": 30,
+      "month": 12,
+      "daysLeft": 28
+    },
+    {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "text": "17 בספטמבר",
+      "day": 17,
+      "month": 9,
+      "daysLeft": 289
+    },
+    {
+      "name": "OW | Amitos836",
+      "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
+      "text": "29 באוקטובר",
+      "day": 29,
+      "month": 10,
+      "daysLeft": 331
+    }
+  ],
+  "charts": [
+    {
+      "date": "2026-11-03",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 3
+    },
+    {
+      "date": "2026-11-04",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 3
+    },
+    {
+      "date": "2026-11-05",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 3
+    },
+    {
+      "date": "2026-11-06",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 3
+    },
+    {
+      "date": "2026-11-07",
+      "messages": 0,
+      "voice": 0,
+      "joins": 1,
+      "members": 4
+    },
+    {
+      "date": "2026-11-08",
+      "messages": 0,
+      "voice": 0,
+      "joins": 2,
+      "members": 6
+    },
+    {
+      "date": "2026-11-09",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 6
+    },
+    {
+      "date": "2026-11-10",
+      "messages": 0,
+      "voice": 0,
+      "joins": 2,
+      "members": 8
+    },
+    {
+      "date": "2026-11-11",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-12",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-13",
+      "messages": 38,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-14",
+      "messages": 7,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-15",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-16",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-17",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-18",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-19",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-20",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-21",
+      "messages": 1,
+      "voice": 18,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-22",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-23",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-24",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-25",
+      "messages": 1,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-26",
+      "messages": 14,
+      "voice": 0,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-27",
+      "messages": 17,
+      "voice": 60,
+      "joins": 0,
+      "members": 8
+    },
+    {
+      "date": "2026-11-28",
+      "messages": 6,
+      "voice": 0,
+      "joins": 1,
+      "members": 9
+    },
+    {
+      "date": "2026-11-29",
+      "messages": 87,
+      "voice": 39,
+      "joins": 3,
+      "members": 12
+    },
+    {
+      "date": "2026-11-30",
+      "messages": 47,
+      "voice": 337,
+      "joins": 1,
+      "members": 13
+    },
+    {
+      "date": "2026-12-01",
+      "messages": 16,
+      "voice": 1215,
+      "joins": 0,
+      "members": 13
+    },
+    {
+      "date": "2026-12-02",
+      "messages": 25,
+      "voice": 175,
+      "joins": 0,
+      "members": 13
+    }
+  ],
+  "application": {
+    "open": true,
+    "questions": [
+      {
+        "id": "name",
+        "label": "קצת היכרות",
+        "prompt": "איך תרצה/י שנקרא לך? אפשר לכתוב שם פרטי או כינוי."
+      },
+      {
+        "id": "age",
+        "label": "גיל",
+        "prompt": "בן/בת כמה את/ה?"
+      },
+      {
+        "id": "experience",
+        "label": "ניסיון קודם",
+        "prompt": "האם יש לך ניסיון קודם בצוות, בניהול קהילה או בעזרה לאחרים? ספר/י בקצרה."
+      },
+      {
+        "id": "availability",
+        "label": "זמינות ומחויבות",
+        "prompt": "באילו ימים ושעות בדרך כלל תהיה זמין/ה?"
+      },
+      {
+        "id": "server_time",
+        "label": "היכרות עם השרת",
+        "prompt": "כמה זמן את/ה בשרת, ומה את/ה הכי אוהב/ת בקהילה שלנו?"
+      },
+      {
+        "id": "member_help",
+        "label": "תרחיש: בקשת עזרה",
+        "prompt": "חבר פונה אליך עם בעיה ואת/ה לא יודע/ת מיד את התשובה. מה תעשה/י?"
+      },
+      {
+        "id": "conflict",
+        "label": "תרחיש: ויכוח",
+        "prompt": "שני חברים מתווכחים ומתחילים להעליב זה את זה. איך תפעל/י?"
+      },
+      {
+        "id": "rule_break",
+        "label": "תרחיש: חבר מפר חוק",
+        "prompt": "מה תעשה/י אם תראה/י חבר קרוב שלך מפר את חוקי השרת?"
+      },
+      {
+        "id": "repeat_offender",
+        "label": "תרחיש: הפרה חוזרת",
+        "prompt": "משתמש ממשיך להפר את אותו חוק אחרי שקיבל אזהרה. איך תגיב/י ומה תתעד/י?"
+      },
+      {
+        "id": "disagreement",
+        "label": "תרחיש: אי-הסכמה עם הצוות",
+        "prompt": "אם אינך מסכים/ה עם החלטה של איש צוות אחר, איך תטפל/י בזה?"
+      },
+      {
+        "id": "two_factor",
+        "label": "אימות דו־שלבי (2FA)",
+        "prompt": "האם הפעלת אימות דו־שלבי (2FA) בחשבון Discord שלך? מומלץ לצרף צילום מסך או הוכחה שהאימות פעיל. אין לשלוח סיסמה, קוד אימות או קודי גיבוי. בלי 2FA פעיל לא תוכלו להתקבל לצוות."
+      },
+      {
+        "id": "why_you",
+        "label": "למה דווקא את/ה?",
+        "prompt": "למה לדעתך כדאי לנו לבחור בך לצוות, ומה הדבר הראשון שתרצה/י לתרום או לשפר בקהילה?"
+      }
+    ],
+    "terms": [
+      "נדרשות מחויבות, זמינות ורצינות; אם לא ניתן להיות פעילים, מעדכנים את הצוות.",
+      "מתייחסים לכל חבר בכבוד, פועלים בסבלנות וללא אפליה או ניצול סמכויות.",
+      "פועלים לפי חוקי השרת והנחיות הצוות, ומתעדים או מדווחים על אירועים לצוות.",
+      "שומרים על פרטיות החברים ועל סודיות שיחות הצוות; לא משתפים מידע פנימי.",
+      "לא משתמשים בהרשאות צוות לטובת חברים, נקמה או רווח אישי.",
+      "חובה להפעיל אימות דו־שלבי (2FA) בחשבון הדיסקורד.",
+      "חובה לענות ברצינות ובכנות. טרולינג או שקר בבקשה יגררו timeout ליום אחד."
+    ]
+  },
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
