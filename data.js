@@ -131,7 +131,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796239699405,
+  "updatedAt": 1796240298736,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://organ-going-friday-novels.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -375,7 +375,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-02",
-      "messages": 43,
+      "messages": 44,
       "voice": 175,
       "joins": 1,
       "members": 14
@@ -468,7 +468,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 25,
     "giveaways": 10,
-    "totalXp": 18153
+    "totalXp": 18156
   },
   "leaderboard": [
     {
@@ -510,10 +510,10 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 2977,
+      "xp": 2980,
       "level": 5,
-      "progress": 0.636,
-      "toNext": 273,
+      "progress": 0.64,
+      "toNext": 270,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
