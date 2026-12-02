@@ -587,14 +587,14 @@
 <div class="chat" id="chat" role="dialog" aria-label="צ'אט">
   <div class="chat-top">
     <span style="font-size:28px">🦫</span>
-    <div><div class="t">קפיברה מגניבה</div><div class="s" id="chat-sub">העוזר של השרת • AI</div></div>
+    <div><div class="t">קפיברה מגניבה</div><div class="s" id="chat-sub">העוזר של השרת</div></div>
     <button class="x" type="button" id="chat-close" aria-label="סגירה">×</button>
   </div>
   <div class="chat-log" id="chat-log"></div>
   <div class="chips2" id="chat-chips">
     <button type="button">כמה XP יש לי?</button>
     <button type="button">איך עולים רמה מהר?</button>
-    <button type="button">מה זה הדרופים?</button>
+    <button type="button">איך מצטרפים לצוות?</button>
     <button type="button">למי יש יום הולדת בקרוב?</button>
   </div>
   <form class="chat-in" id="chat-form">
@@ -1019,7 +1019,7 @@ function renderSite() {
         el('p', { text: 'היי! אני קפיברה מגניבה, העוזר של השרת. כדי לדבר איתי צריך להתחבר עם דיסקורד.' }),
         (() => { const b = el('button', { class: 'btn', type: 'button', text: 'התחברות עם דיסקורד' }); b.addEventListener('click', login); return b; })()));
     } else if (!chatHistory.length) {
-      log.replaceChildren(el('div', { class: 'bubble bot', text: `היי ${profile.name}! 👋 אני קפיברה מגניבה. אפשר לשאול אותי כל דבר על השרת, לבדוק את ה־XP שלך, לשמור יום הולדת או לשלוח הצעה.` }));
+      log.replaceChildren(el('div', { class: 'bubble bot', text: `היי ${profile.name}! 👋 אני קפיברה מגניבה. אפשר לשאול אותי על השרת, לבדוק את ה־XP שלך או לשמור יום הולדת (למשל: "תשמור יום הולדת 14/3").` }));
     }
   }
   async function sendChat(text) {
@@ -1039,8 +1039,12 @@ function renderSite() {
     if (res?.ok) {
       chatHistory.push({ role: 'assistant', content: res.reply });
       wait.className = 'bubble bot';
-      wait.textContent = res.reply;
-      if (typeof res.remaining === 'number') $('chat-sub').textContent = `העוזר של השרת • AI • נשארו ${res.remaining} הודעות היום`;
+      // **מודגש** ו־`קוד` – בלי HTML מהשרת (הכול נכנס כטקסט)
+      wait.replaceChildren(...res.reply.split(/(\*\*[^*]+\*\*|`[^`]+`)/).filter(Boolean).map((part) =>
+        part.startsWith('**') ? el('b', { text: part.slice(2, -2) })
+          : part.startsWith('`') ? el('code', { text: part.slice(1, -1), style: 'background:var(--card);padding:1px 5px;border-radius:5px' })
+          : document.createTextNode(part)));
+      if (typeof res.remaining === 'number') $('chat-sub').textContent = `העוזר של השרת • נשארו ${res.remaining} הודעות היום`;
       if (/יום הולדת|XP|הצעה/.test(text)) refreshProfile();
     } else {
       chatHistory.pop();
