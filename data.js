@@ -108,7 +108,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796228722022,
+  "updatedAt": 1796229322295,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://ebook-guided-floating-exercise.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -344,7 +344,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-02",
-      "messages": 26,
+      "messages": 27,
       "voice": 175,
       "joins": 0,
       "members": 13
@@ -437,7 +437,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 25,
     "giveaways": 10,
-    "totalXp": 18053
+    "totalXp": 18105
   },
   "leaderboard": [
     {
@@ -479,10 +479,10 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 2919,
+      "xp": 2971,
       "level": 5,
-      "progress": 0.5586666666666666,
-      "toNext": 331,
+      "progress": 0.628,
+      "toNext": 279,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
