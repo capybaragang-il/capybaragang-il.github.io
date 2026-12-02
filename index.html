@@ -309,6 +309,49 @@
   .chat-in button { width: 46px; border-radius: 12px; border: 0; background: var(--orange); cursor: pointer; font-size: 18px; }
   .chat-gate { padding: 30px 22px; text-align: center; color: var(--muted); }
 
+  /* ---------- staff zone ---------- */
+  #staff-zone { background: linear-gradient(180deg, #1d1526, #17121c); border-block: 1px solid #3b2d4a; }
+  #staff-zone .kicker { color: #c9a3ff; }
+  .stabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; justify-content: center; }
+  .stabs button { font: inherit; font-size: 14.5px; font-weight: 700; padding: 9px 15px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--muted); cursor: pointer; }
+  .stabs button:hover { color: var(--text); }
+  .stabs button.on { background: #6d4bd1; border-color: #6d4bd1; color: #fff; }
+  .sbody { min-height: 220px; }
+  .sbody h4 { margin: 0 0 10px; font-size: 18px; }
+  .srow { display: flex; align-items: center; gap: 12px; padding: 12px 4px; border-bottom: 1px solid var(--line); }
+  .srow:last-child { border-bottom: 0; }
+  .srow img { width: 40px; height: 40px; border-radius: 50%; flex: none; background: var(--card-2); }
+  .srow .grow { flex: 1; min-width: 0; }
+  .srow .t1 { font-weight: 700; }
+  .srow .t2 { font-size: 13px; color: var(--dim); }
+  .pill { display: inline-block; font-size: 12.5px; font-weight: 700; padding: 2px 10px; border-radius: 99px; background: var(--card-2); color: var(--muted); white-space: nowrap; }
+  .pill.ok { background: rgba(124, 197, 107, .18); color: var(--green); }
+  .pill.bad { background: rgba(255, 107, 91, .16); color: #ff8a7a; }
+  .pill.warn { background: rgba(245, 160, 67, .18); color: var(--orange-2); }
+  .meter { margin: 14px 0; }
+  .meter .lbl { display: flex; justify-content: space-between; font-size: 15px; margin-bottom: 6px; }
+  .meter .track { height: 12px; border-radius: 99px; background: var(--card-2); overflow: hidden; }
+  .meter .track i { display: block; height: 100%; border-radius: inherit; }
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin: 12px 0; }
+  .card-grid div { background: var(--card-2); border-radius: 12px; padding: 10px 12px; }
+  .card-grid b { display: block; font-size: 18px; unicode-bidi: plaintext; }
+  .card-grid span { font-size: 12.5px; color: var(--dim); }
+  .note { background: var(--card-2); border-radius: 12px; padding: 10px 14px; margin-top: 8px; font-size: 14.5px; white-space: pre-wrap; }
+  .note .by { font-size: 12px; color: var(--dim); display: flex; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
+  .linkbtn { background: none; border: 0; color: #ff8a7a; font: inherit; font-size: 12px; cursor: pointer; padding: 0; }
+  .app { border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; margin-bottom: 12px; background: var(--card-2); }
+  .app details { margin: 10px 0; }
+  .app summary { cursor: pointer; color: var(--muted); font-size: 14px; }
+  .app .qa { margin: 8px 0; font-size: 14px; }
+  .app .qa b { display: block; color: var(--orange-2); font-size: 13px; }
+  .app .acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+  .app .acts select { width: auto; min-width: 180px; }
+  .btn.red { background: #d9483b; box-shadow: none; }
+  .btn.red:hover { background: #e85d50; }
+  .tpl { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin-bottom: 10px; }
+  .tpl .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .tpl p { margin: 0; color: var(--muted); white-space: pre-wrap; font-size: 14.5px; }
+
   /* ---------- pet ---------- */
   .pet-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 18px; }
   .pet-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
@@ -571,19 +614,21 @@
     <div class="head">
       <div class="kicker">אזור הצוות 🔒</div>
       <h2>כלים לצוות</h2>
-      <p>רק אנשי צוות רואים את החלק הזה.</p>
+      <p>רק אנשי צוות רואים את החלק הזה. חלק מהכלים רק להנהלה.</p>
     </div>
-    <div class="grid" style="grid-template-columns:1fr">
-      <div class="panel">
-        <h3>🔍 בדיקת XP של חבר</h3>
-        <form id="lookup-form" style="display:flex;gap:10px">
-          <input class="in" id="lookup-q" placeholder="שם או שם משתמש של החבר" minlength="2" required>
-          <button class="btn orange" type="submit" style="margin:0;width:auto;white-space:nowrap">בדיקה</button>
-        </form>
-        <div class="msg" id="lookup-msg"></div>
-        <div id="lookup-results" class="grid" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px"></div>
-      </div>
+    <div class="stabs" id="stabs">
+      <button type="button" data-st="me">📊 הפעילות שלי</button>
+      <button type="button" data-st="team">👥 כל הצוות</button>
+      <button type="button" data-st="users">🔍 משתמשים</button>
+      <button type="button" data-st="apps">📨 בקשות לצוות</button>
+      <button type="button" data-st="sugs">💡 הצעות</button>
+      <button type="button" data-st="tickets">🎫 טיקטים</button>
+      <button type="button" data-st="breaks">🏖️ הפסקות</button>
+      <button type="button" data-st="docs">📚 נהלים</button>
+      <button type="button" data-st="tpl">📝 תבניות</button>
+      <button type="button" data-st="say" data-mgr hidden>📢 הודעה בשם הבוט</button>
     </div>
+    <div class="panel sbody" id="sbody"></div>
   </div>
 </section>
 
@@ -1062,6 +1107,7 @@ function renderSite() {
     $('me-xp-box').hidden = !profile.isStaff;
     $('me-basic-box').hidden = profile.isStaff;
     $('staff-zone').hidden = !profile.isStaff;
+    if (profile.isStaff) setupStaffZone();
     $('me-days').textContent = fmt(profile.daysInServer);
     $('me-joined').textContent = new Date(profile.joinedAt).toLocaleDateString('he-IL', { timeZone: 'Asia/Jerusalem' });
     if (profile.isStaff) {
@@ -1112,24 +1158,6 @@ function renderSite() {
       btn.disabled = false;
       setMsg($('sug-msg'), res?.message || 'השירות לא זמין כרגע.', res?.ok);
       if (res?.ok) { $('sug-title').value = ''; $('sug-desc').value = ''; }
-    });
-    $('lookup-form').addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const btn = e.submitter; btn.disabled = true;
-      const res = await api(`/api/lookup?q=${encodeURIComponent($('lookup-q').value)}`).catch(() => null);
-      btn.disabled = false;
-      const box = $('lookup-results');
-      box.replaceChildren();
-      if (!res?.ok) { setMsg($('lookup-msg'), res?.message || 'השירות לא זמין כרגע.', false); return; }
-      setMsg($('lookup-msg'), res.results.length ? '' : 'לא נמצא חבר בשם הזה.', false);
-      for (const r of res.results) {
-        const img = el('img', { alt: '', src: r.avatar, style: 'width:42px;height:42px;border-radius:50%' });
-        img.onerror = () => { img.style.visibility = 'hidden'; };
-        box.append(el('div', { class: 'member' }, img,
-          el('div', {}, el('div', { class: 'name', text: r.name }),
-            el('div', { class: 'role', style: 'color:var(--muted)', text: `רמה ${r.level} • ${fmt(r.xp)} XP${r.rank ? ` • מקום ${r.rank}` : ''}` }),
-            el('div', { style: 'font-size:12px;color:var(--dim)', text: `@${r.username} • ${fmt(r.daysInServer)} ימים בשרת` }))));
-      }
     });
     document.querySelectorAll('[data-login]').forEach((b) => b.addEventListener('click', login));
     $('nav-login').addEventListener('click', login);
@@ -1255,6 +1283,287 @@ function renderSite() {
     chart($('chart-members'), { title: 'חברים בשרת', unit: 'חברים', key: 'members', points: pts, kind: 'line', total: pts.at(-1).members });
     chart($('chart-messages'), { title: 'הודעות ביום', unit: 'הודעות ב־30 יום', key: 'messages', points: pts, kind: 'bar', total: sum('messages') });
     chart($('chart-voice'), { title: 'דקות בקול ביום', unit: 'דקות ב־30 יום', key: 'voice', points: pts, kind: 'bar', total: sum('voice') });
+  }
+
+  // ---------- אזור הצוות ----------
+  let staffReady = false;
+  let staffIsManager = false;
+  let staffTab = 'me';
+  const ago2 = (ts) => {
+    const m = Math.round((Date.now() - ts) / 60000);
+    if (m < 60) return `לפני ${Math.max(1, m)} דק'`;
+    const h = Math.round(m / 60);
+    return h < 24 ? `לפני ${h} שע'` : `לפני ${Math.round(h / 24)} ימים`;
+  };
+  const dateIL = (ts) => new Date(ts).toLocaleDateString('he-IL', { timeZone: 'Asia/Jerusalem' });
+  const img = (src) => { const i = el('img', { alt: '', loading: 'lazy', src: src || '' }); i.onerror = () => { i.style.visibility = 'hidden'; }; return i; };
+  const button = (text, cls, onClick) => { const b = el('button', { class: `btn small ${cls || ''}`, type: 'button', text }); b.addEventListener('click', onClick); return b; };
+  const meter = (label, have, need) => {
+    const pct = need ? Math.min(100, Math.round((have / need) * 100)) : 100;
+    return el('div', { class: 'meter' },
+      el('div', { class: 'lbl' }, el('span', { text: label }), el('b', { text: `${fmt(have)} / ${fmt(need)}` })),
+      el('div', { class: 'track' }, el('i', { style: `width:${pct}%;background:${pct >= 100 ? 'var(--green)' : pct >= 50 ? 'var(--orange)' : '#ff6b5b'}` })));
+  };
+  // מרנדר טקסט ארוך בסגנון דיסקורד (נהלים)
+  function docBlock(text, q) {
+    const box = el('div', { class: 'rules-body' });
+    for (const line of text.split('\n')) {
+      const t = line.trim();
+      if (!t) continue;
+      const node = /^#{1,3}\s/.test(t) ? el('h4') : /^-#\s/.test(t) ? el('p', { class: 'small' }) : /^>\s?/.test(t) ? el('p', { class: 'quote' }) : el('p');
+      inline(node, t.replace(/^(#{1,3}|-#|>)\s?/, ''), q);
+      box.append(node);
+    }
+    return box;
+  }
+  async function sget(path) { return api(`/api/staff${path}`).catch(() => null); }
+  async function ssend(path, method, body) { return api(`/api/staff${path}`, { method, body }).catch(() => null); }
+
+  const STAFF_TABS = {
+    async me(body) {
+      const r = await sget('/me');
+      if (!r?.ok) throw new Error(r?.message);
+      const a = r.activity;
+      body.append(el('h4', { text: '📊 הפעילות שלי בשבועיים האלה' }),
+        el('p', { style: 'margin:0;color:var(--dim);font-size:14px', text: `מ־${dateIL(a.start)} • הדוח נשלח ב־${dateIL(a.end)}` }));
+      if (a.exempt) { body.append(el('p', { class: 'note', text: '👑 אתה בהנהלה, ולכן פטור מחובות הפעילות.' })); return; }
+      body.append(el('p', { style: 'margin:10px 0 0', text: `הדרגה שלך: ${a.rank}` }), meter('💬 הודעות', a.messages, a.needMessages), meter('🎙️ דקות בקול', a.voice, a.needVoice));
+      const ok = a.messages >= a.needMessages && a.voice >= a.needVoice;
+      body.append(el('span', { class: `pill ${ok ? 'ok' : 'warn'}`, text: ok ? '✅ עומד בחובות' : `⏳ חסר עוד ${fmt(Math.max(0, a.needMessages - a.messages))} הודעות ו־${fmt(Math.max(0, a.needVoice - a.voice))} דקות` }));
+    },
+    async team(body) {
+      const r = await sget('/team');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: `👥 חובות הצוות • ${r.rows.filter((x) => x.passed).length}/${r.rows.length} עומדים` }),
+        el('p', { style: 'margin:0 0 6px;color:var(--dim);font-size:14px', text: `מ־${dateIL(r.start)} עד ${dateIL(r.end)} • ההנהלה פטורה` }));
+      if (!r.rows.length) body.append(el('div', { class: 'empty', text: 'אין אנשי צוות עם חובות.' }));
+      for (const x of r.rows) {
+        body.append(el('div', { class: 'srow' }, img(x.avatar),
+          el('div', { class: 'grow' }, el('div', { class: 't1', text: x.name }), el('div', { class: 't2', text: `${x.rank} • 💬 ${fmt(x.messages)}/${x.needMessages} • 🎙️ ${fmt(x.voice)}/${x.needVoice}` })),
+          el('span', { class: `pill ${x.passed ? 'ok' : (x.messages / x.needMessages + x.voice / x.needVoice) / 2 < 0.4 ? 'bad' : 'warn'}`, text: x.passed ? '✅ עומד' : (x.messages / x.needMessages + x.voice / x.needVoice) / 2 < 0.4 ? '🔴 בסיכון' : '⏳ בדרך' })));
+      }
+    },
+    async users(body) {
+      const form = el('form', { style: 'display:flex;gap:10px' });
+      const input = el('input', { class: 'in', placeholder: 'שם, שם משתמש או ID', minlength: '2', required: '' });
+      form.append(input, el('button', { class: 'btn small orange', type: 'submit', text: 'חיפוש', style: 'margin:0' }));
+      const results = el('div');
+      body.append(el('h4', { text: '🔍 כרטיס משתמש' }), form, results);
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const r = await sget(`/users?q=${encodeURIComponent(input.value)}`);
+        results.replaceChildren();
+        if (!r?.results?.length) { results.append(el('div', { class: 'empty', text: 'לא נמצא.' })); return; }
+        if (r.results.length === 1) { showCard(results, r.results[0].id); return; }
+        for (const u of r.results) {
+          const row = el('div', { class: 'srow', style: 'cursor:pointer' }, img(u.avatar), el('div', { class: 'grow' }, el('div', { class: 't1', text: u.name }), el('div', { class: 't2', text: `@${u.username}` })));
+          row.addEventListener('click', () => showCard(results, u.id));
+          results.append(row);
+        }
+      });
+    },
+    async apps(body) {
+      const r = await sget('/applications');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: `📨 בקשות פתוחות לצוות (${r.list.length})` }));
+      if (!r.list.length) body.append(el('div', { class: 'empty', text: 'אין בקשות פתוחות 🎉' }));
+      const statusText = { pending_claim: 'מחכה שאיש צוות ייקח', in_progress: 'עונה על השאלות בטיקט', pending_review: 'מחכה להחלטה' };
+      for (const a of r.list) {
+        const card = el('div', { class: 'app' },
+          el('div', { class: 'srow', style: 'padding:0;border:0' }, img(a.applicant.avatar),
+            el('div', { class: 'grow' }, el('div', { class: 't1', text: a.applicant.name }), el('div', { class: 't2', text: `${ago2(a.createdAt)} • ${a.source === 'website' ? 'מהאתר' : 'מדיסקורד'}` })),
+            el('span', { class: `pill ${a.status === 'pending_review' ? 'warn' : ''}`, text: statusText[a.status] || a.status })));
+        const det = el('details', {}, el('summary', { text: 'התשובות' }));
+        for (const qa of a.answers) det.append(el('div', { class: 'qa' }, el('b', { text: qa.label }), el('span', { text: qa.text || '—' })));
+        card.append(det);
+        if (a.status === 'pending_review' && !a.mine) {
+          const sel = el('select', { class: 'in' }, el('option', { value: '', text: 'בחרו רול לקבלה...' }));
+          for (const role of r.roles) sel.append(el('option', { value: role.id, text: role.name }));
+          const msg = el('div', { class: 'msg' });
+          const act = async (decision) => {
+            if (decision === 'accept' && !sel.value) { setMsg(msg, 'צריך לבחור רול.', false); return; }
+            if (!confirm(decision === 'accept' ? 'לקבל את הבקשה ולתת את הרול?' : 'לדחות את הבקשה?')) return;
+            setMsg(msg, 'מטפל...', true);
+            const res = await ssend('/applications', 'POST', { channelId: a.channelId, decision, roleId: sel.value });
+            setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+            if (res?.ok) setTimeout(() => openStaffTab('apps'), 1500);
+          };
+          card.append(el('div', { class: 'acts' }, sel, button('✅ קבלה', 'green', () => act('accept')), button('❌ דחייה', 'red', () => act('reject'))), msg);
+        } else if (a.mine) card.append(el('p', { class: 't2', style: 'margin:6px 0 0;color:var(--dim)', text: 'זו הבקשה שלך, אי אפשר לבדוק אותה.' }));
+        body.append(card);
+      }
+    },
+    async sugs(body) {
+      const r = await sget('/suggestions');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: '💡 הצעות מהממברים • לפי הכי אהובות' }));
+      if (!r.list.length) body.append(el('div', { class: 'empty', text: 'עוד אין הצעות.' }));
+      for (const s of r.list) {
+        const a = el('a', { href: s.url, target: '_blank', rel: 'noopener', class: 'pill', text: 'לדיסקורד ↗' });
+        body.append(el('div', { class: 'srow', style: 'align-items:flex-start' },
+          el('div', { style: 'text-align:center;min-width:54px' }, el('b', { style: 'display:block;font-size:20px;unicode-bidi:plaintext', text: `${s.balance > 0 ? '+' : ''}${s.balance}` }), el('span', { class: 't2', text: `👍${s.likes} 👎${s.dislikes}` })),
+          el('div', { class: 'grow' }, el('div', { class: 't1', text: s.title }), el('div', { style: 'font-size:14px;color:var(--muted);white-space:pre-wrap', text: s.description }), el('div', { class: 't2', text: `${s.author} • ${ago2(s.createdAt)}` })), a));
+      }
+    },
+    async tickets(body) {
+      const r = await sget('/tickets');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: `🎫 טיקטים פתוחים (${r.list.length})` }));
+      if (!r.list.length) body.append(el('div', { class: 'empty', text: 'אין טיקטים פתוחים 🎉' }));
+      for (const t of r.list) {
+        const waiting = !t.lastByStaff;
+        body.append(el('div', { class: 'srow' },
+          el('div', { class: 'grow' }, el('div', { class: 't1', text: `#${t.name}` }), el('div', { class: 't2', text: `נפתח ע"י ${t.opener || '?'} ${ago2(t.createdAt)} • הודעה אחרונה ${ago2(t.lastAt)}` })),
+          el('span', { class: `pill ${t.claimedBy ? 'ok' : 'bad'}`, text: t.claimedBy ? `בטיפול: ${t.claimedBy}` : 'לא נלקח' }),
+          waiting && Date.now() - t.lastAt > 30 * 60000 ? el('span', { class: 'pill warn', text: '⏰ מחכה לתשובה' }) : null,
+          el('a', { href: t.url, target: '_blank', rel: 'noopener', class: 'pill', text: 'פתיחה ↗' })));
+      }
+    },
+    async breaks(body) {
+      const r = await sget('/breaks');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: '🏖️ דיווחי הפסקה (30 הימים האחרונים)' }));
+      if (!r.list.length) body.append(el('div', { class: 'empty', text: 'אף אחד לא בהפסקה.' }));
+      for (const b of r.list) {
+        body.append(el('div', { class: 'srow', style: 'align-items:flex-start' }, img(b.avatar),
+          el('div', { class: 'grow' }, el('div', { class: 't1', text: b.name }), el('div', { style: 'font-size:14px;color:var(--muted);white-space:pre-wrap', text: b.text }), el('div', { class: 't2', text: ago2(b.at) }))));
+      }
+    },
+    async docs(body) {
+      const r = await sget('/docs');
+      if (!r?.ok) throw new Error(r?.message);
+      const input = el('input', { class: 'in', type: 'search', placeholder: '🔍 חיפוש בנהלים...' });
+      const out = el('div');
+      const draw = () => {
+        const q = input.value.trim().toLowerCase();
+        out.replaceChildren();
+        for (const [title, blocks] of [['📜 תקנון הצוות', r.rules], ['🎓 מדריך הצוות', r.info]]) {
+          const parts = blocks.flatMap((b) => b.split(/\n\s*\n/)).filter((p) => !q || p.toLowerCase().includes(q));
+          if (!parts.length) continue;
+          out.append(el('h4', { style: 'margin-top:18px', text: title }));
+          for (const p of parts) out.append(docBlock(p, q), el('hr', { style: 'border:0;border-top:1px solid var(--line);margin:10px 0' }));
+        }
+        if (!out.children.length) out.append(el('div', { class: 'empty', text: 'לא נמצא.' }));
+      };
+      input.addEventListener('input', draw);
+      body.append(input, out);
+      draw();
+    },
+    async tpl(body) {
+      const r = await sget('/templates');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: '📝 תבניות תשובה • לוחצים "העתקה" ומדביקים בטיקט' }));
+      for (const t of r.list) {
+        const copy = button('📋 העתקה', 'ghost', async () => {
+          try { await navigator.clipboard.writeText(t.text); copy.textContent = '✔️ הועתק'; } catch { prompt('העתיקו:', t.text); }
+          setTimeout(() => { copy.textContent = '📋 העתקה'; }, 1500);
+        });
+        const top = el('div', { class: 'top' }, el('b', { text: t.title }), el('div', { style: 'display:flex;gap:6px' }, copy,
+          staffIsManager ? button('🗑️', 'ghost', async () => { if (!confirm('למחוק את התבנית?')) return; await ssend(`/templates?id=${encodeURIComponent(t.id)}`, 'DELETE'); openStaffTab('tpl'); }) : null));
+        body.append(el('div', { class: 'tpl' }, top, el('p', { text: t.text })));
+      }
+      if (staffIsManager) {
+        const title = el('input', { class: 'in', placeholder: 'כותרת', maxlength: '60', required: '' });
+        const text = el('textarea', { class: 'in', placeholder: 'הטקסט של התבנית', maxlength: '1500', required: '' });
+        const msg = el('div', { class: 'msg' });
+        const form = el('form', { style: 'margin-top:16px' }, el('h4', { text: '➕ תבנית חדשה (הנהלה)' }), title, el('div', { style: 'height:8px' }), text, el('button', { class: 'btn small orange', type: 'submit', text: 'הוספה', style: 'margin-top:10px' }), msg);
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const res = await ssend('/templates', 'POST', { title: title.value, text: text.value });
+          setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+          if (res?.ok) openStaffTab('tpl');
+        });
+        body.append(form);
+      }
+    },
+    async say(body) {
+      const r = await sget('/channels');
+      if (!r?.ok) throw new Error(r?.message);
+      const sel = el('select', { class: 'in', required: '' }, el('option', { value: '', text: 'בחרו חדר...' }));
+      let lastCat = null;
+      let group = sel;
+      for (const c of r.list) {
+        if (c.category !== lastCat) { group = el('optgroup', { label: c.category || 'בלי קטגוריה' }); sel.append(group); lastCat = c.category; }
+        group.append(el('option', { value: c.id, text: `#${c.name}` }));
+      }
+      const text = el('textarea', { class: 'in', maxlength: '2000', required: '', placeholder: 'מה הבוט יכתוב? (אפשר עיצוב של דיסקורד: **מודגש**, # כותרת...)', style: 'min-height:140px' });
+      const msg = el('div', { class: 'msg' });
+      const form = el('form', {}, el('h4', { text: '📢 הודעה בשם הבוט (הנהלה בלבד)' }),
+        el('p', { style: 'margin:0 0 10px;color:var(--dim);font-size:14px', text: 'ההודעה נשלחת בלי תיוגים (@everyone לא יתייג), ונרשמת בלוג message-log.' }),
+        sel, el('div', { style: 'height:8px' }), text, el('button', { class: 'btn small orange', type: 'submit', text: 'שליחה', style: 'margin-top:10px' }), msg);
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (!confirm('לשלוח את ההודעה בשם הבוט?')) return;
+        const res = await ssend('/say', 'POST', { channelId: sel.value, content: text.value });
+        setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+        if (res?.ok) text.value = '';
+      });
+      body.append(form);
+    },
+  };
+
+  async function showCard(container, id) {
+    container.replaceChildren(el('div', { class: 'empty', text: 'טוען...' }));
+    const r = await sget(`/user?id=${encodeURIComponent(id)}`);
+    container.replaceChildren();
+    if (!r?.ok) { container.append(el('div', { class: 'empty', text: r?.message || 'שגיאה.' })); return; }
+    const c = r.card;
+    container.append(el('div', { class: 'srow', style: 'border:0;margin-top:10px' }, img(c.avatar),
+      el('div', { class: 'grow' }, el('div', { class: 't1', style: 'font-size:18px', text: c.name }), el('div', { class: 't2', text: `@${c.username} • ID ${c.id}` })),
+      c.timeoutUntil ? el('span', { class: 'pill bad', text: `🔇 בטיימאאוט עד ${new Date(c.timeoutUntil).toLocaleString('he-IL', { timeZone: 'Asia/Jerusalem' })}` }) : null,
+      c.openApplication ? el('span', { class: 'pill warn', text: '📨 יש בקשה פתוחה לצוות' }) : null));
+    const tiles = [
+      [`${c.level}`, 'רמה'], [fmt(c.xp), `XP${c.rank ? ` • מקום ${c.rank}` : ''}`], [fmt(c.daysInServer), `ימים בשרת (מ־${dateIL(c.joinedAt)})`],
+      [dateIL(c.createdAt), 'החשבון נוצר'], [fmt(c.messages), 'הודעות'], [fmt(c.voice), 'דקות בקול'],
+      [fmt(c.invites.total), `הזמנות (${c.invites.left} עזבו)`], [fmt(c.dropsWon), 'דרופים שניצח'], [fmt(c.giveawaysWon), 'הגרלות שניצח'],
+      [c.arcade ? `${c.arcade.win}/${c.arcade.win + c.arcade.lose + c.arcade.draw}` : '—', 'ניצחונות בארקייד'], [c.birthday?.text || '—', 'יום הולדת'],
+    ];
+    container.append(el('div', { class: 'card-grid' }, ...tiles.map(([v, l]) => el('div', {}, el('b', { text: v }), el('span', { text: l })))));
+    container.append(el('div', { style: 'display:flex;flex-wrap:wrap;gap:6px' }, ...c.roles.map((role) => el('span', { class: 'pill', style: role.color ? `color:${role.color}` : '', text: role.name }))));
+    // הערות צוות
+    const notes = el('div');
+    const text = el('textarea', { class: 'in', placeholder: 'הערה פנימית לצוות על המשתמש (רק הצוות רואה)', maxlength: '500', style: 'min-height:70px' });
+    const msg = el('div', { class: 'msg' });
+    const add = el('form', {}, text, el('button', { class: 'btn small orange', type: 'submit', text: 'הוספת הערה', style: 'margin-top:8px' }), msg);
+    add.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const res = await ssend('/note', 'POST', { userId: c.id, text: text.value });
+      setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+      if (res?.ok) showCard(container, c.id);
+    });
+    for (const n of c.notes) {
+      const del = el('button', { class: 'linkbtn', type: 'button', text: 'מחיקה' });
+      del.addEventListener('click', async () => {
+        if (!confirm('למחוק את ההערה?')) return;
+        const res = await ssend(`/note?userId=${c.id}&id=${encodeURIComponent(n.id)}`, 'DELETE');
+        if (res?.ok) showCard(container, c.id); else alert(res?.message || 'שגיאה');
+      });
+      notes.append(el('div', { class: 'note' }, el('div', { class: 'by' }, el('span', { text: `${n.authorName} • ${ago2(n.at)}` }), del), document.createTextNode(n.text)));
+    }
+    container.append(el('h4', { style: 'margin-top:18px', text: `🗒️ הערות צוות (${c.notes.length})` }), notes, el('div', { style: 'height:10px' }), add);
+  }
+
+  async function openStaffTab(name) {
+    staffTab = name;
+    document.querySelectorAll('#stabs [data-st]').forEach((b) => b.classList.toggle('on', b.dataset.st === name));
+    const body = $('sbody');
+    body.replaceChildren(el('div', { class: 'empty', text: 'טוען...' }));
+    const box = el('div');
+    try {
+      await STAFF_TABS[name](box);
+      body.replaceChildren(box);
+    } catch (e) {
+      body.replaceChildren(el('div', { class: 'empty', text: e?.message || 'השירות לא זמין כרגע.' }));
+    }
+  }
+  async function setupStaffZone() {
+    if (staffReady || !profile?.isStaff) return;
+    staffReady = true;
+    document.querySelectorAll('#stabs [data-st]').forEach((b) => b.addEventListener('click', () => openStaffTab(b.dataset.st)));
+    const r = await sget('/me');
+    staffIsManager = Boolean(r?.isManager);
+    document.querySelectorAll('#stabs [data-mgr]').forEach((b) => { b.hidden = !staffIsManager; });
+    openStaffTab('me');
   }
 
   // ---------- הקפיברה שלי ----------
