@@ -1,8 +1,8 @@
 // נוצר אוטומטית ע"י הבוט (website-export.js) – לא לערוך ידנית
 window.CAPY_DATA = {
-  "updatedAt": 1796221964406,
+  "updatedAt": 1796221987489,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": null,
+  "apiUrl": "https://picking-largely-selected-hospital.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
