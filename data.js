@@ -108,9 +108,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796226554862,
+  "updatedAt": 1796226765290,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://feeds-lifestyle-burn-gradually.trycloudflare.com",
+  "apiUrl": "https://continuing-nav-diane-abstract.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
