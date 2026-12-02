@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Capybara Gang</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#15110e">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Capybara Gang">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="description" content="Capybara Gang – שרת דיסקורד ישראלי עם דרופים, הגרלות, משחקים, רמות והמון קפיברות.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -440,6 +447,9 @@
   .cal-d.has { border-color: var(--orange); }
   .cal-d.today { background: var(--orange); color: #241406; }
   .cal-d.sel { outline: 2px solid var(--text); outline-offset: 1px; }
+  .ev-draft { opacity: .8; border-inline-start: 3px dashed var(--orange); padding-inline-start: 10px; }
+  .ev-add { margin-top: 12px; border: 1px dashed var(--line); border-radius: 12px; padding: 10px 12px; }
+  .ev-add summary { cursor: pointer; font-weight: 700; }
   .ev-date { min-width: 50px; text-align: center; border-radius: 12px; background: var(--card-2); border: 1px solid var(--line); padding: 4px 6px; }
   .ev-date b { display: block; font-size: 20px; }
   .ev-date span { font-size: 12px; color: var(--dim); }
@@ -514,6 +524,7 @@
       <a href="#admin-zone" id="nav-admin" hidden>👑 הנהלה</a>
       <a href="#dev-zone" id="nav-dev" hidden>🛠️ מפתחים</a>
     </div>
+    <button class="btn small ghost" id="nav-install" type="button" hidden title="להתקין את האתר כאפליקציה">📲 אפליקציה</button>
     <button class="btn small login-btn" id="nav-login" type="button">התחברות</button>
     <button class="nav-user" id="nav-user" type="button" title="התנתקות"><img alt="" src=""><span></span></button>
     <a class="btn small join" href="#" target="_blank" rel="noopener">הצטרפו</a>
@@ -731,7 +742,7 @@
         <div class="pet-top">
           <button type="button" class="pet-name" id="pet-name" title="לחצו כדי לשנות שם"></button>
           <span class="pet-age" id="pet-age"></span>
-          <span class="pet-coins" id="pet-coins" title="תפוזים – קונים איתם בחנות"></span>
+          <span class="pet-coins" id="pet-coins" title="מטבעות – קונים איתם בחנות"></span>
         </div>
         <div class="pet-scene" id="pet-scene">
           <svg viewBox="0 0 300 220" id="pet-svg" aria-hidden="true">
@@ -822,7 +833,7 @@
         <h3 style="margin:0">🛍️ החנות של הקפיברה</h3>
         <span class="pet-coins" id="shop-coins"></span>
       </div>
-      <p style="margin:6px 0 0;color:var(--dim);font-size:14px">מרוויחים 🍊 תפוזים מכל משמרת עבודה, ועוד 2 על כל האכלה, משחק או מקלחת (עד 10 ביום). כל מה שקונים נשאר שלכם לתמיד.</p>
+      <p style="margin:6px 0 0;color:var(--dim);font-size:14px">מרוויחים 🪙 מטבעות מכל משמרת עבודה, ועוד 2 על כל האכלה, משחק או מקלחת (עד 10 ביום). כל מה שקונים נשאר שלכם לתמיד.</p>
       <div id="shop-items"></div>
     </div>
   </div>
@@ -1850,35 +1861,14 @@ function renderSite() {
     async events(body) {
       const r = await aget('/events');
       if (!r?.ok) throw new Error(r?.message);
-      const date = el('input', { class: 'in', type: 'date', required: '', value: todayKey(), style: 'max-width:180px' });
-      const time = el('input', { class: 'in', type: 'time', style: 'max-width:130px' });
-      const emoji = el('select', { class: 'in', style: 'max-width:90px' }, ...['📌', '🎉', '🎮', '🎤', '🎬', '🏆', '🎁', '🎂', '📢', '🛠️', '👔', '🍊'].map((e) => el('option', { value: e, text: e })));
-      const title = el('input', { class: 'in', placeholder: 'כותרת (למשל: ערב משחקים)', maxlength: '80', required: '' });
-      const desc = el('textarea', { class: 'in', placeholder: 'פרטים (לא חובה)', maxlength: '500', style: 'min-height:70px' });
-      const vis = el('select', { class: 'in', style: 'max-width:220px' }, el('option', { value: 'public', text: '🌍 כולם רואים' }), el('option', { value: 'admin', text: '🔒 רק ההנהלה רואה' }));
-      const msg = el('div', { class: 'msg' });
-      const row = (...kids) => el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap;margin-top:8px' }, ...kids);
-      const form = el('form', {}, el('h4', { text: '➕ אירוע חדש' }), row(date, time, emoji, vis), row(title), row(desc),
-        el('button', { class: 'btn small orange', type: 'submit', text: 'הוספה ללוח', style: 'margin-top:10px' }), msg);
-      form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const res = await asend('/events', { date: date.value, time: time.value, emoji: emoji.value, title: title.value, description: desc.value, visibility: vis.value });
-        setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
-        if (res?.ok) { loadAdminEvents(); setTimeout(() => openAdminTab('events'), 900); }
-      });
-      body.append(form, el('h4', { style: 'margin-top:20px', text: `📅 האירועים בלוח (${r.list.length})` }),
-        el('p', { style: 'margin:0 0 6px;color:var(--dim);font-size:13px', text: 'הגרלות פעילות נכנסות ללוח לבד. אירועים ציבוריים מופיעים באתר לכולם, אירועים נעולים רק להנהלה.' }));
+      adminEvents = r.list;
+      const refresh = () => { loadAdminEvents(); openAdminTab('events'); };
+      body.append(el('h4', { text: '➕ אירוע חדש' }), eventForm(todayKey(), refresh));
+      const drafts = r.list.filter((e) => e.visibility === 'admin');
+      body.append(el('h4', { style: 'margin-top:20px', text: `📅 האירועים בלוח (${r.list.length}${drafts.length ? ` • ${drafts.length} טיוטות` : ''})` }),
+        el('p', { style: 'margin:0 0 6px;color:var(--dim);font-size:13px', text: 'אירוע חדש נשמר כטיוטה שרק ההנהלה רואה. "📢 פרסום" מציג אותו לכולם באתר, ואפשר גם לשלוח הודעה בחדר event-updates. הגרלות פעילות נכנסות לבד.' }));
       if (!r.list.length) body.append(el('div', { class: 'empty', text: 'הלוח ריק.' }));
-      for (const ev of r.list) {
-        const rowEl = eventRow(ev);
-        if (!ev.auto) rowEl.append(button('🗑️', 'ghost', async () => {
-          if (!confirm(`למחוק את "${ev.title}"?`)) return;
-          const res = await api(`/api/admin/events?id=${encodeURIComponent(ev.id)}`, { method: 'DELETE' }).catch(() => null);
-          if (res?.ok) { loadAdminEvents(); openAdminTab('events'); } else alert(res?.message || 'שגיאה');
-        }));
-        else rowEl.append(el('span', { class: 'pill', text: 'אוטומטי' }));
-        body.append(rowEl);
-      }
+      for (const ev of r.list) body.append(eventRow(ev, refresh));
     },
     async staff(body) {
       const r = await aget('/staff');
@@ -2211,7 +2201,7 @@ function renderSite() {
     scene.classList.toggle('has-hat', Boolean(eq.hat));
     if (eq.bg) scene.dataset.bg = eq.bg; else delete scene.dataset.bg;
     scene.querySelectorAll('.item').forEach((g) => g.classList.toggle('on', Object.values(eq).includes(g.dataset.item)));
-    $('pet-coins').textContent = `🍊 ${fmt(pet.coins || 0)}`;
+    $('pet-coins').textContent = `🪙 ${fmt(pet.coins || 0)}`;
     $('pet-mood').textContent = pet.working ? `בעבודה 💼 עוד ${mmss(Math.max(0, pet.workLeft - passed))}` : pet.mood.text;
     const stats = $('pet-stats');
     stats.replaceChildren(...STATS.map(([key, label]) => {
@@ -2256,7 +2246,7 @@ function renderSite() {
     const shop = $('pet-shop');
     shop.hidden = !profile || !pet?.shop;
     if (shop.hidden) return;
-    $('shop-coins').textContent = `יש לך 🍊 ${fmt(pet.coins || 0)}${pet.careCoinsLeft ? ` • עוד ${pet.careCoinsLeft} מטיפול היום` : ''}`;
+    $('shop-coins').textContent = `יש לך 🪙 ${fmt(pet.coins || 0)}${pet.careCoinsLeft ? ` • עוד ${pet.careCoinsLeft} מטיפול היום` : ''}`;
     const box = $('shop-items');
     box.replaceChildren();
     const eq = pet.equipped || {};
@@ -2270,11 +2260,11 @@ function renderSite() {
         if (worn) btn = button('✔️ להוריד', 'ghost', () => petAction('unequip', { slot }, true));
         else if (owned) btn = button('👕 ללבוש', 'green', () => petAction('equip', { item: item.id }, true));
         else {
-          btn = button(`קנייה • 🍊 ${item.price}`, 'orange', () => { if (confirm(`לקנות ${item.emoji} ${item.name} ב־${item.price} 🍊?`)) petAction('buy', { item: item.id }, true); });
+          btn = button(`קנייה • 🪙 ${item.price}`, 'orange', () => { if (confirm(`לקנות ${item.emoji} ${item.name} ב־${item.price} 🪙?`)) petAction('buy', { item: item.id }, true); });
           btn.disabled = (pet.coins || 0) < item.price;
         }
         grid.append(el('div', { class: `shop-item${worn ? ' on' : ''}` }, el('span', { class: 'ic', text: item.emoji }), el('span', { class: 'nm', text: item.name }),
-          el('span', { class: 'pr', text: owned ? (worn ? 'עליה עכשיו' : 'שלך') : `🍊 ${item.price}` }), btn));
+          el('span', { class: 'pr', text: owned ? (worn ? 'עליה עכשיו' : 'שלך') : `🪙 ${item.price}` }), btn));
       }
       box.append(el('div', { class: 'shop-slot' }, el('h4', { text: slotName }), grid));
     }
@@ -2574,11 +2564,16 @@ function renderSite() {
     // היום שנבחר
     const dayBox = $('cal-day');
     dayBox.replaceChildren();
+    const isAdmin = Boolean(profile?.isAdmin && adminEvents);
+    const refresh = () => { loadAdminEvents(); };
     if (calDay) {
       const evs = byDay[calDay] || [];
       dayBox.append(el('h4', { text: `📅 ${calDay.split('-').reverse().join('/')}` }));
       if (!evs.length) dayBox.append(el('div', { class: 'empty', text: 'אין אירועים ביום הזה.' }));
-      for (const e of evs) dayBox.append(eventRow(e));
+      for (const e of evs) dayBox.append(eventRow(e, isAdmin ? refresh : null));
+      if (isAdmin) dayBox.append(el('details', { class: 'ev-add' }, el('summary', { text: '➕ להוסיף אירוע ביום הזה (הנהלה)' }), eventForm(calDay, refresh)));
+    } else if (isAdmin) {
+      dayBox.append(el('p', { style: 'margin:0;color:var(--dim);font-size:14px', text: '👑 לוחצים על יום כדי להוסיף בו אירוע.' }));
     }
     // הקרובים
     const up = $('events-upcoming');
@@ -2587,13 +2582,64 @@ function renderSite() {
     if (!next.length) up.append(el('div', { class: 'empty', text: 'אין אירועים קרובים כרגע.' }));
     for (const e of next) up.append(eventRow(e));
   }
-  function eventRow(e) {
-    const [yy, mm, dd] = e.date.split('-');
-    return el('div', { class: 'srow', style: 'align-items:flex-start' },
+  // שורת אירוע. onChange = יש כפתורי ניהול (פרסום / ביטול / מחיקה) – רק להנהלה
+  function eventRow(e, onChange) {
+    const [, mm, dd] = e.date.split('-');
+    const draft = e.visibility === 'admin';
+    const row = el('div', { class: `srow${draft ? ' ev-draft' : ''}`, style: 'align-items:flex-start;flex-wrap:wrap' },
       el('div', { class: 'ev-date' }, el('b', { text: String(+dd) }), el('span', { text: MONTHS[+mm - 1] })),
       el('div', { class: 'grow' }, el('div', { class: 't1', text: `${e.emoji} ${e.title}` }),
         e.description ? el('div', { style: 'font-size:14px;color:var(--muted);white-space:pre-wrap', text: e.description }) : null,
-        el('div', { class: 't2', text: [e.time && `🕒 ${e.time}`, e.visibility === 'admin' && '🔒 רק להנהלה'].filter(Boolean).join(' • ') })));
+        el('div', { class: 't2', text: [e.time && `🕒 ${e.time}`, draft && '📝 טיוטה • רק ההנהלה רואה', onChange && e.messageId && '🔔 נשלח לדיסקורד'].filter(Boolean).join(' • ') })));
+    if (!onChange) return row;
+    if (e.auto) { row.append(el('span', { class: 'pill', text: 'אוטומטי' })); return row; }
+    const act = async (path, payload, method = 'POST') => {
+      const res = method === 'DELETE'
+        ? await api(`/api/admin/events?id=${encodeURIComponent(e.id)}`, { method: 'DELETE' }).catch(() => null)
+        : await asend(path, payload);
+      alert(res?.message || 'השירות לא זמין.');
+      if (res?.ok) onChange();
+    };
+    const btns = el('div', { style: 'display:flex;gap:6px;flex-wrap:wrap' });
+    if (draft) btns.append(button('📢 פרסום', 'orange', () => {
+      if (!confirm(`לפרסם את "${e.title}" לכולם באתר?`)) return;
+      const announce = confirm('לשלוח גם הודעה על האירוע בחדר event-updates בדיסקורד?\n\nאישור = כן • ביטול = רק באתר');
+      act('/events/publish', { id: e.id, announce });
+    }));
+    else {
+      if (!e.messageId) btns.append(button('🔔 להודיע בדיסקורד', 'ghost', () => { if (confirm('לשלוח הודעה על האירוע בחדר event-updates?')) act('/events/publish', { id: e.id, announce: true }); }));
+      btns.append(button('↩️ ביטול פרסום', 'ghost', () => { if (confirm('להחזיר לטיוטה? (אם נשלחה הודעה בדיסקורד, היא תימחק)')) act('/events/unpublish', { id: e.id }); }));
+    }
+    btns.append(button('🗑️', 'ghost', () => { if (confirm(`למחוק את "${e.title}"?`)) act(null, null, 'DELETE'); }));
+    row.append(btns);
+    return row;
+  }
+
+  // טופס אירוע חדש (רק להנהלה)
+  function eventForm(defaultDate, onDone) {
+    const date = el('input', { class: 'in', type: 'date', required: '', value: defaultDate, style: 'max-width:180px' });
+    const time = el('input', { class: 'in', type: 'time', style: 'max-width:130px' });
+    const emoji = el('select', { class: 'in', style: 'max-width:90px' }, ...['📌', '🎉', '🎮', '🎤', '🎬', '🏆', '🎁', '🎂', '📢', '🛠️', '👔', '🦫'].map((x) => el('option', { value: x, text: x })));
+    const title = el('input', { class: 'in', placeholder: 'כותרת (למשל: ערב משחקים)', maxlength: '80', required: '' });
+    const desc = el('textarea', { class: 'in', placeholder: 'פרטים (לא חובה)', maxlength: '500', style: 'min-height:70px' });
+    const publish = el('input', { type: 'checkbox' });
+    const announce = el('input', { type: 'checkbox', disabled: '' });
+    publish.addEventListener('change', () => { announce.disabled = !publish.checked; if (!publish.checked) announce.checked = false; submit.textContent = publish.checked ? '📢 שמירה ופרסום' : '💾 שמירה כטיוטה'; });
+    const msg = el('div', { class: 'msg' });
+    const row = (...kids) => el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center' }, ...kids);
+    const check = (box, text) => el('label', { style: 'display:flex;gap:6px;align-items:center;font-size:14px' }, box, text);
+    const submit = el('button', { class: 'btn small orange', type: 'submit', text: '💾 שמירה כטיוטה', style: 'margin-top:10px' });
+    const form = el('form', {}, row(date, time, emoji), row(title), row(desc),
+      row(check(publish, '📢 לפרסם מיד לכולם'), check(announce, '🔔 גם הודעה בדיסקורד (event-updates)')), submit, msg);
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      submit.disabled = true;
+      const res = await asend('/events', { date: date.value, time: time.value, emoji: emoji.value, title: title.value, description: desc.value, publish: publish.checked, announce: announce.checked });
+      submit.disabled = false;
+      setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+      if (res?.ok) setTimeout(onDone, 900);
+    });
+    return form;
   }
 
   async function loadLive() {
@@ -2610,7 +2656,31 @@ function renderSite() {
     const r = await api('/api/admin/events').catch(() => null);
     if (r?.ok) { adminEvents = r.list; renderCalendar(); }
   }
+  // ---------- 📲 התקנה כאפליקציה ----------
+  function setupInstall() {
+    if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+    const btn = $('nav-install');
+    const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+    if (standalone) return; // כבר פתוח כאפליקציה
+    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    let deferred = null;
+    window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferred = e; btn.hidden = false; });
+    window.addEventListener('appinstalled', () => { btn.hidden = true; deferred = null; });
+    if (ios) btn.hidden = false;
+    btn.addEventListener('click', async () => {
+      if (deferred) {
+        deferred.prompt();
+        const choice = await deferred.userChoice.catch(() => null);
+        if (choice?.outcome === 'accepted') btn.hidden = true;
+        deferred = null;
+        return;
+      }
+      if (ios) alert('📲 כדי להתקין באייפון:\n\n1. פותחים את האתר ב־Safari\n2. לוחצים על כפתור השיתוף (הריבוע עם החץ למעלה)\n3. בוחרים "הוספה למסך הבית"\n4. לוחצים "הוסף"\n\nזהו! הקפיברה תופיע אצלך במסך הבית 🦫');
+    });
+  }
+
   function setupCommunity() {
+    setupInstall();
     renderUpdates();
     renderVoice();
     renderCalendar();
