@@ -309,6 +309,45 @@
   .chat-in button { width: 46px; border-radius: 12px; border: 0; background: var(--orange); cursor: pointer; font-size: 18px; }
   .chat-gate { padding: 30px 22px; text-align: center; color: var(--muted); }
 
+  /* ---------- pet ---------- */
+  .pet-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 18px; }
+  .pet-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .pet-name { background: none; border: 0; color: var(--text); font: inherit; font-size: 24px; font-weight: 800; cursor: pointer; padding: 0; }
+  .pet-name::after { content: ' ✏️'; font-size: 15px; opacity: .6; }
+  .pet-age { color: var(--dim); font-size: 14px; }
+  .pet-scene { margin-top: 8px; border-radius: 18px; background: linear-gradient(#2b3d4f 0%, #3c5a46 62%, #4c7a40 62%, #3f6836 100%); padding: 18px 12px 10px; position: relative; overflow: hidden; }
+  .pet-scene.night { background: linear-gradient(#0d1320 0%, #1b2836 62%, #243a2a 62%, #1d3122 100%); }
+  .pet-scene svg { width: 100%; max-width: 420px; display: block; margin: 0 auto; direction: ltr; }
+  .pet-body { transform-origin: 150px 190px; animation: breathe 3.2s ease-in-out infinite; }
+  @keyframes breathe { 50% { transform: scaleY(1.025) translateY(-1px); } }
+  .pet-scene.sleep .pet-body { animation-duration: 5s; }
+  .pet-scene.happy .pet-body { animation: hop 1.6s ease-in-out infinite; }
+  @keyframes hop { 0%, 100% { transform: none; } 30% { transform: translateY(-8px); } 50% { transform: none; } }
+  .pet-scene .eye-closed, .pet-scene .mouth-sad, .pet-scene .hat, .pet-scene .orange, .pet-scene .blush, .pet-scene .pet-mud, .pet-scene .zzz { display: none; }
+  .pet-scene.sleep .eye-open { display: none; }
+  .pet-scene.sleep .eye-closed, .pet-scene.sleep .zzz { display: inline; }
+  .pet-scene.sad .mouth-happy { display: none; }
+  .pet-scene.sad .mouth-sad { display: inline; }
+  .pet-scene.work .hat, .pet-scene.happy .orange, .pet-scene.happy .blush, .pet-scene.dirty .pet-mud { display: inline; }
+  .zzz { fill: #cfe3ff; font-size: 26px; font-weight: 800; animation: zz 2.4s ease-in-out infinite; }
+  @keyframes zz { 0% { opacity: 0; transform: translateY(8px); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(-10px); } }
+  .pet-mood { text-align: center; color: #f3ead9; font-weight: 700; margin-top: 6px; text-shadow: 0 1px 4px rgba(0,0,0,.5); }
+  .stats { display: grid; gap: 12px; margin-bottom: 16px; }
+  .stat { display: grid; grid-template-columns: 84px 1fr 38px; align-items: center; gap: 10px; font-size: 14.5px; }
+  .stat .track { height: 12px; border-radius: 99px; background: var(--card-2); overflow: hidden; }
+  .stat .track i { display: block; height: 100%; border-radius: inherit; transition: width .6s ease; }
+  .stat b { text-align: end; font-size: 14px; unicode-bidi: plaintext; }
+  .pet-actions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .pact { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 6px; border-radius: 14px; border: 1px solid var(--line); background: var(--card-2); color: var(--text); font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; transition: transform .12s, border-color .12s; }
+  .pact span { font-size: 26px; }
+  .pact b { font-weight: 700; }
+  .pact small { font-size: 11.5px; color: var(--dim); font-weight: 500; min-height: 15px; }
+  .pact:hover:not([disabled]) { transform: translateY(-2px); border-color: var(--orange); }
+  .pact[disabled] { opacity: .5; cursor: not-allowed; }
+  .pet-foot { margin: 12px 0 0; font-size: 13px; color: var(--dim); text-align: center; }
+  @media (max-width: 960px) { .pet-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 600px) { .pet-actions { grid-template-columns: repeat(2, 1fr); } }
+
   /* ---------- rules / faq ---------- */
   .rules-body { line-height: 1.75; }
   .rules-body h4 { margin: 18px 0 6px; font-size: 19px; color: var(--orange-2); }
@@ -535,7 +574,70 @@
   </div>
 </section>
 
-<section id="birthdays">
+<section id="pet">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="kicker">הקפיברה שלי</div>
+      <h2>תטפלו בקפיברה, היא תביא לכם XP 🍊</h2>
+      <p>מאכילים, משחקים, רוחצים ומשכיבים לישון. כשהיא שבעה ורעננה, שולחים אותה לעבודה, וככל שהיא מטופלת יותר היא מביאה יותר XP.</p>
+    </div>
+    <div id="pet-gate" class="panel gate reveal">
+      <div style="font-size:44px">🦫</div>
+      <h3 style="margin:6px 0 0">הקפיברה שלכם מחכה לכם</h3>
+      <p>מתחברים עם דיסקורד ומקבלים קפיברה משלכם.</p>
+      <button class="btn" type="button" data-login>התחברות עם דיסקורד</button>
+    </div>
+    <div id="pet-area" class="pet-grid" hidden>
+      <div class="panel pet-stage">
+        <div class="pet-top">
+          <button type="button" class="pet-name" id="pet-name" title="לחצו כדי לשנות שם"></button>
+          <span class="pet-age" id="pet-age"></span>
+        </div>
+        <div class="pet-scene" id="pet-scene">
+          <svg viewBox="0 0 300 220" id="pet-svg" aria-hidden="true">
+            <ellipse cx="150" cy="196" rx="110" ry="12" fill="rgba(0,0,0,.28)"/>
+            <g class="pet-body">
+              <rect x="78" y="160" width="22" height="34" rx="10" fill="#8a5734"/>
+              <rect x="190" y="160" width="22" height="34" rx="10" fill="#8a5734"/>
+              <ellipse cx="140" cy="138" rx="98" ry="56" fill="#a5693f"/>
+              <rect x="105" y="166" width="22" height="30" rx="10" fill="#9a6139"/>
+              <rect x="165" y="166" width="22" height="30" rx="10" fill="#9a6139"/>
+              <g class="pet-mud"><ellipse cx="100" cy="128" rx="14" ry="8" fill="#5a3a22"/><ellipse cx="150" cy="150" rx="10" ry="6" fill="#5a3a22"/><ellipse cx="72" cy="150" rx="7" ry="5" fill="#5a3a22"/></g>
+              <rect x="182" y="66" width="98" height="80" rx="36" fill="#ad7246"/>
+              <ellipse cx="204" cy="70" rx="11" ry="9" fill="#7c4d2d"/>
+              <rect x="246" y="94" width="44" height="46" rx="20" fill="#7d4f2f"/>
+              <ellipse cx="278" cy="106" rx="4" ry="3" fill="#2a1a10"/>
+              <g class="eye-open"><circle cx="240" cy="94" r="6" fill="#1d120a"/><circle cx="242" cy="92" r="2" fill="#fff"/></g>
+              <path class="eye-closed" d="M233 95 Q240 100 247 95" stroke="#1d120a" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <ellipse class="blush" cx="232" cy="112" rx="8" ry="5" fill="#ff8a8a" opacity=".55"/>
+              <path class="mouth-happy" d="M262 128 Q270 134 278 128" stroke="#2a1a10" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <path class="mouth-sad" d="M262 132 Q270 126 278 132" stroke="#2a1a10" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <g class="hat"><path d="M190 70 Q230 30 272 70 Z" fill="#f1c40f"/><rect x="184" y="66" width="94" height="8" rx="4" fill="#d4a90c"/></g>
+              <g class="orange"><circle cx="224" cy="56" r="15" fill="#f5a043"/><path d="M224 41 q6 -9 14 -6 q-6 6 -14 6" fill="#6fbf5a"/></g>
+            </g>
+            <text class="zzz" x="250" y="50">Z<tspan dx="4" dy="-10" font-size="20">z</tspan><tspan dx="4" dy="-10" font-size="14">z</tspan></text>
+          </svg>
+          <div class="pet-mood" id="pet-mood"></div>
+        </div>
+        <div class="msg" id="pet-msg" style="text-align:center"></div>
+      </div>
+      <div class="panel">
+        <h3>📊 המצב שלה</h3>
+        <div class="stats" id="pet-stats"></div>
+        <div class="pet-actions" id="pet-actions">
+          <button class="pact" type="button" data-act="feed"><span>🍉</span>להאכיל<small></small></button>
+          <button class="pact" type="button" data-act="play"><span>🎾</span>לשחק<small></small></button>
+          <button class="pact" type="button" data-act="bath"><span>🛁</span>לרחוץ<small></small></button>
+          <button class="pact" type="button" data-act="sleep"><span>😴</span><b>לישון</b><small></small></button>
+        </div>
+        <button class="btn orange" type="button" id="pet-work" style="width:100%;margin-top:14px"></button>
+        <p class="pet-foot" id="pet-foot"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="birthdays">
   <div class="wrap">
     <div class="head reveal">
       <div class="kicker">לוח ימי הולדת</div>
@@ -546,7 +648,7 @@
   </div>
 </section>
 
-<section class="alt" id="stats">
+<section id="stats">
   <div class="wrap">
     <div class="head reveal">
       <div class="kicker">גרפים</div>
@@ -561,7 +663,7 @@
   </div>
 </section>
 
-<section id="arcade">
+<section class="alt" id="arcade">
   <div class="wrap">
     <div class="head reveal">
       <div class="kicker">טבלת הארקייד</div>
@@ -578,7 +680,7 @@
   </div>
 </section>
 
-<section class="alt" id="rules">
+<section id="rules">
   <div class="wrap">
     <div class="head reveal">
       <div class="kicker">חוקים ושאלות נפוצות</div>
@@ -598,7 +700,7 @@
   </div>
 </section>
 
-<section id="winners">
+<section class="alt" id="winners">
   <div class="wrap">
     <div class="head reveal">
       <div class="kicker">זוכים אחרונים</div>
@@ -903,7 +1005,8 @@ function renderSite() {
     $('nav-login').style.display = logged ? 'none' : '';
     $('nav-user').style.display = logged ? 'flex' : 'none';
     renderChatGate();
-    if (!logged) return;
+    if (!logged) { pet = null; renderPet(); return; }
+    if (!pet) loadPet();
     $('nav-user').querySelector('img').src = profile.avatar;
     $('nav-user').querySelector('span').textContent = profile.name;
     $('me-avatar').src = profile.avatar;
@@ -1108,6 +1211,90 @@ function renderSite() {
     chart($('chart-voice'), { title: 'דקות בקול ביום', unit: 'דקות ב־30 יום', key: 'voice', points: pts, kind: 'bar', total: sum('voice') });
   }
 
+  // ---------- הקפיברה שלי ----------
+  let pet = null;
+  let petLoadedAt = 0;
+  const STATS = [['food', '🍉 שובע'], ['energy', '⚡ אנרגיה'], ['fun', '🎾 שמחה'], ['clean', '🛁 ניקיון']];
+  const mmss = (ms) => { const s = Math.ceil(ms / 1000); return s >= 60 ? `${Math.ceil(s / 60)} דק'` : `${s} שנ'`; };
+  function renderPet() {
+    const logged = Boolean(profile);
+    $('pet-gate').hidden = logged;
+    $('pet-area').hidden = !logged || !pet;
+    if (!logged || !pet) return;
+    const passed = Date.now() - petLoadedAt;
+    $('pet-name').textContent = pet.name;
+    $('pet-age').textContent = `גיל: ${pet.ageDays} ימים • ${pet.totalShifts} משמרות`;
+    const scene = $('pet-scene');
+    const low = Math.min(pet.food, pet.fun);
+    scene.className = 'pet-scene ' + [
+      pet.sleeping ? 'sleep night' : '',
+      pet.working ? 'work' : '',
+      pet.mood.key === 'happy' ? 'happy' : '',
+      low < 25 || pet.mood.key === 'tired' ? 'sad' : '',
+      pet.clean < 35 ? 'dirty' : '',
+    ].join(' ');
+    $('pet-mood').textContent = pet.working ? `בעבודה 💼 עוד ${mmss(Math.max(0, pet.workLeft - passed))}` : pet.mood.text;
+    const stats = $('pet-stats');
+    stats.replaceChildren(...STATS.map(([key, label]) => {
+      const v = pet[key];
+      const color = v >= 50 ? 'var(--green)' : v >= 20 ? 'var(--orange)' : '#ff6b5b';
+      return el('div', { class: 'stat' }, el('span', { text: label }),
+        el('div', { class: 'track' }, el('i', { style: `width:${v}%;background:${color}` })), el('b', { text: `${v}%` }));
+    }));
+    const busy = pet.working || pet.canCollect;
+    for (const btn of $('pet-actions').querySelectorAll('[data-act]')) {
+      const act = btn.dataset.act;
+      const small = btn.querySelector('small');
+      if (act === 'sleep') {
+        btn.querySelector('b').textContent = pet.sleeping ? 'להעיר' : 'לישון';
+        btn.querySelector('span').textContent = pet.sleeping ? '☀️' : '😴';
+        btn.disabled = busy;
+        small.textContent = '';
+        continue;
+      }
+      const wait = Math.max(0, (pet.cooldowns[act] || 0) - passed);
+      btn.disabled = busy || pet.sleeping || wait > 0;
+      small.textContent = wait > 0 ? `בעוד ${mmss(wait)}` : '';
+    }
+    const work = $('pet-work');
+    if (pet.canCollect || (pet.working && pet.workLeft - passed <= 0)) {
+      work.textContent = '💰 לאסוף את ה־XP מהמשמרת';
+      work.disabled = false;
+      work.dataset.act = 'collect';
+    } else if (pet.working) {
+      work.textContent = `💼 בעבודה... עוד ${mmss(pet.workLeft - passed)}`;
+      work.disabled = true;
+      work.dataset.act = '';
+    } else {
+      work.textContent = pet.shiftsLeft ? `💼 לשלוח לעבודה (שעה • בערך ${pet.expectedXp} XP)` : '💼 נגמרו המשמרות להיום';
+      work.disabled = !pet.shiftsLeft || pet.sleeping;
+      work.dataset.act = 'work';
+    }
+    $('pet-foot').textContent = `נשארו ${pet.shiftsLeft} משמרות היום • עבודה מביאה 20–60 XP לפי כמה שהיא מטופלת • המדדים יורדים עם הזמן, גם כשאתם לא באתר`;
+  }
+  async function loadPet() {
+    if (!profile) return;
+    const res = await api('/api/pet').catch(() => null);
+    if (res?.ok) { pet = res.pet; petLoadedAt = Date.now(); }
+    renderPet();
+  }
+  async function petAction(action, extra = {}) {
+    const res = await api('/api/pet', { method: 'POST', body: { action, ...extra } }).catch(() => null);
+    if (res?.pet) { pet = res.pet; petLoadedAt = Date.now(); }
+    setMsg($('pet-msg'), res?.message || 'השירות לא זמין כרגע.', res?.ok);
+    renderPet();
+  }
+  function setupPet() {
+    $('pet-actions').querySelectorAll('[data-act]').forEach((b) => b.addEventListener('click', () => petAction(b.dataset.act)));
+    $('pet-work').addEventListener('click', (e) => { if (e.currentTarget.dataset.act) petAction(e.currentTarget.dataset.act); });
+    $('pet-name').addEventListener('click', () => {
+      const name = prompt('איך לקרוא לקפיברה?', pet?.name || '');
+      if (name) petAction('rename', { name });
+    });
+    setInterval(() => { if (pet && !document.hidden) renderPet(); }, 1000);
+    setInterval(() => { if (pet && !document.hidden) loadPet(); }, 60 * 1000);
+  }
+
   // ---------- טבלת ארקייד ----------
   function renderArcade() {
     const board = $('arcade-board');
@@ -1285,6 +1472,7 @@ function renderSite() {
     renderCharts();
     renderArcade();
     setupRules();
+    setupPet();
     setupForms();
     setupApply();
     setupChat();
