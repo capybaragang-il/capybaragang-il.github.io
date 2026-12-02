@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capybara Gang</title>
+<meta name="description" content="Capybara Gang – שרת דיסקורד ישראלי עם דרופים, הגרלות, משחקים, רמות והמון קפיברות.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #15110e;
+    --bg-2: #1c1713;
+    --card: #231c17;
+    --card-2: #2b221c;
+    --line: #3a2f27;
+    --text: #f6ede4;
+    --muted: #b9a797;
+    --dim: #8a7a6c;
+    --brown: #a0683f;
+    --orange: #f5a043;
+    --orange-2: #ffbe6b;
+    --green: #7cc56b;
+    --discord: #5865f2;
+    --radius: 20px;
+    --shadow: 0 18px 50px -20px rgba(0, 0, 0, .7);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Rubik', system-ui, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; }
+  .wrap { width: min(1120px, 100% - 32px); margin-inline: auto; }
+
+  /* ---------- nav ---------- */
+  nav {
+    position: sticky; top: 0; z-index: 20;
+    background: rgba(21, 17, 14, .82);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap { display: flex; align-items: center; gap: 24px; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; }
+  .brand img { width: 34px; height: 34px; border-radius: 50%; }
+  .links { display: flex; gap: 22px; margin-inline-start: auto; color: var(--muted); font-weight: 500; font-size: 15px; }
+  .links a:hover { color: var(--text); }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 12px 22px; border-radius: 999px; font-weight: 700; font-size: 16px;
+    background: var(--discord); color: #fff; border: 0; cursor: pointer;
+    transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+    box-shadow: 0 10px 30px -10px rgba(88, 101, 242, .8);
+  }
+  .btn:hover { transform: translateY(-2px); background: #6772f5; }
+  .btn.ghost { background: transparent; border: 1.5px solid var(--line); box-shadow: none; color: var(--text); }
+  .btn.ghost:hover { border-color: var(--orange); color: var(--orange-2); }
+  .btn.small { padding: 9px 18px; font-size: 14px; }
+  .btn svg { width: 20px; height: 20px; }
+
+  /* ---------- hero ---------- */
+  .hero { position: relative; padding: 72px 0 90px; overflow: hidden; }
+  .hero::before {
+    content: ''; position: absolute; inset: -20% -10% auto;
+    height: 620px;
+    background:
+      radial-gradient(closest-side at 70% 40%, rgba(245, 160, 67, .22), transparent),
+      radial-gradient(closest-side at 20% 60%, rgba(124, 197, 107, .12), transparent);
+    pointer-events: none;
+  }
+  .hero .wrap { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+  .tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 14px; border-radius: 999px; font-size: 14px; font-weight: 500;
+    background: rgba(124, 197, 107, .12); color: var(--green); border: 1px solid rgba(124, 197, 107, .25);
+  }
+  .tag .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 0 rgba(124, 197, 107, .6); animation: pulse 2s infinite; }
+  @keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(124, 197, 107, 0); } 100% { box-shadow: 0 0 0 0 rgba(124, 197, 107, 0); } }
+  h1 { font-size: clamp(44px, 7vw, 82px); line-height: 1.02; margin: 18px 0 16px; font-weight: 900; letter-spacing: -1px; }
+  h1 .accent { background: linear-gradient(90deg, var(--orange), var(--orange-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lead { font-size: 20px; color: var(--muted); max-width: 540px; margin: 0 0 30px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .hero-stats { display: flex; flex-wrap: wrap; gap: 30px; margin-top: 40px; }
+  .hero-stats b { display: block; font-size: 32px; font-weight: 800; line-height: 1.1; }
+  .hero-stats span { color: var(--dim); font-size: 14px; }
+  .mascot { position: relative; justify-self: center; width: min(420px, 100%); aspect-ratio: 1; }
+  .mascot .ring { position: absolute; inset: 6%; border-radius: 50%; background: radial-gradient(circle at 50% 40%, #3b2c20, #1d1611 70%); border: 1px solid var(--line); }
+  .mascot img.icon {
+    position: absolute; inset: 17%; width: 66%; height: 66%; border-radius: 50%;
+    object-fit: cover; border: 6px solid var(--card-2); box-shadow: var(--shadow);
+    animation: bob 5s ease-in-out infinite;
+  }
+  @keyframes bob { 50% { transform: translateY(-12px) rotate(-2deg); } }
+  .float { position: absolute; font-size: 34px; animation: bob 6s ease-in-out infinite; filter: drop-shadow(0 8px 12px rgba(0,0,0,.5)); }
+  .f1 { top: 4%; right: 12%; animation-delay: -1s; }
+  .f2 { bottom: 10%; right: 2%; animation-delay: -3s; }
+  .f3 { top: 18%; left: 2%; animation-delay: -2s; }
+  .f4 { bottom: 2%; left: 22%; animation-delay: -4s; }
+
+  /* ---------- sections ---------- */
+  section { padding: 80px 0; }
+  section.alt { background: var(--bg-2); border-block: 1px solid var(--line); }
+  .head { text-align: center; max-width: 640px; margin: 0 auto 48px; }
+  .kicker { color: var(--orange); font-weight: 700; font-size: 14px; letter-spacing: .5px; }
+  h2 { font-size: clamp(30px, 4.2vw, 44px); margin: 6px 0 10px; line-height: 1.15; font-weight: 800; }
+  .head p { color: var(--muted); margin: 0; font-size: 17px; }
+
+  .grid { display: grid; gap: 18px; }
+  .features { grid-template-columns: repeat(3, 1fr); }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 26px; transition: transform .2s ease, border-color .2s ease;
+  }
+  .card:hover { transform: translateY(-4px); border-color: #5a4636; }
+  .card .emoji { font-size: 34px; width: 60px; height: 60px; display: grid; place-items: center; border-radius: 16px; background: var(--card-2); margin-bottom: 16px; }
+  .card h3 { margin: 0 0 6px; font-size: 20px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15.5px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+  .chip { font-size: 13px; padding: 3px 10px; border-radius: 999px; background: var(--card-2); color: var(--muted); border: 1px solid var(--line); }
+
+  /* ---------- leaderboard ---------- */
+  .board-wrap { display: grid; grid-template-columns: 1.4fr 1fr; gap: 22px; align-items: start; }
+  .board { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .row { display: grid; grid-template-columns: 44px 48px 1fr auto; gap: 14px; align-items: center; padding: 14px 20px; border-bottom: 1px solid var(--line); }
+  .row:last-child { border-bottom: 0; }
+  .row.top1 { background: linear-gradient(90deg, transparent, rgba(245, 160, 67, .10)); }
+  .rank { font-weight: 800; font-size: 18px; color: var(--dim); text-align: center; }
+  .rank.medal { font-size: 26px; }
+  .avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--card-2); object-fit: cover; }
+  .who { min-width: 0; }
+  .who .name { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .who .meta { font-size: 13px; color: var(--dim); display: flex; gap: 8px; align-items: center; }
+  .bar { height: 6px; border-radius: 99px; background: var(--card-2); margin-top: 7px; overflow: hidden; }
+  .bar i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--orange), var(--orange-2)); width: 0; transition: width 1.2s cubic-bezier(.2,.8,.2,1); }
+  .xp { text-align: end; }
+  .xp b { display: block; font-size: 17px; }
+  .xp span { font-size: 12.5px; color: var(--dim); }
+  .lvl { font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: rgba(245, 160, 67, .14); color: var(--orange-2); }
+
+  .side { display: grid; gap: 22px; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+  .panel h3 { margin: 0 0 14px; font-size: 19px; }
+  .earn { display: grid; gap: 10px; }
+  .earn div { display: flex; justify-content: space-between; gap: 10px; padding: 10px 14px; border-radius: 12px; background: var(--card-2); font-size: 15px; }
+  .earn b { color: var(--orange-2); white-space: nowrap; }
+  .ladder { display: grid; gap: 8px; }
+  .ladder div { display: flex; align-items: center; gap: 12px; font-size: 15px; }
+  .ladder .num { width: 44px; text-align: center; font-weight: 800; font-size: 13px; padding: 3px 0; border-radius: 8px; background: var(--card-2); color: var(--muted); }
+  .ladder .sw { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+
+  /* ---------- staff ---------- */
+  .tier { margin-bottom: 34px; }
+  .tier h3 { display: flex; align-items: center; gap: 10px; font-size: 20px; margin: 0 0 14px; }
+  .tier h3 span { font-size: 13px; font-weight: 500; color: var(--dim); }
+  .staff { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+  .member { display: flex; align-items: center; gap: 14px; padding: 16px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); }
+  .member img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; border: 3px solid var(--rc, var(--line)); }
+  .member .name { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .member .role { font-size: 13px; font-weight: 500; color: var(--rc, var(--muted)); }
+  .member > div { min-width: 0; }
+
+  .recruit {
+    margin-top: 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px;
+    padding: 26px 30px; border-radius: var(--radius);
+    background: linear-gradient(120deg, rgba(124, 197, 107, .16), rgba(124, 197, 107, .04)); border: 1px solid rgba(124, 197, 107, .3);
+  }
+  .recruit h3 { margin: 0 0 4px; font-size: 22px; }
+  .recruit p { margin: 0; color: var(--muted); }
+  .btn.green { background: var(--green); color: #12200e; box-shadow: 0 10px 30px -12px rgba(124, 197, 107, .8); }
+  .btn.green:hover { background: #8ed17d; }
+
+  /* ---------- winners ---------- */
+  .winners { grid-template-columns: repeat(4, 1fr); }
+  .win { padding: 20px; border-radius: 18px; background: var(--card); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; }
+  .win .type { font-size: 13px; color: var(--dim); display: flex; justify-content: space-between; gap: 8px; }
+  .win .prize { font-size: 21px; font-weight: 800; color: var(--orange-2); line-height: 1.25; }
+  .win .names { font-size: 14.5px; color: var(--text); }
+  .win .names::before { content: '🏆 '; }
+  .totals { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-top: 28px; color: var(--muted); }
+  .totals div { padding: 10px 18px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); font-size: 15px; }
+  .totals b { color: var(--text); }
+
+  /* ---------- final cta ---------- */
+  .final { text-align: center; padding: 100px 0; position: relative; overflow: hidden; }
+  .final::before { content: ''; position: absolute; inset: 0; background: radial-gradient(closest-side at 50% 60%, rgba(88, 101, 242, .22), transparent); pointer-events: none; }
+  .final h2 { font-size: clamp(34px, 5vw, 56px); position: relative; }
+  .final p { color: var(--muted); font-size: 18px; margin: 0 0 30px; position: relative; }
+  .final .btn { font-size: 18px; padding: 16px 32px; position: relative; }
+  footer { border-top: 1px solid var(--line); padding: 26px 0; color: var(--dim); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+
+  .empty { color: var(--dim); text-align: center; padding: 30px; }
+  /* "3 XP" ולא "XP 3" בתוך טקסט עברי */
+  .earn b, .win .prize, .totals b, .ltr { unicode-bidi: plaintext; }
+
+  /* reveal on scroll */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @media (max-width: 960px) {
+    .hero .wrap, .board-wrap { grid-template-columns: 1fr; }
+    .mascot { width: min(300px, 80%); order: -1; }
+    .features { grid-template-columns: repeat(2, 1fr); }
+    .winners { grid-template-columns: repeat(2, 1fr); }
+    .links { display: none; }
+    nav .btn { margin-inline-start: auto; }
+  }
+  @media (max-width: 600px) {
+    .hero { padding: 40px 0 60px; }
+    .features, .winners { grid-template-columns: 1fr; }
+    .row { grid-template-columns: 32px 40px 1fr auto; gap: 10px; padding: 12px 14px; }
+    .avatar { width: 40px; height: 40px; }
+    section { padding: 60px 0; }
+    .lead { font-size: 18px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><img id="nav-icon" alt="" src="">Capybara Gang</a>
+    <div class="links">
+      <a href="#features">מה יש בשרת</a>
+      <a href="#leaderboard">טבלת XP</a>
+      <a href="#winners">זוכים</a>
+      <a href="#staff">הצוות</a>
+    </div>
+    <a class="btn small join" href="#" target="_blank" rel="noopener">הצטרפו</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="tag"><span class="dot"></span><span id="online-tag">השרת פתוח ומחכה לכם</span></span>
+      <h1>ברוכים הבאים ל־<br><span class="accent">Capybara Gang</span></h1>
+      <p class="lead">השרת הכי רגוע (ותחרותי) בדיסקורד. דרופים כל יום, הגרלות שוות, משחקים נגד חברים, רמות ו־XP. וכמובן, המון קפיברות 🦫</p>
+      <div class="cta">
+        <a class="btn join" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7ZM8 15.4c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>
+          הצטרפו לשרת
+        </a>
+        <a class="btn ghost" href="#features">מה יש אצלנו?</a>
+      </div>
+      <div class="hero-stats">
+        <div><b data-count="members">0</b><span>חברים בשרת</span></div>
+        <div><b data-count="drops">0</b><span>דרופים שנפתחו</span></div>
+        <div><b data-count="giveaways">0</b><span>הגרלות</span></div>
+        <div><b data-count="totalXp">0</b><span>XP שנצבר</span></div>
+      </div>
+    </div>
+    <div class="mascot" aria-hidden="true">
+      <div class="ring"></div>
+      <img class="icon" id="hero-icon" alt="" src="">
+      <span class="float f1">🎁</span>
+      <span class="float f2">🏆</span>
+      <span class="float f3">🎮</span>
+      <span class="float f4">⭐</span>
+    </div>
+  </div>
+</header>
+
+<section class="alt" id="features">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="kicker">מה מחכה לכם</div>
+      <h2>אצלנו אף פעם לא משעמם</h2>
+      <p>הבוט של השרת, קפיברה מגניבה, בנוי במיוחד בשבילנו. הנה חלק ממה שהוא יודע לעשות.</p>
+    </div>
+    <div class="grid features">
+      <div class="card reveal"><div class="emoji">🎁</div><h3>דרופים</h3><p>דרופים מפתיעים לאורך היום. מי שהכי מהיר, חכם או בר מזל לוקח את הפרס.</p>
+        <div class="chips"><span class="chip">🏁 מירוץ קפיברות</span><span class="chip">🧩 חידות</span><span class="chip">🎲 הגרלה מהירה</span><span class="chip">❓ טריוויה</span></div></div>
+      <div class="card reveal"><div class="emoji">🎉</div><h3>הגרלות</h3><p>הגרלות על XP, רולים ופרסים שווים. בחלק מההגרלות כל חבר שתזמינו שווה עוד כרטיס.</p></div>
+      <div class="card reveal"><div class="emoji">🕹️</div><h3>ארקייד</h3><p>משחקים נגד הבוט או נגד חברים, ישר בתוך דיסקורד, וכל ניצחון שווה XP.</p>
+        <div class="chips"><span class="chip">⭕ איקס עיגול</span><span class="chip">🧠 זיכרון</span><span class="chip">🔐 כספת</span><span class="chip">🕵️ מי האימפוסטר</span></div></div>
+      <div class="card reveal"><div class="emoji">⭐</div><h3>רמות ו־XP</h3><p>כל הודעה ודקה בקול מעלות אתכם רמה. 7 רולי רמה מחכים לכם, עד מלך הקפיברות.</p></div>
+      <div class="card reveal"><div class="emoji">📅</div><h3>משימות יומיות</h3><p>כל יום משימות חדשות של הודעות ושיחות קול, עם עד 200 XP ביום.</p></div>
+      <div class="card reveal"><div class="emoji">🛒</div><h3>חנות XP</h3><p>צברתם מספיק? מחליפים את ה־XP ברולים מיוחדים בחנות של השרת.</p></div>
+      <div class="card reveal"><div class="emoji">➕</div><h3>חדרים פרטיים</h3><p>נכנסים לחדר אחד ומקבלים חדר קול משלכם. נועלים, משנים שם ומזמינים את מי שבא לכם.</p></div>
+      <div class="card reveal"><div class="emoji">🎂</div><h3>ימי הולדת</h3><p>שומרים את התאריך, וביום ההולדת כל השרת מקבל תזכורת לאחל לכם מזל טוב.</p></div>
+      <div class="card reveal"><div class="emoji">🚀</div><h3>בוסטים</h3><p>מי שעושה בוסט מקבל רול מיוחד ויותר כניסות ברוב ההגרלות בשרת.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="leaderboard">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="kicker">טבלת המובילים</div>
+      <h2>מי הקפיברה הכי פעילה?</h2>
+      <p>10 החברים עם הכי הרבה XP בשרת. הטבלה מתעדכנת לבד כל כמה דקות.</p>
+    </div>
+    <div class="board-wrap">
+      <div class="board reveal" id="board"></div>
+      <div class="side">
+        <div class="panel reveal">
+          <h3>💡 איך צוברים XP?</h3>
+          <div class="earn">
+            <div><span>💬 כל הודעה</span><b>3 XP</b></div>
+            <div><span>🎙️ כל דקה בקול</span><b>6 XP</b></div>
+            <div><span>🤝 כל חבר שהזמנתם</span><b>250 XP</b></div>
+            <div><span>📅 משימות יומיות</span><b>עד 200 XP</b></div>
+            <div><span>🎁 דרופים, הגרלות ומשחקים</span><b>בונוס</b></div>
+          </div>
+        </div>
+        <div class="panel reveal">
+          <h3>🏅 רולי רמות</h3>
+          <div class="ladder" id="ladder"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="winners">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="kicker">זוכים אחרונים</div>
+      <h2>הבא בתור יכול להיות אתם</h2>
+      <p>הזוכים האחרונים בדרופים ובהגרלות של השרת.</p>
+    </div>
+    <div class="grid winners" id="winner-list"></div>
+    <div class="totals reveal" id="totals"></div>
+  </div>
+</section>
+
+<section id="staff">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="kicker">הצוות</div>
+      <h2>האנשים שמחזיקים את השרת</h2>
+      <p>צריכים עזרה? כותבים <b>!h</b> בצ'אט הראשי או פותחים טיקט, ומישהו מהצוות יגיע.</p>
+    </div>
+    <div id="staff-list"></div>
+    <div class="recruit reveal">
+      <div>
+        <h3>🌱 רוצים להצטרף לצוות?</h3>
+        <p>אנחנו מגייסים! מגישים מועמדות בשרת ומחכים לתשובה מההנהלה.</p>
+      </div>
+      <a class="btn green" id="apply" href="#" target="_blank" rel="noopener">להגשת מועמדות</a>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>מוכנים להצטרף לחבורה? 🦫</h2>
+    <p>לוחצים, נכנסים, ומתחילים לצבור XP כבר מההודעה הראשונה.</p>
+    <a class="btn join" href="#" target="_blank" rel="noopener">הצטרפו ל־Capybara Gang</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© Capybara Gang</span>
+    <span id="updated"></span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+(() => {
+  const data = window.CAPY_DATA;
+  const GUILD_ID = '1563898806955937922';
+  const APPLY_URL = `https://discord.com/channels/${GUILD_ID}/1568734645397360751`;
+  const FALLBACK_INVITE = 'https://discord.gg/w8H8GUQJgv';
+  const fmt = (n) => Number(n || 0).toLocaleString('en-US');
+
+  // יוצר אלמנט בבטחה (כל הטקסט נכנס כ־textContent, כך שכינויים לא יכולים להזריק HTML)
+  function el(tag, attrs = {}, ...children) {
+    const node = document.createElement(tag);
+    for (const [key, value] of Object.entries(attrs)) {
+      if (value == null) continue;
+      if (key === 'class') node.className = value;
+      else if (key === 'style') node.style.cssText = value;
+      else if (key === 'text') node.textContent = value;
+      else node.setAttribute(key, value);
+    }
+    for (const child of children) if (child != null) node.append(child);
+    return node;
+  }
+  const avatar = (src, cls) => {
+    const img = el('img', { class: cls, alt: '', loading: 'lazy', src: src || '' });
+    img.onerror = () => { img.style.visibility = 'hidden'; };
+    return img;
+  };
+
+  document.querySelectorAll('.join').forEach((a) => { a.href = data?.invite || FALLBACK_INVITE; });
+  document.getElementById('apply').href = APPLY_URL;
+
+  if (!data) {
+    document.getElementById('board').append(el('div', { class: 'empty', text: 'הנתונים יופיעו ברגע שהבוט יעדכן אותם.' }));
+    return;
+  }
+
+  // אייקון השרת
+  for (const id of ['nav-icon', 'hero-icon']) document.getElementById(id).src = data.guild.icon || '';
+  document.getElementById('online-tag').textContent = `${fmt(data.guild.humans)} חברים כבר בפנים`;
+
+  // מספרים בהירו – עולים מ־0
+  const counts = { members: data.guild.members, drops: data.stats.drops, giveaways: data.stats.giveaways, totalXp: data.stats.totalXp };
+  document.querySelectorAll('[data-count]').forEach((node) => {
+    const target = counts[node.dataset.count] || 0;
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) { node.textContent = fmt(target); return; }
+    const start = performance.now();
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / 1400);
+      node.textContent = fmt(Math.round(target * (1 - Math.pow(1 - t, 3))));
+      if (t < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  });
+
+  // טבלת XP
+  const board = document.getElementById('board');
+  const medals = ['🥇', '🥈', '🥉'];
+  if (!data.leaderboard.length) board.append(el('div', { class: 'empty', text: 'עוד אין נתוני XP.' }));
+  data.leaderboard.forEach((user, i) => {
+    const fill = el('i');
+    board.append(el('div', { class: `row${i === 0 ? ' top1' : ''}` },
+      el('div', { class: `rank${i < 3 ? ' medal' : ''}`, text: medals[i] || String(i + 1) }),
+      avatar(user.avatar, 'avatar'),
+      el('div', { class: 'who' },
+        el('div', { class: 'name', text: user.name }),
+        el('div', { class: 'meta' },
+          el('span', { class: 'lvl', text: `רמה ${user.level}` }),
+          user.levelRole ? el('span', { style: `color:${user.levelRole.color || 'inherit'}`, text: user.levelRole.name.replace(/^Lvl \d+\s*\|\s*/, '') }) : null),
+        el('div', { class: 'bar', title: `עוד ${fmt(user.toNext)} XP לרמה הבאה` }, fill)),
+      el('div', { class: 'xp' }, el('b', { text: fmt(user.xp) }), el('span', { text: 'XP' }))));
+    requestAnimationFrame(() => setTimeout(() => { fill.style.width = `${Math.round(user.progress * 100)}%`; }, 300 + i * 80));
+  });
+
+  // רולי רמות
+  const ladder = document.getElementById('ladder');
+  for (const level of data.levels) {
+    ladder.append(el('div', {},
+      el('span', { class: 'num', text: String(level.level) }),
+      el('span', { class: 'sw', style: `background:${level.color || '#777'}` }),
+      el('span', { text: level.name.replace(/^Lvl \d+\s*\|\s*/, '') })));
+  }
+
+  // זוכים אחרונים
+  const list = document.getElementById('winner-list');
+  if (!data.winners.length) list.append(el('div', { class: 'empty', text: 'עוד אין זוכים. אולי אתם הראשונים?' }));
+  const ago = (ts) => {
+    const minutes = Math.round((Date.now() - ts) / 60000);
+    if (minutes < 60) return `לפני ${Math.max(1, minutes)} דק'`;
+    const hours = Math.round(minutes / 60);
+    if (hours < 24) return `לפני ${hours} שע'`;
+    return `לפני ${Math.round(hours / 24)} ימים`;
+  };
+  for (const win of data.winners) {
+    list.append(el('div', { class: 'win reveal' },
+      el('div', { class: 'type' }, el('span', { text: `${win.kind === 'giveaway' ? '🎉' : '🎁'} ${win.title}` }), el('span', { text: ago(win.at) })),
+      el('div', { class: 'prize', text: win.prize || 'פרס' }),
+      el('div', { class: 'names', text: win.names.join(', ') })));
+  }
+  document.getElementById('totals').append(
+    el('div', {}, '🎁 ', el('b', { text: fmt(data.stats.drops) }), ' דרופים'),
+    el('div', {}, '🎉 ', el('b', { text: fmt(data.stats.giveaways) }), ' הגרלות'),
+    el('div', {}, '✨ ', el('b', { text: fmt(data.stats.totalXp) }), ' XP חולקו'));
+
+  // צוות
+  const staffList = document.getElementById('staff-list');
+  for (const tier of data.staff) {
+    const grid = el('div', { class: 'grid staff' });
+    for (const member of tier.members) {
+      grid.append(el('div', { class: 'member', style: `--rc:${member.color || 'var(--muted)'}` },
+        avatar(member.avatar),
+        el('div', {}, el('div', { class: 'name', text: member.name }), el('div', { class: 'role', text: member.role }))));
+    }
+    staffList.append(el('div', { class: 'tier reveal' },
+      el('h3', {}, tier.name, el('span', { text: `${tier.members.length} אנשים` })), grid));
+  }
+
+  // עודכן לאחרונה
+  const updated = new Date(data.updatedAt);
+  document.getElementById('updated').textContent = `עודכן לאחרונה: ${updated.toLocaleString('he-IL', { timeZone: 'Asia/Jerusalem', dateStyle: 'short', timeStyle: 'short' })}`;
+
+  // אנימציית כניסה בגלילה
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) if (entry.isIntersecting) { entry.target.classList.add('in'); observer.unobserve(entry.target); }
+  }, { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach((node) => observer.observe(node));
+})();
+</script>
+</body>
+</html>
