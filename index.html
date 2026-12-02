@@ -1103,7 +1103,8 @@ function renderSite() {
     store.sset('capy_state', state);
     store.sset('capy_return', location.hash || '#me');
     const url = new URL('https://discord.com/oauth2/authorize');
-    url.search = new URLSearchParams({ client_id: data.clientId, response_type: 'code', scope: 'identify', redirect_uri: redirectUri(), state }).toString();
+    // prompt=none: מי שכבר אישר פעם ומחובר לדיסקורד בדפדפן הזה חוזר מיד, בלי מסך אישור
+    url.search = new URLSearchParams({ client_id: data.clientId, response_type: 'code', scope: 'identify', redirect_uri: redirectUri(), state, prompt: 'none' }).toString();
     location.href = url.toString();
   }
   function logout() {
@@ -1213,6 +1214,14 @@ function renderSite() {
     document.querySelectorAll('[data-login]').forEach((b) => b.addEventListener('click', login));
     $('nav-login').addEventListener('click', login);
     $('nav-user').addEventListener('click', () => { if (confirm('להתנתק?')) logout(); });
+    // התחברות/התנתקות בלשונית אחת מתעדכנת בכל הלשוניות הפתוחות
+    window.addEventListener('storage', async (e) => {
+      if (e.key !== TOKEN_KEY) return;
+      token = e.newValue;
+      if (!token) { profile = null; renderMe(); return; }
+      const res = await api('/api/me').catch(() => null);
+      if (res?.ok) { profile = res.profile; renderMe(); }
+    });
   }
 
   // ---------- הגשה לצוות ----------
@@ -1656,6 +1665,9 @@ function renderSite() {
 
   // ---------- אזור ההנהלה (Administrator) ----------
   let adminReady = false;
+  const aget = (p) => api(`/api/admin${p}`, { timeout: 40000 }).catch(() => null);
+  const asend = (p, body) => api(`/api/admin${p}`, { method: 'POST', body, timeout: 40000 }).catch(() => null);
+  const aTile = (v, l) => el('div', {}, el('b', { text: String(v) }), el('span', { text: l }));
   const ADMIN_TABS = {
     async overview(body) {
       const r = await api('/api/admin/overview', { timeout: 30000 }).catch(() => null);
@@ -1681,7 +1693,329 @@ function renderSite() {
           m.accountAgeDays < 7 ? el('span', { class: 'pill bad', text: `⚠️ חשבון חדש (${m.accountAgeDays} ימים)` }) : el('span', { class: 'pill', text: `חשבון בן ${fmt(m.accountAgeDays)} ימים` })));
       }
     },
+    async monthly(body) {
+      const r = await aget('/monthly');
+      if (!r?.ok) throw new Error(r?.message);
+      const cmp = (cur, prev) => {
+        if (!prev) return cur ? 'אין נתונים לחודש הקודם' : '—';
+        const d = Math.round(((cur - prev) / prev) * 100);
+        return `${d > 0 ? '▲' : d < 0 ? '▼' : '='} ${Math.abs(d)}% מהחודש הקודם (${fmt(prev)})`;
+      };
+      const t = (key, label) => el('div', {}, el('b', { text: fmt(r.current[key]) }), el('span', { text: label }),
+        el('span', { style: 'display:block;font-size:12px;color:var(--dim);margin-top:2px', text: cmp(r.current[key], r.previous[key]) }));
+      body.append(el('h4', { text: '📈 30 הימים האחרונים מול 30 הימים שלפניהם' }), el('div', { class: 'card-grid' },
+        t('messages', 'הודעות'), t('voice', 'דקות בקול'), t('joins', 'הצטרפו (ועדיין בשרת)'), t('suggestions', 'הצעות'), t('applications', 'בקשות לצוות'),
+        aTile(`${r.staff.passing}/${r.staff.total}`, 'צוות שעומד בחובות כרגע')));
+      const charts = el('div', { style: 'display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:16px' });
+      const box = () => el('div', { class: 'chart' });
+      const [c1, c2, c3] = [box(), box(), box()];
+      charts.append(c1, c2, c3);
+      body.append(charts);
+      const sum = (k) => r.daily.reduce((s, p) => s + p[k], 0);
+      chart(c1, { title: 'הודעות ביום', unit: 'הודעות', key: 'messages', points: r.daily, kind: 'bar', total: sum('messages') });
+      chart(c2, { title: 'דקות בקול ביום', unit: 'דקות', key: 'voice', points: r.daily, kind: 'bar', total: sum('voice') });
+      chart(c3, { title: 'הצטרפויות ביום', unit: 'הצטרפו', key: 'joins', points: r.daily, kind: 'bar', total: sum('joins') });
+      body.append(el('h4', { style: 'margin-top:16px', text: '🏆 10 הכי פעילים בחודש' }));
+      if (!r.top.length) body.append(el('div', { class: 'empty', text: 'אין נתונים.' }));
+      r.top.forEach((u, i) => body.append(el('div', { class: 'srow' }, el('b', { style: 'width:24px;text-align:center', text: String(i + 1) }), img(u.avatar),
+        el('div', { class: 'grow' }, el('div', { class: 't1', text: u.name }), el('div', { class: 't2', text: `💬 ${fmt(u.messages)} הודעות • 🎙️ ${fmt(u.voice)} דקות` })))));
+      body.append(el('p', { style: 'margin:12px 0 0;font-size:13px;color:var(--dim)', text: 'הצטרפויות נספרות רק למי שעדיין בשרת.' }));
+    },
+    async user(body) {
+      const out = el('div');
+      body.append(el('h4', { text: '👤 ניהול משתמש • טיימאאוט, קיק, באן, XP, רולים והיסטוריה' }),
+        userPicker((u) => showAdminUser(out, u.id), 'שם, שם משתמש או ID (גם של מי שכבר לא בשרת)'), out);
+    },
+    async staff(body) {
+      const r = await aget('/staff');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: `👔 ניהול צוות (${r.list.length})` }),
+        el('p', { style: 'margin:0 0 6px;color:var(--dim);font-size:14px', text: 'כמו לוח הדרגות בדיסקורד: רולי הבונוס מתעדכנים לבד ונשלחת הודעה לחדר הדיווחים.' }));
+      for (const s of r.list) {
+        const sel = el('select', { class: 'in', style: 'max-width:200px' });
+        for (const rank of r.ranks) sel.append(el('option', { value: rank.id, text: rank.name, selected: rank.id === s.rankId ? '' : null }));
+        if (!s.rankId) sel.prepend(el('option', { value: '', text: 'ללא דרגה', selected: '' }));
+        const msg = el('div', { class: 'msg' });
+        const go = async (action, roleId) => {
+          setMsg(msg, 'מעדכן...', true);
+          const res = await asend('/staff', { userId: s.id, action, roleId });
+          setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+          if (res?.ok) setTimeout(() => openAdminTab('staff'), 1800);
+        };
+        const update = button('💾 עדכון דרגה', 'orange', () => {
+          const rank = r.ranks.find((x) => x.id === sel.value);
+          if (!rank || rank.id === s.rankId) { setMsg(msg, 'בחרו דרגה אחרת.', false); return; }
+          const action = rank.position > s.position ? 'up' : 'down';
+          if (confirm(`${action === 'up' ? 'להעלות' : 'להוריד'} את ${s.name} לדרגה ${rank.name}?`)) go(action, rank.id);
+        });
+        const remove = button('🚪 הסרה מהצוות', 'red', () => { if (confirm(`להסיר את ${s.name} מהצוות? כל רולי הצוות יורדו.`)) go('remove'); });
+        body.append(el('div', { class: 'srow', style: 'flex-wrap:wrap' }, img(s.avatar),
+          el('div', { class: 'grow' }, el('div', { class: 't1', text: s.name }), el('div', { class: 't2', text: s.rankName })),
+          el('div', { style: 'display:flex;gap:6px;flex-wrap:wrap;align-items:center' }, sel, update, remove), el('div', { style: 'flex-basis:100%' }, msg)));
+      }
+    },
+    async apps(body) {
+      const r = await aget('/applications');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: `📨 בקשות פתוחות לצוות (${r.list.length})` }));
+      if (!r.list.length) body.append(el('div', { class: 'empty', text: 'אין בקשות פתוחות 🎉' }));
+      const statusText = { pending_claim: 'מחכה שאיש צוות ייקח', in_progress: 'עונה על השאלות בטיקט', pending_review: 'מחכה להחלטה' };
+      for (const a of r.list) {
+        const card = el('div', { class: 'app' },
+          el('div', { class: 'srow', style: 'padding:0;border:0' }, img(a.applicant.avatar),
+            el('div', { class: 'grow' }, el('div', { class: 't1', text: a.applicant.name }), el('div', { class: 't2', text: `${ago2(a.createdAt)} • ${a.source === 'website' ? 'מהאתר' : 'מדיסקורד'}` })),
+            el('span', { class: `pill ${a.status === 'pending_review' ? 'warn' : ''}`, text: statusText[a.status] || a.status })));
+        const det = el('details', {}, el('summary', { text: 'התשובות' }));
+        for (const qa of a.answers) det.append(el('div', { class: 'qa' }, el('b', { text: qa.label }), el('span', { text: qa.text || '—' })));
+        card.append(det);
+        if (a.status === 'pending_review' && !a.mine) {
+          const sel = el('select', { class: 'in' }, el('option', { value: '', text: 'בחרו רול לקבלה...' }));
+          for (const role of r.roles) sel.append(el('option', { value: role.id, text: role.name }));
+          const msg = el('div', { class: 'msg' });
+          const act = async (decision) => {
+            if (decision === 'accept' && !sel.value) { setMsg(msg, 'צריך לבחור רול.', false); return; }
+            if (!confirm(decision === 'accept' ? 'לקבל את הבקשה ולתת את הרול?' : 'לדחות את הבקשה?')) return;
+            setMsg(msg, 'מטפל...', true);
+            const res = await asend('/applications', { channelId: a.channelId, decision, roleId: sel.value });
+            setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+            if (res?.ok) setTimeout(() => openAdminTab('apps'), 1500);
+          };
+          card.append(el('div', { class: 'acts' }, sel, button('✅ קבלה', 'green', () => act('accept')), button('❌ דחייה', 'red', () => act('reject'))), msg);
+        } else if (a.mine) card.append(el('p', { class: 't2', style: 'margin:6px 0 0;color:var(--dim)', text: 'זו הבקשה שלך, אי אפשר לבדוק אותה.' }));
+        body.append(card);
+      }
+    },
+    async breaks(body) {
+      const r = await aget('/breaks');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: '🏖️ דיווחי הפסקה (30 הימים האחרונים)' }));
+      if (!r.list.length) body.append(el('div', { class: 'empty', text: 'אף אחד לא בהפסקה.' }));
+      for (const b of r.list) {
+        body.append(el('div', { class: 'srow', style: 'align-items:flex-start' }, img(b.avatar),
+          el('div', { class: 'grow' }, el('div', { class: 't1', text: b.name }), el('div', { style: 'font-size:14px;color:var(--muted);white-space:pre-wrap', text: b.text }), el('div', { class: 't2', text: ago2(b.at) }))));
+      }
+    },
+    async blocks(body) {
+      const r = await aget('/blocks');
+      if (!r?.ok) throw new Error(r?.message);
+      const list = (title, items, type) => {
+        body.append(el('h4', { style: 'margin-top:16px', text: `${title} (${items.length})` }));
+        if (!items.length) body.append(el('div', { class: 'empty', text: 'אין.' }));
+        for (const x of items) {
+          const un = button(type === 'ban' ? '♻️ הסרת באן' : '✅ הסרת חסימה', 'ghost', async () => {
+            if (!confirm(`להסיר את ${type === 'ban' ? 'הבאן' : 'החסימה'} של ${x.name}?`)) return;
+            const reason = type === 'ban' ? prompt('סיבה להסרת הבאן:') : '';
+            if (type === 'ban' && !reason) return;
+            const res = type === 'ban' ? await asend('/moderate', { action: 'unban', userId: x.id, reason }) : await asend('/blocks', { type, userId: x.id, block: false });
+            alert(res?.message || 'השירות לא זמין.');
+            if (res?.ok) openAdminTab('blocks');
+          });
+          body.append(el('div', { class: 'srow' }, el('div', { class: 'grow' }, el('div', { class: 't1', text: x.name }),
+            el('div', { class: 't2', text: [x.reason && `סיבה: ${x.reason}`, x.by && `ע"י ${x.by}`, x.at && ago2(x.at)].filter(Boolean).join(' • ') || `ID ${x.id}` })), un));
+        }
+      };
+      // חסימה חדשה
+      const type = el('select', { class: 'in', style: 'max-width:200px' }, el('option', { value: 'help', text: 'חסימה מ־!h (עזרה)' }), el('option', { value: 'ticket', text: 'חסימה מטיקטים' }));
+      const reason = el('input', { class: 'in', placeholder: 'סיבה', maxlength: '300' });
+      const msg = el('div', { class: 'msg' });
+      body.append(el('h4', { text: '➕ חסימה חדשה' }), el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px' }, type, reason),
+        userPicker(async (u) => {
+          if (!confirm(`לחסום את ${u.name}?`)) return;
+          const res = await asend('/blocks', { type: type.value, userId: u.id, block: true, reason: reason.value });
+          setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+          if (res?.ok) setTimeout(() => openAdminTab('blocks'), 1200);
+        }), msg);
+      list('🆘 חסומים מ־!h', r.help, 'help');
+      list('🎫 חסומים מטיקטים', r.ticket, 'ticket');
+      list('🔨 באנים', r.bans, 'ban');
+    },
+    async say(body) {
+      const r = await aget('/channels');
+      if (!r?.ok) throw new Error(r?.message);
+      const sel = el('select', { class: 'in', required: '' }, el('option', { value: '', text: 'בחרו חדר...' }));
+      let lastCat = null;
+      let group = sel;
+      for (const c of r.list) {
+        if (c.category !== lastCat) { group = el('optgroup', { label: c.category || 'בלי קטגוריה' }); sel.append(group); lastCat = c.category; }
+        group.append(el('option', { value: c.id, text: `#${c.name}` }));
+      }
+      const text = el('textarea', { class: 'in', maxlength: '2000', required: '', placeholder: 'מה הבוט יכתוב? (אפשר עיצוב של דיסקורד: **מודגש**, # כותרת...)', style: 'min-height:140px' });
+      const msg = el('div', { class: 'msg' });
+      const form = el('form', {}, el('h4', { text: '📢 הודעה בשם הבוט' }),
+        el('p', { style: 'margin:0 0 10px;color:var(--dim);font-size:14px', text: 'ההודעה נשלחת בלי תיוגים (@everyone לא יתייג), ונרשמת בלוג message-log ובלוג הפעולות.' }),
+        sel, el('div', { style: 'height:8px' }), text, el('button', { class: 'btn small orange', type: 'submit', text: 'שליחה', style: 'margin-top:10px' }), msg);
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (!confirm('לשלוח את ההודעה בשם הבוט?')) return;
+        const res = await asend('/say', { channelId: sel.value, content: text.value });
+        setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+        if (res?.ok) text.value = '';
+      });
+      body.append(form);
+    },
+    async settings(body) {
+      const r = await aget('/settings');
+      if (!r?.ok) throw new Error(r?.message);
+      const mode = el('select', { class: 'in', style: 'max-width:260px' },
+        el('option', { value: 'open', text: '🟢 פתוח לכולם' }), el('option', { value: 'limited', text: '🟡 מספר מקומות מוגבל' }), el('option', { value: 'closed', text: '🔴 סגור' }));
+      mode.value = r.applications.mode;
+      const remaining = el('input', { class: 'in', type: 'number', min: '1', max: '100', style: 'max-width:140px', value: String(r.applications.remaining || 5) });
+      const remRow = el('label', { style: 'display:flex;gap:8px;align-items:center;margin-top:8px' }, el('span', { text: 'כמה מקומות:' }), remaining);
+      const syncRem = () => { remRow.hidden = mode.value !== 'limited'; };
+      mode.addEventListener('change', syncRem); syncRem();
+      const sug = el('input', { class: 'in', type: 'number', min: '0', max: '20', style: 'max-width:140px', value: String(r.suggestionsPerDay) });
+      const chat = el('input', { class: 'in', type: 'number', min: '0', max: '200', style: 'max-width:140px', value: String(r.chatPerDay) });
+      const row = (label, input, hint) => el('div', { style: 'margin-top:14px' }, el('div', { class: 't1', text: label }), hint ? el('div', { class: 't2', style: 'color:var(--dim);font-size:13px;margin-bottom:6px', text: hint }) : null, input);
+      const msg = el('div', { class: 'msg' });
+      const form = el('form', {}, el('h4', { text: '⚙️ הגדרות' }),
+        row('📨 הגשת בקשות לצוות', el('div', {}, mode, remRow), 'הלוח בדיסקורד מתעדכן לבד. במצב "מוגבל" ההגשות נסגרות כשהמקומות נגמרים.'),
+        row('💡 כמה הצעות כל ממבר יכול לשלוח מהאתר ביום', sug),
+        row('🦫 כמה הודעות לעוזר באתר ביום (כשה־AI מופעל)', chat),
+        el('button', { class: 'btn small orange', type: 'submit', text: '💾 שמירה', style: 'margin-top:16px' }), msg);
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const res = await asend('/settings', { applications: { mode: mode.value, remaining: +remaining.value }, suggestionsPerDay: +sug.value, chatPerDay: +chat.value });
+        setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+      });
+      body.append(form);
+    },
+    async log(body) {
+      const r = await aget('/log');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: '📜 כל מה שנעשה מהאתר' }),
+        el('p', { style: 'margin:0 0 6px;color:var(--dim);font-size:14px', text: 'פעולות הנהלה, קבלה/דחייה לצוות, הודעות בשם הבוט ופעולות מפתחים. 200 האחרונות.' }));
+      if (!r.list.length) body.append(el('div', { class: 'empty', text: 'עוד לא נעשו פעולות מהאתר.' }));
+      for (const e of r.list) {
+        body.append(el('div', { class: 'srow', style: 'align-items:flex-start' }, el('div', { class: 'grow' },
+          el('div', { class: 't1', text: `${e.action}${e.targetName ? ` • ${e.targetName}` : ''}` }),
+          e.details ? el('div', { style: 'font-size:14px;color:var(--muted);white-space:pre-wrap', text: e.details }) : null,
+          el('div', { class: 't2', text: `ע"י ${e.byName} • ${new Date(e.at).toLocaleString('he-IL', { timeZone: 'Asia/Jerusalem' })}` }))));
+      }
+    },
   };
+
+  // חיפוש משתמש ובחירה (אחד → נבחר מיד, כמה → רשימה)
+  function userPicker(onPick, placeholder) {
+    const wrap = el('div');
+    const form = el('form', { style: 'display:flex;gap:10px' });
+    const input = el('input', { class: 'in', placeholder: placeholder || 'שם, שם משתמש או ID', minlength: '2', required: '' });
+    const results = el('div');
+    form.append(input, el('button', { class: 'btn small orange', type: 'submit', text: 'חיפוש', style: 'margin:0' }));
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const q = input.value.trim();
+      results.replaceChildren();
+      const r = await aget(`/users?q=${encodeURIComponent(q)}`);
+      if (!r?.results?.length) {
+        if (/^\d{17,20}$/.test(q)) { onPick({ id: q, name: q }); return; } // אולי כבר לא בשרת
+        results.append(el('div', { class: 'empty', text: 'לא נמצא.' })); return;
+      }
+      if (r.results.length === 1) { onPick(r.results[0]); return; }
+      for (const u of r.results) {
+        const row = el('div', { class: 'srow', style: 'cursor:pointer' }, img(u.avatar), el('div', { class: 'grow' }, el('div', { class: 't1', text: u.name }), el('div', { class: 't2', text: `@${u.username}` })));
+        row.addEventListener('click', () => { results.replaceChildren(); onPick(u); });
+        results.append(row);
+      }
+    });
+    wrap.append(form, results);
+    return wrap;
+  }
+
+  async function showAdminUser(container, id) {
+    container.replaceChildren(el('div', { class: 'empty', text: 'טוען...' }));
+    const [h, roles] = await Promise.all([aget(`/history?id=${encodeURIComponent(id)}`), aget(`/roles?id=${encodeURIComponent(id)}`)]);
+    container.replaceChildren();
+    if (!h?.ok) { container.append(el('div', { class: 'empty', text: h?.message || 'שגיאה.' })); return; }
+    const reload = () => setTimeout(() => showAdminUser(container, id), 1200);
+    const u = h.user;
+    const when = (ts) => new Date(ts).toLocaleString('he-IL', { timeZone: 'Asia/Jerusalem' });
+    container.append(el('div', { class: 'srow', style: 'border:0;margin-top:10px;flex-wrap:wrap' }, img(u.avatar),
+      el('div', { class: 'grow' }, el('div', { class: 't1', style: 'font-size:18px', text: u.name }), el('div', { class: 't2', text: `@${u.username} • ID ${u.id}` })),
+      !h.inServer ? el('span', { class: 'pill warn', text: 'לא בשרת' }) : null,
+      h.banned ? el('span', { class: 'pill bad', text: '🔨 בבאן' }) : null,
+      h.timeoutUntil ? el('span', { class: 'pill bad', text: `🔇 בטיימאאוט עד ${when(h.timeoutUntil)}` }) : null,
+      h.blocks.help ? el('span', { class: 'pill warn', text: '🚫 חסום מ־!h' }) : null,
+      h.blocks.ticket ? el('span', { class: 'pill warn', text: '🚫 חסום מטיקטים' }) : null));
+    container.append(el('div', { class: 'card-grid' }, aTile(fmt(h.xp), 'XP'), aTile(h.joinedAt ? dateIL(h.joinedAt) : '—', 'הצטרף לשרת'), aTile(dateIL(h.createdAt), 'החשבון נוצר'),
+      aTile(h.events.length, 'אירועים בלוג של דיסקורד')));
+
+    // 👮 פעולות
+    const reason = el('input', { class: 'in', placeholder: 'סיבה (חובה)', maxlength: '400' });
+    const minutes = el('select', { class: 'in', style: 'max-width:150px' }, ...[[5, '5 דקות'], [10, '10 דקות'], [60, 'שעה'], [360, '6 שעות'], [1440, 'יום'], [10080, 'שבוע'], [40320, '28 ימים']].map(([v, t]) => el('option', { value: String(v), text: t })));
+    const delMsgs = el('input', { type: 'checkbox' });
+    const msg = el('div', { class: 'msg' });
+    const mod = async (action, question) => {
+      if (reason.value.trim().length < 3) { setMsg(msg, 'צריך לכתוב סיבה.', false); return; }
+      if (!confirm(question)) return;
+      setMsg(msg, 'מבצע...', true);
+      const res = await asend('/moderate', { action, userId: u.id, reason: reason.value, minutes: +minutes.value, deleteDays: delMsgs.checked ? 1 : 0 });
+      setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+      if (res?.ok) reload();
+    };
+    const acts = el('div', { class: 'acts', style: 'flex-wrap:wrap' });
+    if (h.inServer) {
+      acts.append(minutes, button('🔇 טיימאאוט', 'orange', () => mod('timeout', `לתת ל־${u.name} טיימאאוט ל־${minutes.selectedOptions[0].text}?`)));
+      if (h.timeoutUntil) acts.append(button('🔊 הסרת טיימאאוט', 'green', () => mod('untimeout', `להסיר את הטיימאאוט של ${u.name}?`)));
+      acts.append(button('👢 קיק', 'red', () => mod('kick', `להוציא את ${u.name} מהשרת?`)),
+        button('🔨 באן', 'red', () => mod('ban', `לתת ל־${u.name} באן?`)), el('label', { style: 'display:flex;gap:4px;align-items:center;font-size:13px' }, delMsgs, 'למחוק הודעות מהיום האחרון'));
+    }
+    if (h.banned) acts.append(button('♻️ הסרת באן', 'green', () => mod('unban', `להסיר את הבאן של ${u.name}?`)));
+    container.append(el('h4', { style: 'margin-top:18px', text: '👮 פעולות' }), reason, acts, msg);
+
+    // ⭐ XP
+    if (h.inServer) {
+      const amount = el('input', { class: 'in', type: 'number', min: '1', max: '1000000', placeholder: 'כמות', style: 'max-width:140px' });
+      const xpReason = el('input', { class: 'in', placeholder: 'סיבה (חובה)', maxlength: '400' });
+      const xpMsg = el('div', { class: 'msg' });
+      const xp = async (sign) => {
+        const n = Math.abs(Math.round(+amount.value));
+        if (!n) { setMsg(xpMsg, 'צריך כמות.', false); return; }
+        if (!confirm(`${sign > 0 ? 'להוסיף' : 'להוריד'} ${fmt(n)} XP ${sign > 0 ? 'ל' : 'מ'}${u.name}?`)) return;
+        const res = await asend('/xp', { userId: u.id, amount: sign * n, reason: xpReason.value });
+        setMsg(xpMsg, res?.message || 'השירות לא זמין.', res?.ok);
+        if (res?.ok) reload();
+      };
+      container.append(el('h4', { style: 'margin-top:18px', text: '⭐ XP' }), el('div', { class: 'acts', style: 'flex-wrap:wrap' }, amount, xpReason,
+        button('➕ הוספה', 'green', () => xp(1)), button('➖ הורדה', 'red', () => xp(-1))), xpMsg);
+    }
+
+    // 🎭 רולים
+    if (roles?.ok) {
+      const box = el('div', { style: 'display:flex;flex-wrap:wrap;gap:6px' });
+      for (const role of roles.roles) {
+        const b = el('button', { type: 'button', class: `pill ${role.has ? 'ok' : ''}`, style: `cursor:pointer;border:1px solid var(--line);${role.color ? `color:${role.color}` : ''}`, text: `${role.has ? '✔️ ' : '＋ '}${role.name}` });
+        b.addEventListener('click', async () => {
+          if (!confirm(`${role.has ? 'להוריד' : 'לתת'} את הרול ${role.name} ${role.has ? 'מ' : 'ל'}${u.name}?`)) return;
+          const res = await asend('/roles', { userId: u.id, roleId: role.id, add: !role.has });
+          alert(res?.message || 'השירות לא זמין.');
+          if (res?.ok) showAdminUser(container, id);
+        });
+        box.append(b);
+      }
+      container.append(el('h4', { style: 'margin-top:18px', text: '🎭 רולים • לחיצה נותנת/מורידה' }), box);
+      if (roles.locked.length) container.append(el('p', { style: 'margin:8px 0 0;font-size:13px;color:var(--dim)', text: `רולים שאי אפשר לשנות מכאן (גבוהים מדי / של בוטים): ${roles.locked.join(', ')}` }));
+    }
+
+    // 📜 היסטוריה
+    container.append(el('h4', { style: 'margin-top:18px', text: `📜 היסטוריה מהלוג של דיסקורד (${h.events.length})` }));
+    if (!h.auditOk) container.append(el('p', { class: 'note', text: 'לבוט אין הרשאה לקרוא את הלוג של דיסקורד (View Audit Log).' }));
+    if (!h.events.length) container.append(el('div', { class: 'empty', text: 'אין טיימאאוטים, קיקים, באנים או שינויי רולים אחרונים.' }));
+    for (const e of h.events) {
+      container.append(el('div', { class: 'srow', style: 'align-items:flex-start' }, el('div', { class: 'grow' },
+        el('div', { class: 't1', text: `${e.label}${e.details ? ` • ${e.details}` : ''}` }),
+        e.reason ? el('div', { style: 'font-size:14px;color:var(--muted)', text: `סיבה: ${e.reason}` }) : null,
+        el('div', { class: 't2', text: `ע"י ${e.by} • ${when(e.at)}` }))));
+    }
+    if (h.siteActions.length) {
+      container.append(el('h4', { style: 'margin-top:18px', text: '🌐 פעולות מהאתר' }));
+      for (const e of h.siteActions) container.append(el('div', { class: 'srow' }, el('div', { class: 'grow' }, el('div', { class: 't1', text: e.action }),
+        el('div', { class: 't2', text: `${e.details ? `${e.details} • ` : ''}ע"י ${e.byName} • ${ago2(e.at)}` }))));
+    }
+    container.append(el('h4', { style: 'margin-top:18px', text: `🗒️ הערות צוות (${h.notes.length})` }));
+    if (!h.notes.length) container.append(el('div', { class: 'empty', text: 'אין הערות. (מוסיפים הערות באזור הצוות → משתמשים)' }));
+    for (const n of h.notes) container.append(el('div', { class: 'note' }, el('div', { class: 'by' }, el('span', { text: `${n.authorName} • ${ago2(n.at)}` })), document.createTextNode(n.text)));
+  }
+
   async function openAdminTab(name) {
     document.querySelectorAll('#atabs [data-at]').forEach((b) => b.classList.toggle('on', b.dataset.at === name));
     const body = $('abody');
