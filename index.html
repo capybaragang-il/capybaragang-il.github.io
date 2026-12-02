@@ -458,12 +458,21 @@
     <div id="me-area" class="me-grid" hidden>
       <div class="panel me-card">
         <div class="me-head"><img id="me-avatar" alt="" src=""><div><div class="name" id="me-name"></div><div class="sub" id="me-sub"></div></div></div>
-        <div class="kv">
-          <div><b id="me-level"></b><span>רמה</span></div>
-          <div><b id="me-xp"></b><span>XP</span></div>
-          <div><b id="me-rank"></b><span>מקום בטבלה</span></div>
+        <div id="me-xp-box">
+          <div class="kv">
+            <div><b id="me-level"></b><span>רמה</span></div>
+            <div><b id="me-xp"></b><span>XP</span></div>
+            <div><b id="me-rank"></b><span>מקום בטבלה</span></div>
+          </div>
+          <div style="margin-top:12px"><div class="bar" style="height:9px"><i id="me-bar"></i></div><div class="sub" id="me-next" style="margin-top:6px;font-size:13px;color:var(--dim)"></div></div>
         </div>
-        <div><div class="bar" style="height:9px"><i id="me-bar"></i></div><div class="sub" id="me-next" style="margin-top:6px;font-size:13px;color:var(--dim)"></div></div>
+        <div id="me-basic-box">
+          <div class="kv" style="grid-template-columns:1fr 1fr">
+            <div><b id="me-days"></b><span>ימים בשרת</span></div>
+            <div><b id="me-joined"></b><span>הצטרפת</span></div>
+          </div>
+          <p style="margin:12px 0 0;font-size:13px;color:var(--dim)">🔒 את ה־XP רק הצוות יכול לבדוק. כותבים <b>!h</b> בצ'אט הראשי ואיש צוות יבדוק לכם.</p>
+        </div>
       </div>
       <div class="panel">
         <h3>🎂 יום ההולדת שלי</h3>
@@ -492,6 +501,15 @@
           <button class="btn orange" type="submit">שליחה לחדר ההצעות</button>
         </form>
         <div class="msg" id="sug-msg"></div>
+      </div>
+      <div class="panel" id="staff-tools" style="grid-column:1/-1" hidden>
+        <h3>🔍 בדיקת XP של חבר <span style="font-size:13px;font-weight:500;color:var(--dim)">• רק לצוות</span></h3>
+        <form id="lookup-form" style="display:flex;gap:10px">
+          <input class="in" id="lookup-q" placeholder="שם או שם משתמש של החבר" minlength="2" required>
+          <button class="btn orange" type="submit" style="margin:0;width:auto;white-space:nowrap">בדיקה</button>
+        </form>
+        <div class="msg" id="lookup-msg"></div>
+        <div id="lookup-results" class="grid" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px"></div>
       </div>
     </div>
   </div>
@@ -834,11 +852,21 @@ function renderSite() {
     $('me-avatar').src = profile.avatar;
     $('me-name').textContent = profile.name;
     $('me-sub').textContent = `@${profile.username} • ${fmt(profile.daysInServer)} ימים בשרת`;
-    $('me-level').textContent = profile.level;
-    $('me-xp').textContent = fmt(profile.xp);
-    $('me-rank').textContent = profile.rank ? `#${profile.rank}` : '—';
-    $('me-bar').style.width = `${Math.round(profile.progress * 100)}%`;
-    $('me-next').textContent = `עוד ${fmt(profile.toNext)} XP לרמה ${profile.level + 1}`;
+    // XP רק לצוות ומעלה
+    $('me-xp-box').hidden = !profile.isStaff;
+    $('me-basic-box').hidden = profile.isStaff;
+    $('staff-tools').hidden = !profile.isStaff;
+    $('me-days').textContent = fmt(profile.daysInServer);
+    $('me-joined').textContent = new Date(profile.joinedAt).toLocaleDateString('he-IL', { timeZone: 'Asia/Jerusalem' });
+    if (profile.isStaff) {
+      $('me-level').textContent = profile.level;
+      $('me-xp').textContent = fmt(profile.xp);
+      $('me-rank').textContent = profile.rank ? `#${profile.rank}` : '—';
+      $('me-bar').style.width = `${Math.round(profile.progress * 100)}%`;
+      $('me-next').textContent = `עוד ${fmt(profile.toNext)} XP לרמה ${profile.level + 1}`;
+    }
+    const chip = $('chat-chips').querySelector('button');
+    chip.textContent = profile.isStaff ? 'כמה XP יש לי?' : 'כמה זמן אני בשרת?';
     const b = profile.birthday;
     $('bday-saved').hidden = !b;
     $('bday-form').hidden = Boolean(b);
@@ -878,6 +906,24 @@ function renderSite() {
       btn.disabled = false;
       setMsg($('sug-msg'), res?.message || 'השירות לא זמין כרגע.', res?.ok);
       if (res?.ok) { $('sug-title').value = ''; $('sug-desc').value = ''; }
+    });
+    $('lookup-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = e.submitter; btn.disabled = true;
+      const res = await api(`/api/lookup?q=${encodeURIComponent($('lookup-q').value)}`).catch(() => null);
+      btn.disabled = false;
+      const box = $('lookup-results');
+      box.replaceChildren();
+      if (!res?.ok) { setMsg($('lookup-msg'), res?.message || 'השירות לא זמין כרגע.', false); return; }
+      setMsg($('lookup-msg'), res.results.length ? '' : 'לא נמצא חבר בשם הזה.', false);
+      for (const r of res.results) {
+        const img = el('img', { alt: '', src: r.avatar, style: 'width:42px;height:42px;border-radius:50%' });
+        img.onerror = () => { img.style.visibility = 'hidden'; };
+        box.append(el('div', { class: 'member' }, img,
+          el('div', {}, el('div', { class: 'name', text: r.name }),
+            el('div', { class: 'role', style: 'color:var(--muted)', text: `רמה ${r.level} • ${fmt(r.xp)} XP${r.rank ? ` • מקום ${r.rank}` : ''}` }),
+            el('div', { style: 'font-size:12px;color:var(--dim)', text: `@${r.username} • ${fmt(r.daysInServer)} ימים בשרת` }))));
+      }
     });
     document.querySelectorAll('[data-login]').forEach((b) => b.addEventListener('click', login));
     $('nav-login').addEventListener('click', login);
@@ -1019,7 +1065,7 @@ function renderSite() {
         el('p', { text: 'היי! אני קפיברה מגניבה, העוזר של השרת. כדי לדבר איתי צריך להתחבר עם דיסקורד.' }),
         (() => { const b = el('button', { class: 'btn', type: 'button', text: 'התחברות עם דיסקורד' }); b.addEventListener('click', login); return b; })()));
     } else if (!chatHistory.length) {
-      log.replaceChildren(el('div', { class: 'bubble bot', text: `היי ${profile.name}! 👋 אני קפיברה מגניבה. אפשר לשאול אותי על השרת, לבדוק את ה־XP שלך או לשמור יום הולדת (למשל: "תשמור יום הולדת 14/3").` }));
+      log.replaceChildren(el('div', { class: 'bubble bot', text: `היי ${profile.name}! 👋 אני קפיברה מגניבה. אפשר לשאול אותי על השרת או לשמור יום הולדת (למשל: "תשמור יום הולדת 14/3").${profile.isStaff ? '\nכצוות אפשר גם: "כמה XP יש ל[שם]?"' : ''}` }));
     }
   }
   async function sendChat(text) {
@@ -1045,7 +1091,7 @@ function renderSite() {
           : part.startsWith('`') ? el('code', { text: part.slice(1, -1), style: 'background:var(--card);padding:1px 5px;border-radius:5px' })
           : document.createTextNode(part)));
       if (typeof res.remaining === 'number') $('chat-sub').textContent = `העוזר של השרת • נשארו ${res.remaining} הודעות היום`;
-      if (/יום הולדת|XP|הצעה/.test(text)) refreshProfile();
+      if (/יום הולדת|הצעה/.test(text)) refreshProfile();
     } else {
       chatHistory.pop();
       wait.className = 'bubble bot';
