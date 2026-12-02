@@ -1,6 +1,6 @@
 // נוצר אוטומטית ע"י הבוט (website-export.js) – לא לערוך ידנית
 window.CAPY_DATA = {
-  "updatedAt": 1796219640183,
+  "updatedAt": 1796219925447,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "guild": {
     "name": "Capybara Gang",
@@ -15,16 +15,16 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 25,
     "giveaways": 10,
-    "totalXp": 18041
+    "totalXp": 18047
   },
   "leaderboard": [
     {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
-      "xp": 5710,
+      "xp": 5713,
       "level": 9,
-      "progress": 0.28,
-      "toNext": 540,
+      "progress": 0.284,
+      "toNext": 537,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -57,10 +57,10 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 2910,
+      "xp": 2913,
       "level": 5,
-      "progress": 0.5466666666666666,
-      "toNext": 340,
+      "progress": 0.5506666666666666,
+      "toNext": 337,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
