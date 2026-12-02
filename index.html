@@ -3,7 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Capybara Gang</title>
+<title>Capybara Gang – שרת דיסקורד ישראלי | קפיברה גאנג</title>
+<link rel="canonical" href="https://capybaragang-il.github.io/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Capybara Gang">
+<meta property="og:title" content="Capybara Gang – שרת דיסקורד ישראלי">
+<meta property="og:description" content="קהילת דיסקורד ישראלית: חדרי קול, משחקים, דרופים, הגרלות, אירועים וקפיברה משלכם באתר.">
+<meta property="og:url" content="https://capybaragang-il.github.io/">
+<meta property="og:image" content="https://capybaragang-il.github.io/icon-512.png">
+<meta property="og:locale" content="he_IL">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Capybara Gang","alternateName":["קפיברה גאנג","Capybara Gang IL"],"url":"https://capybaragang-il.github.io/","inLanguage":"he"}</script>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#15110e">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -11,7 +22,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Capybara Gang">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="description" content="Capybara Gang – שרת דיסקורד ישראלי עם דרופים, הגרלות, משחקים, רמות והמון קפיברות.">
+<meta name="description" content="Capybara Gang (קפיברה גאנג) – שרת דיסקורד ישראלי: חדרי קול, משחקים נגד חברים, דרופים והגרלות כל שבוע, לוח אירועים, ורמות ו־XP. מצטרפים בלחיצה ומגדלים קפיברה משלכם באתר.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&display=swap" rel="stylesheet">
@@ -949,7 +960,6 @@
     </div>
     <div class="stabs" id="stabs">
       <button type="button" data-st="me">📊 הפעילות שלי</button>
-      <button type="button" data-st="team">👥 כל הצוות</button>
       <button type="button" data-st="users">🔍 משתמשים</button>
       <button type="button" data-st="sugs">💡 הצעות</button>
       <button type="button" data-st="tickets">🎫 טיקטים</button>
@@ -973,6 +983,7 @@
       <button type="button" data-at="user">👤 ניהול משתמש</button>
       <button type="button" data-at="events">📅 לוח אירועים</button>
       <button type="button" data-at="staff">👔 ניהול צוות</button>
+      <button type="button" data-at="team">👥 חובות הצוות</button>
       <button type="button" data-at="apps">📨 בקשות לצוות</button>
       <button type="button" data-at="breaks">🏖️ הפסקות</button>
       <button type="button" data-at="blocks">🚫 חסימות ובאנים</button>
@@ -1523,18 +1534,6 @@ function renderSite() {
       const ok = a.messages >= a.needMessages && a.voice >= a.needVoice;
       body.append(el('span', { class: `pill ${ok ? 'ok' : 'warn'}`, text: ok ? '✅ עומד בחובות' : `⏳ חסר עוד ${fmt(Math.max(0, a.needMessages - a.messages))} הודעות ו־${fmt(Math.max(0, a.needVoice - a.voice))} דקות` }));
     },
-    async team(body) {
-      const r = await sget('/team');
-      if (!r?.ok) throw new Error(r?.message);
-      body.append(el('h4', { text: `👥 חובות הצוות • ${r.rows.filter((x) => x.passed).length}/${r.rows.length} עומדים` }),
-        el('p', { style: 'margin:0 0 6px;color:var(--dim);font-size:14px', text: `מ־${dateIL(r.start)} עד ${dateIL(r.end)} • ההנהלה פטורה` }));
-      if (!r.rows.length) body.append(el('div', { class: 'empty', text: 'אין אנשי צוות עם חובות.' }));
-      for (const x of r.rows) {
-        body.append(el('div', { class: 'srow' }, img(x.avatar),
-          el('div', { class: 'grow' }, el('div', { class: 't1', text: x.name }), el('div', { class: 't2', text: `${x.rank} • 💬 ${fmt(x.messages)}/${x.needMessages} • 🎙️ ${fmt(x.voice)}/${x.needVoice}` })),
-          el('span', { class: `pill ${x.passed ? 'ok' : (x.messages / x.needMessages + x.voice / x.needVoice) / 2 < 0.4 ? 'bad' : 'warn'}`, text: x.passed ? '✅ עומד' : (x.messages / x.needMessages + x.voice / x.needVoice) / 2 < 0.4 ? '🔴 בסיכון' : '⏳ בדרך' })));
-      }
-    },
     async users(body) {
       const form = el('form', { style: 'display:flex;gap:10px' });
       const input = el('input', { class: 'in', placeholder: 'שם, שם משתמש או ID', minlength: '2', required: '' });
@@ -1896,6 +1895,18 @@ function renderSite() {
         body.append(el('div', { class: 'srow', style: 'flex-wrap:wrap' }, img(s.avatar),
           el('div', { class: 'grow' }, el('div', { class: 't1', text: s.name }), el('div', { class: 't2', text: s.rankName })),
           el('div', { style: 'display:flex;gap:6px;flex-wrap:wrap;align-items:center' }, sel, update, remove), el('div', { style: 'flex-basis:100%' }, msg)));
+      }
+    },
+    async team(body) {
+      const r = await aget('/team');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: `👥 חובות הצוות • ${r.rows.filter((x) => x.passed).length}/${r.rows.length} עומדים` }),
+        el('p', { style: 'margin:0 0 6px;color:var(--dim);font-size:14px', text: `מ־${dateIL(r.start)} עד ${dateIL(r.end)} • ההנהלה פטורה` }));
+      if (!r.rows.length) body.append(el('div', { class: 'empty', text: 'אין אנשי צוות עם חובות.' }));
+      for (const x of r.rows) {
+        body.append(el('div', { class: 'srow' }, img(x.avatar),
+          el('div', { class: 'grow' }, el('div', { class: 't1', text: x.name }), el('div', { class: 't2', text: `${x.rank} • 💬 ${fmt(x.messages)}/${x.needMessages} • 🎙️ ${fmt(x.voice)}/${x.needVoice}` })),
+          el('span', { class: `pill ${x.passed ? 'ok' : (x.messages / x.needMessages + x.voice / x.needVoice) / 2 < 0.4 ? 'bad' : 'warn'}`, text: x.passed ? '✅ עומד' : (x.messages / x.needMessages + x.voice / x.needVoice) / 2 < 0.4 ? '🔴 בסיכון' : '⏳ בדרך' })));
       }
     },
     async apps(body) {
