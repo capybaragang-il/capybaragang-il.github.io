@@ -394,6 +394,56 @@
   .pact[disabled] { opacity: .5; cursor: not-allowed; }
   .pet-foot { margin: 12px 0 0; font-size: 13px; color: var(--dim); text-align: center; }
   @media (max-width: 960px) { .pet-grid { grid-template-columns: 1fr; } }
+  /* פריטים מהחנות */
+  .pet-scene .item { display: none; }
+  .pet-scene .item.on { display: inline; }
+  .pet-scene.work .slot-hat.on { display: none; }
+  .pet-scene.has-hat .orange { display: none !important; }
+  .pet-scene[data-bg="beach"]:not(.night) { background: linear-gradient(#7cc8f0 0%, #bfe6f7 58%, #f2d49a 58%, #e2bb73 100%); }
+  .pet-scene[data-bg="forest"]:not(.night) { background: linear-gradient(#24452f 0%, #356640 60%, #3f7a3a 60%, #2f5f2c 100%); }
+  .pet-scene[data-bg="spring"]:not(.night) { background: linear-gradient(#3d5270 0%, #7393b0 58%, #86cddb 58%, #5aa5ba 100%); }
+  .pet-scene[data-bg="space"]:not(.night) { background: radial-gradient(2px 2px at 15% 25%, #fff, transparent), radial-gradient(1.5px 1.5px at 72% 18%, #fff, transparent), radial-gradient(2px 2px at 42% 40%, #ffe9a8, transparent), radial-gradient(1.5px 1.5px at 88% 45%, #fff, transparent), linear-gradient(#0b0a24 0%, #2a1850 62%, #3b2b63 62%, #2b1f4a 100%); }
+  .pet-coins { font-weight: 800; color: var(--orange); }
+  .shop-slot { margin-top: 14px; }
+  .shop-slot h4 { margin: 0 0 8px; }
+  .shop-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
+  .shop-item { border: 1px solid var(--line); background: var(--card-2); border-radius: 14px; padding: 10px; text-align: center; display: flex; flex-direction: column; gap: 4px; align-items: center; }
+  .shop-item.on { border-color: var(--orange); }
+  .shop-item .ic { font-size: 30px; }
+  .shop-item .nm { font-weight: 700; font-size: 14px; }
+  .shop-item .pr { font-size: 13px; color: var(--dim); }
+  .shop-item .btn { margin: 4px 0 0; width: 100%; }
+  /* עדכונים וקול */
+  .live-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 18px; align-items: start; }
+  .upd { border-bottom: 1px solid var(--line); padding: 12px 0; }
+  .upd:last-child { border-bottom: 0; }
+  .upd-text { max-height: 9.5em; overflow: hidden; margin-top: 6px; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
+  .upd-text.open { max-height: none; -webkit-mask-image: none; mask-image: none; }
+  .upd-img { display: block; max-width: 100%; max-height: 260px; border-radius: 12px; margin-top: 8px; }
+  .live-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 0 rgba(80, 200, 120, .6); animation: livepulse 1.8s infinite; vertical-align: middle; }
+  @keyframes livepulse { 0% { box-shadow: 0 0 0 0 rgba(80, 200, 120, .6); } 70% { box-shadow: 0 0 0 9px rgba(80, 200, 120, 0); } 100% { box-shadow: 0 0 0 0 rgba(80, 200, 120, 0); } }
+  .vroom { border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin-top: 10px; background: var(--card-2); }
+  .vroom-h { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; margin-bottom: 6px; }
+  .vmem { display: flex; align-items: center; gap: 8px; padding: 4px 0; font-size: 14px; }
+  .vmem img { width: 26px; height: 26px; border-radius: 50%; }
+  .vicons { font-size: 13px; }
+  /* לוח אירועים */
+  .cal-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 18px; align-items: start; }
+  .cal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .cal-head b { font-size: 18px; }
+  .cal-head .btn { margin: 0; }
+  .cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+  .cal-wd { text-align: center; font-size: 12px; color: var(--dim); padding-bottom: 2px; }
+  .cal-d { aspect-ratio: 1 / 1; min-height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--card-2); color: var(--text); font: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; padding: 2px; }
+  .cal-d .n { font-size: 14px; font-weight: 700; }
+  .cal-d .e { font-size: 12px; line-height: 1; min-height: 12px; }
+  .cal-d.has { border-color: var(--orange); }
+  .cal-d.today { background: var(--orange); color: #241406; }
+  .cal-d.sel { outline: 2px solid var(--text); outline-offset: 1px; }
+  .ev-date { min-width: 50px; text-align: center; border-radius: 12px; background: var(--card-2); border: 1px solid var(--line); padding: 4px 6px; }
+  .ev-date b { display: block; font-size: 20px; }
+  .ev-date span { font-size: 12px; color: var(--dim); }
+  @media (max-width: 960px) { .live-grid, .cal-grid { grid-template-columns: 1fr; } }
   @media (max-width: 600px) { .pet-actions { grid-template-columns: repeat(2, 1fr); } }
 
   /* ---------- rules / faq ---------- */
@@ -453,6 +503,8 @@
     <a class="brand" href="#top"><img id="nav-icon" alt="" src="">Capybara Gang</a>
     <div class="links">
       <a href="#features">מה יש בשרת</a>
+      <a href="#live">מה חדש</a>
+      <a href="#events">אירועים</a>
       <a href="#leaderboard">טבלת XP</a>
       <a href="#me">האזור האישי</a>
       <a href="#arcade">ארקייד</a>
@@ -518,6 +570,51 @@
       <div class="card reveal"><div class="emoji">➕</div><h3>חדרים פרטיים</h3><p>נכנסים לחדר אחד ומקבלים חדר קול משלכם. נועלים, משנים שם ומזמינים את מי שבא לכם.</p></div>
       <div class="card reveal"><div class="emoji">🎂</div><h3>ימי הולדת</h3><p>שומרים את התאריך, וביום ההולדת כל השרת מקבל תזכורת לאחל לכם מזל טוב.</p></div>
       <div class="card reveal"><div class="emoji">🚀</div><h3>בוסטים</h3><p>מי שעושה בוסט מקבל רול מיוחד ויותר כניסות ברוב ההגרלות בשרת.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="live">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="kicker">מה קורה בשרת</div>
+      <h2>עדכונים ומי בקול עכשיו</h2>
+      <p>ההכרזות האחרונות מהשרת, ומי מדבר עכשיו בחדרי הקול (מתעדכן כל 30 שניות).</p>
+    </div>
+    <div class="live-grid">
+      <div class="panel">
+        <h3>📢 עדכונים אחרונים</h3>
+        <div id="updates-list"></div>
+      </div>
+      <div class="panel">
+        <h3>🎙️ בקול עכשיו <span class="live-dot" aria-hidden="true"></span> <small id="voice-count" style="color:var(--dim);font-weight:500;font-size:14px"></small></h3>
+        <div id="voice-list"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="events">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="kicker">לוח אירועים</div>
+      <h2>מה מתוכנן בשרת 📅</h2>
+      <p>אירועים, ערבי משחק והגרלות. לוחצים על יום כדי לראות מה יש בו.</p>
+    </div>
+    <div class="cal-grid">
+      <div class="panel">
+        <div class="cal-head">
+          <button class="btn small ghost" type="button" id="cal-prev" aria-label="החודש הקודם">→</button>
+          <b id="cal-title"></b>
+          <button class="btn small ghost" type="button" id="cal-next" aria-label="החודש הבא">←</button>
+        </div>
+        <div class="cal" id="cal"></div>
+        <div id="cal-day" style="margin-top:12px"></div>
+      </div>
+      <div class="panel">
+        <h3>⏭️ הקרובים</h3>
+        <div id="events-upcoming"></div>
+      </div>
     </div>
   </div>
 </section>
@@ -634,6 +731,7 @@
         <div class="pet-top">
           <button type="button" class="pet-name" id="pet-name" title="לחצו כדי לשנות שם"></button>
           <span class="pet-age" id="pet-age"></span>
+          <span class="pet-coins" id="pet-coins" title="תפוזים – קונים איתם בחנות"></span>
         </div>
         <div class="pet-scene" id="pet-scene">
           <svg viewBox="0 0 300 220" id="pet-svg" aria-hidden="true">
@@ -687,6 +785,18 @@
               <g class="hat"><path d="M200 70 C202 44 222 34 242 34 C262 34 278 46 280 66 Z" fill="#f4c518"/><path d="M238 35 v31" stroke="#d9a90b" stroke-width="5"/><rect x="194" y="64" width="94" height="9" rx="4.5" fill="#d9a90b"/></g>
               <!-- תפוז (כמו קפיברה אמיתית ברגע של שלווה) -->
               <g class="orange"><circle cx="240" cy="44" r="16" fill="url(#orangeFruit)"/><circle cx="240" cy="44" r="16" fill="none" stroke="#c96a12" stroke-width="1" opacity=".5"/><path d="M240 29 q8 -11 18 -7 q-8 8 -18 7" fill="#5fae4b"/><rect x="238.5" y="25" width="3" height="6" rx="1.5" fill="#6b4a2a"/></g>
+              <!-- 🛍️ פריטים מהחנות -->
+              <g class="item slot-neck" data-item="scarf"><path d="M190 116 C196 140 210 152 230 152 L232 141 C214 139 204 129 200 112 Z" fill="#d6342c"/><path d="M204 140 L195 180 L208 180 L215 145 Z" fill="#b7261f"/><path d="M197 170 h11 M199 160 h10" stroke="#f3d27a" stroke-width="2"/></g>
+              <g class="item slot-neck" data-item="bow"><path d="M212 148 L195 137 L195 159 Z" fill="#e0245e"/><path d="M212 148 L229 137 L229 159 Z" fill="#e0245e"/><circle cx="212" cy="148" r="4.5" fill="#a8173f"/></g>
+              <g class="item slot-neck" data-item="chain"><path d="M191 114 Q199 151 233 151" stroke="#ffd23f" stroke-width="4.5" stroke-dasharray="1 6" stroke-linecap="round" fill="none"/><circle cx="209" cy="146" r="8" fill="#ffd23f" stroke="#c99a06" stroke-width="2"/><text x="209" y="150" font-size="10" text-anchor="middle" fill="#8a6500" font-weight="bold">C</text></g>
+              <g class="item slot-glasses" data-item="round"><circle cx="236" cy="92" r="12" fill="rgba(180,220,255,.22)" stroke="#2a2a2a" stroke-width="3"/><path d="M224 89 L207 83" stroke="#2a2a2a" stroke-width="3" stroke-linecap="round"/><path d="M248 91 Q255 87 261 91" stroke="#2a2a2a" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+              <g class="item slot-glasses" data-item="sun"><rect x="220" y="82" width="33" height="20" rx="8" fill="#111"/><path d="M226 87 l8 -2" stroke="#fff" stroke-width="2" opacity=".6" stroke-linecap="round"/><path d="M220 88 L206 82" stroke="#111" stroke-width="3.5" stroke-linecap="round"/><path d="M253 90 Q258 87 263 90" stroke="#111" stroke-width="3.5" fill="none"/></g>
+              <g class="item slot-glasses" data-item="heart"><path d="M236 106 C220 95 218 82 227 79 C232 78 235 81 236 85 C237 81 240 78 245 79 C254 82 252 95 236 106 Z" fill="#ff3d6e" stroke="#b5163f" stroke-width="2"/><path d="M220 88 L206 82" stroke="#b5163f" stroke-width="3" stroke-linecap="round"/></g>
+              <g class="item slot-hat" data-item="party" transform="rotate(12 240 60)"><path d="M222 64 L240 16 L258 64 Z" fill="#ff5fa2"/><path d="M226 54 H254 M231 40 H249 M236 28 H244" stroke="#ffe066" stroke-width="5"/><circle cx="240" cy="15" r="6" fill="#ffe066"/></g>
+              <g class="item slot-hat" data-item="flower"><g fill="#ff9ccd"><circle cx="206" cy="46" r="7"/><circle cx="216" cy="52" r="7"/><circle cx="212" cy="64" r="7"/><circle cx="199" cy="63" r="7"/><circle cx="196" cy="51" r="7"/></g><circle cx="206" cy="56" r="5.5" fill="#ffd23f"/></g>
+              <g class="item slot-hat" data-item="cap"><path d="M206 68 C206 46 224 36 242 36 C262 36 276 48 277 66 Z" fill="#2f6fe0"/><path d="M262 62 C276 56 292 58 298 66 L264 71 Z" fill="#1f4fb0"/><circle cx="242" cy="37" r="3.5" fill="#1f4fb0"/><path d="M242 38 V66" stroke="#1f4fb0" stroke-width="2" opacity=".6"/></g>
+              <g class="item slot-hat" data-item="crown"><path d="M210 64 L212 36 L226 50 L240 28 L254 50 L268 36 L270 64 Z" fill="#ffd23f" stroke="#c99a06" stroke-width="2" stroke-linejoin="round"/><circle cx="212" cy="35" r="3.5" fill="#ffd23f"/><circle cx="240" cy="27" r="3.5" fill="#ffd23f"/><circle cx="268" cy="35" r="3.5" fill="#ffd23f"/><circle cx="226" cy="57" r="3.5" fill="#e0245e"/><circle cx="240" cy="55" r="4" fill="#2f6fe0"/><circle cx="254" cy="57" r="3.5" fill="#3fbf6a"/></g>
+              <g class="item slot-hat" data-item="wizard"><ellipse cx="240" cy="62" rx="42" ry="8" fill="#4b2a86"/><path d="M214 62 L248 4 L266 62 Z" fill="#6b3fc2"/><path d="M219 54 Q240 60 263 54" stroke="#ffd23f" stroke-width="4" fill="none"/><circle cx="243" cy="34" r="3" fill="#ffd23f"/><circle cx="236" cy="46" r="2.2" fill="#ffd23f"/><circle cx="250" cy="44" r="2" fill="#fff"/></g>
             </g>
             <text class="zzz" x="252" y="46">Z<tspan dx="4" dy="-10" font-size="20">z</tspan><tspan dx="4" dy="-10" font-size="14">z</tspan></text>
           </svg>
@@ -706,6 +816,14 @@
         <button class="btn orange" type="button" id="pet-work" style="width:100%;margin-top:14px"></button>
         <p class="pet-foot" id="pet-foot"></p>
       </div>
+    </div>
+    <div class="panel" id="pet-shop" style="margin-top:18px" hidden>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">
+        <h3 style="margin:0">🛍️ החנות של הקפיברה</h3>
+        <span class="pet-coins" id="shop-coins"></span>
+      </div>
+      <p style="margin:6px 0 0;color:var(--dim);font-size:14px">מרוויחים 🍊 תפוזים מכל משמרת עבודה, ועוד 2 על כל האכלה, משחק או מקלחת (עד 10 ביום). כל מה שקונים נשאר שלכם לתמיד.</p>
+      <div id="shop-items"></div>
     </div>
   </div>
 </section>
@@ -842,6 +960,7 @@
       <button type="button" data-at="overview">📊 סקירה שבועית</button>
       <button type="button" data-at="monthly">📈 דוח חודשי</button>
       <button type="button" data-at="user">👤 ניהול משתמש</button>
+      <button type="button" data-at="events">📅 לוח אירועים</button>
       <button type="button" data-at="staff">👔 ניהול צוות</button>
       <button type="button" data-at="apps">📨 בקשות לצוות</button>
       <button type="button" data-at="breaks">🏖️ הפסקות</button>
@@ -1111,7 +1230,9 @@ function renderSite() {
     token = null;
     profile = null;
     store.set(TOKEN_KEY, null);
+    adminEvents = null;
     renderMe();
+    renderCalendar();
   }
   async function finishLogin() {
     const params = new URLSearchParams(location.search);
@@ -1726,6 +1847,39 @@ function renderSite() {
       body.append(el('h4', { text: '👤 ניהול משתמש • טיימאאוט, קיק, באן, XP, רולים והיסטוריה' }),
         userPicker((u) => showAdminUser(out, u.id), 'שם, שם משתמש או ID (גם של מי שכבר לא בשרת)'), out);
     },
+    async events(body) {
+      const r = await aget('/events');
+      if (!r?.ok) throw new Error(r?.message);
+      const date = el('input', { class: 'in', type: 'date', required: '', value: todayKey(), style: 'max-width:180px' });
+      const time = el('input', { class: 'in', type: 'time', style: 'max-width:130px' });
+      const emoji = el('select', { class: 'in', style: 'max-width:90px' }, ...['📌', '🎉', '🎮', '🎤', '🎬', '🏆', '🎁', '🎂', '📢', '🛠️', '👔', '🍊'].map((e) => el('option', { value: e, text: e })));
+      const title = el('input', { class: 'in', placeholder: 'כותרת (למשל: ערב משחקים)', maxlength: '80', required: '' });
+      const desc = el('textarea', { class: 'in', placeholder: 'פרטים (לא חובה)', maxlength: '500', style: 'min-height:70px' });
+      const vis = el('select', { class: 'in', style: 'max-width:220px' }, el('option', { value: 'public', text: '🌍 כולם רואים' }), el('option', { value: 'admin', text: '🔒 רק ההנהלה רואה' }));
+      const msg = el('div', { class: 'msg' });
+      const row = (...kids) => el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap;margin-top:8px' }, ...kids);
+      const form = el('form', {}, el('h4', { text: '➕ אירוע חדש' }), row(date, time, emoji, vis), row(title), row(desc),
+        el('button', { class: 'btn small orange', type: 'submit', text: 'הוספה ללוח', style: 'margin-top:10px' }), msg);
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const res = await asend('/events', { date: date.value, time: time.value, emoji: emoji.value, title: title.value, description: desc.value, visibility: vis.value });
+        setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+        if (res?.ok) { loadAdminEvents(); setTimeout(() => openAdminTab('events'), 900); }
+      });
+      body.append(form, el('h4', { style: 'margin-top:20px', text: `📅 האירועים בלוח (${r.list.length})` }),
+        el('p', { style: 'margin:0 0 6px;color:var(--dim);font-size:13px', text: 'הגרלות פעילות נכנסות ללוח לבד. אירועים ציבוריים מופיעים באתר לכולם, אירועים נעולים רק להנהלה.' }));
+      if (!r.list.length) body.append(el('div', { class: 'empty', text: 'הלוח ריק.' }));
+      for (const ev of r.list) {
+        const rowEl = eventRow(ev);
+        if (!ev.auto) rowEl.append(button('🗑️', 'ghost', async () => {
+          if (!confirm(`למחוק את "${ev.title}"?`)) return;
+          const res = await api(`/api/admin/events?id=${encodeURIComponent(ev.id)}`, { method: 'DELETE' }).catch(() => null);
+          if (res?.ok) { loadAdminEvents(); openAdminTab('events'); } else alert(res?.message || 'שגיאה');
+        }));
+        else rowEl.append(el('span', { class: 'pill', text: 'אוטומטי' }));
+        body.append(rowEl);
+      }
+    },
     async staff(body) {
       const r = await aget('/staff');
       if (!r?.ok) throw new Error(r?.message);
@@ -2039,6 +2193,7 @@ function renderSite() {
     const logged = Boolean(profile);
     $('pet-gate').hidden = logged;
     $('pet-area').hidden = !logged || !pet;
+    if (!logged || !pet) $('pet-shop').hidden = true;
     if (!logged || !pet) return;
     const passed = Date.now() - petLoadedAt;
     $('pet-name').textContent = pet.name;
@@ -2052,6 +2207,11 @@ function renderSite() {
       low < 25 || pet.mood.key === 'tired' ? 'sad' : '',
       pet.clean < 35 ? 'dirty' : '',
     ].join(' ');
+    const eq = pet.equipped || {};
+    scene.classList.toggle('has-hat', Boolean(eq.hat));
+    if (eq.bg) scene.dataset.bg = eq.bg; else delete scene.dataset.bg;
+    scene.querySelectorAll('.item').forEach((g) => g.classList.toggle('on', Object.values(eq).includes(g.dataset.item)));
+    $('pet-coins').textContent = `🍊 ${fmt(pet.coins || 0)}`;
     $('pet-mood').textContent = pet.working ? `בעבודה 💼 עוד ${mmss(Math.max(0, pet.workLeft - passed))}` : pet.mood.text;
     const stats = $('pet-stats');
     stats.replaceChildren(...STATS.map(([key, label]) => {
@@ -2091,17 +2251,48 @@ function renderSite() {
     }
     $('pet-foot').textContent = `נשארו ${pet.shiftsLeft} משמרות היום • עבודה מביאה 20–60 XP לפי כמה שהיא מטופלת • המדדים יורדים עם הזמן, גם כשאתם לא באתר`;
   }
+  // 🛍️ החנות
+  function renderShop() {
+    const shop = $('pet-shop');
+    shop.hidden = !profile || !pet?.shop;
+    if (shop.hidden) return;
+    $('shop-coins').textContent = `יש לך 🍊 ${fmt(pet.coins || 0)}${pet.careCoinsLeft ? ` • עוד ${pet.careCoinsLeft} מטיפול היום` : ''}`;
+    const box = $('shop-items');
+    box.replaceChildren();
+    const eq = pet.equipped || {};
+    for (const [slot, slotName] of Object.entries(pet.slots || {})) {
+      const items = pet.shop.filter((i) => i.slot === slot);
+      const grid = el('div', { class: 'shop-items' });
+      for (const item of items) {
+        const owned = pet.owned.includes(item.id);
+        const worn = eq[slot] === item.id;
+        let btn;
+        if (worn) btn = button('✔️ להוריד', 'ghost', () => petAction('unequip', { slot }, true));
+        else if (owned) btn = button('👕 ללבוש', 'green', () => petAction('equip', { item: item.id }, true));
+        else {
+          btn = button(`קנייה • 🍊 ${item.price}`, 'orange', () => { if (confirm(`לקנות ${item.emoji} ${item.name} ב־${item.price} 🍊?`)) petAction('buy', { item: item.id }, true); });
+          btn.disabled = (pet.coins || 0) < item.price;
+        }
+        grid.append(el('div', { class: `shop-item${worn ? ' on' : ''}` }, el('span', { class: 'ic', text: item.emoji }), el('span', { class: 'nm', text: item.name }),
+          el('span', { class: 'pr', text: owned ? (worn ? 'עליה עכשיו' : 'שלך') : `🍊 ${item.price}` }), btn));
+      }
+      box.append(el('div', { class: 'shop-slot' }, el('h4', { text: slotName }), grid));
+    }
+  }
   async function loadPet() {
     if (!profile) return;
     const res = await api('/api/pet').catch(() => null);
     if (res?.ok) { pet = res.pet; petLoadedAt = Date.now(); }
     renderPet();
+    renderShop();
   }
-  async function petAction(action, extra = {}) {
+  async function petAction(action, extra = {}, fromShop = false) {
     const res = await api('/api/pet', { method: 'POST', body: { action, ...extra } }).catch(() => null);
     if (res?.pet) { pet = res.pet; petLoadedAt = Date.now(); }
     setMsg($('pet-msg'), res?.message || 'השירות לא זמין כרגע.', res?.ok);
     renderPet();
+    renderShop();
+    if (fromShop && res?.ok) $('pet-scene').scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
   function setupPet() {
     $('pet-actions').querySelectorAll('[data-act]').forEach((b) => b.addEventListener('click', () => petAction(b.dataset.act)));
@@ -2295,6 +2486,7 @@ function renderSite() {
     setupForms();
     setupApply();
     setupChat();
+    setupCommunity();
     renderMe();
     // בודקים שה־API זמין (המחשב של השרת דולק)
     const status = data?.apiUrl ? await api('/api/status', { timeout: 8000 }).catch(() => null) : null;
@@ -2303,10 +2495,127 @@ function renderSite() {
     if (!online) $('offline').style.display = 'block';
     if (status && !status.ai) $('chat-fab').style.display = 'none';
     if (online) {
+      loadLive();
+      setInterval(() => { if (!document.hidden) loadLive(); }, 30 * 1000);
       await finishLogin();
       if (token && !profile) await refreshProfile();
       renderMe();
+      loadAdminEvents();
     }
+  }
+
+  // ---------- 📢 עדכונים • 🎙️ בקול עכשיו • 📅 לוח אירועים ----------
+  let liveVoice = null;
+  let adminEvents = null; // אירועים כולל "רק להנהלה" – רק למי שיש Administrator
+  let calMonth = null;
+  let calDay = null;
+  const HE_DAYS = ['א׳', 'ב׳', 'ג׳', 'ד׳', 'ה׳', 'ו׳', 'ש׳'];
+  const todayKey = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Jerusalem' });
+  const keyOf = (y, m, d) => `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+  const allEvents = () => adminEvents || data?.events || [];
+
+  function renderUpdates() {
+    const box = $('updates-list');
+    const list = data?.updates || [];
+    box.replaceChildren();
+    if (!list.length) { box.append(el('div', { class: 'empty', text: 'אין עדכונים כרגע.' })); return; }
+    for (const u of list) {
+      const body = docBlock(u.text || '');
+      body.classList.add('upd-text');
+      const more = el('button', { class: 'linkbtn', type: 'button', text: 'להמשך קריאה' });
+      more.addEventListener('click', () => { body.classList.toggle('open'); more.textContent = body.classList.contains('open') ? 'פחות' : 'להמשך קריאה'; });
+      const item = el('article', { class: 'upd' },
+        el('div', { class: 'srow', style: 'padding:0;border:0' }, img(u.avatar),
+          el('div', { class: 'grow' }, el('div', { class: 't1', text: u.author }), el('div', { class: 't2', text: `#${u.channel} • ${ago2(u.at)}` })),
+          el('a', { href: u.url, target: '_blank', rel: 'noopener', class: 'pill', text: 'בדיסקורד ↗' })),
+        body, u.image ? el('img', { class: 'upd-img', src: u.image, alt: '', loading: 'lazy' }) : null);
+      box.append(item);
+      if ((u.text || '').length > 280) item.append(more);
+    }
+  }
+
+  function renderVoice() {
+    const box = $('voice-list');
+    box.replaceChildren();
+    if (!liveVoice) { box.append(el('div', { class: 'empty', text: online ? 'טוען...' : 'זמין רק כשהבוט מחובר.' })); return; }
+    $('voice-count').textContent = liveVoice.total ? `${liveVoice.total} מחוברים` : '';
+    if (!liveVoice.rooms.length) { box.append(el('div', { class: 'empty', text: 'אף אחד לא בקול כרגע. אולי תהיו הראשונים? 🎧' })); return; }
+    for (const r of liveVoice.rooms) {
+      const room = el('div', { class: 'vroom' }, el('div', { class: 'vroom-h' }, el('b', { text: `🔊 ${r.name}` }), el('span', { class: 't2', text: `${r.members.length} • ${r.category}` })));
+      for (const m of r.members) {
+        room.append(el('div', { class: 'vmem' }, img(m.avatar), el('span', { class: 'grow', text: m.name }),
+          el('span', { class: 'vicons', text: [m.streaming && '📺', m.camera && '📷', m.deaf ? '🙉' : m.muted ? '🔇' : ''].filter(Boolean).join(' ') })));
+      }
+      box.append(room);
+    }
+  }
+
+  function renderCalendar() {
+    const now = new Date();
+    calMonth ||= { y: now.getFullYear(), m: now.getMonth() };
+    const { y, m } = calMonth;
+    $('cal-title').textContent = `${MONTHS[m]} ${y}`;
+    const byDay = {};
+    for (const e of allEvents()) (byDay[e.date] ||= []).push(e);
+    const grid = $('cal');
+    grid.replaceChildren(...HE_DAYS.map((d) => el('div', { class: 'cal-wd', text: d })));
+    const first = new Date(y, m, 1).getDay();
+    const days = new Date(y, m + 1, 0).getDate();
+    for (let i = 0; i < first; i++) grid.append(el('div'));
+    const today = todayKey();
+    for (let d = 1; d <= days; d++) {
+      const key = keyOf(y, m, d);
+      const evs = byDay[key] || [];
+      const cell = el('button', { type: 'button', class: `cal-d${key === today ? ' today' : ''}${evs.length ? ' has' : ''}${key === calDay ? ' sel' : ''}`, 'aria-label': `${d} ${MONTHS[m]}${evs.length ? ` • ${evs.length} אירועים` : ''}` },
+        el('span', { class: 'n', text: String(d) }), el('span', { class: 'e', text: evs.slice(0, 3).map((e) => e.emoji).join('') }));
+      cell.addEventListener('click', () => { calDay = key; renderCalendar(); });
+      grid.append(cell);
+    }
+    // היום שנבחר
+    const dayBox = $('cal-day');
+    dayBox.replaceChildren();
+    if (calDay) {
+      const evs = byDay[calDay] || [];
+      dayBox.append(el('h4', { text: `📅 ${calDay.split('-').reverse().join('/')}` }));
+      if (!evs.length) dayBox.append(el('div', { class: 'empty', text: 'אין אירועים ביום הזה.' }));
+      for (const e of evs) dayBox.append(eventRow(e));
+    }
+    // הקרובים
+    const up = $('events-upcoming');
+    up.replaceChildren();
+    const next = allEvents().filter((e) => e.date >= today).slice(0, 6);
+    if (!next.length) up.append(el('div', { class: 'empty', text: 'אין אירועים קרובים כרגע.' }));
+    for (const e of next) up.append(eventRow(e));
+  }
+  function eventRow(e) {
+    const [yy, mm, dd] = e.date.split('-');
+    return el('div', { class: 'srow', style: 'align-items:flex-start' },
+      el('div', { class: 'ev-date' }, el('b', { text: String(+dd) }), el('span', { text: MONTHS[+mm - 1] })),
+      el('div', { class: 'grow' }, el('div', { class: 't1', text: `${e.emoji} ${e.title}` }),
+        e.description ? el('div', { style: 'font-size:14px;color:var(--muted);white-space:pre-wrap', text: e.description }) : null,
+        el('div', { class: 't2', text: [e.time && `🕒 ${e.time}`, e.visibility === 'admin' && '🔒 רק להנהלה'].filter(Boolean).join(' • ') })));
+  }
+
+  async function loadLive() {
+    const r = await api('/api/public/live', { timeout: 10000 }).catch(() => null);
+    if (!r?.ok) return;
+    liveVoice = r.voice;
+    if (data) { data.updates = r.updates; data.events = r.events; }
+    renderVoice();
+    renderUpdates();
+    if (!adminEvents) renderCalendar();
+  }
+  async function loadAdminEvents() {
+    if (!profile?.isAdmin) { adminEvents = null; renderCalendar(); return; }
+    const r = await api('/api/admin/events').catch(() => null);
+    if (r?.ok) { adminEvents = r.list; renderCalendar(); }
+  }
+  function setupCommunity() {
+    renderUpdates();
+    renderVoice();
+    renderCalendar();
+    $('cal-prev').addEventListener('click', () => { calMonth.m -= 1; if (calMonth.m < 0) { calMonth.m = 11; calMonth.y -= 1; } renderCalendar(); });
+    $('cal-next').addEventListener('click', () => { calMonth.m += 1; if (calMonth.m > 11) { calMonth.m = 0; calMonth.y += 1; } renderCalendar(); });
   }
   // data.js נטען בלי מטמון, כדי לקבל תמיד את הנתונים וכתובת ה־API העדכניים
   const s = document.createElement('script');
