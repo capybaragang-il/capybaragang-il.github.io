@@ -1160,8 +1160,14 @@ function renderSite() {
     list.replaceChildren();
     let shown = 0;
     for (const block of data?.rules || []) {
-      // כל פסקה = יחידת חיפוש
-      for (const para of block.split(/\n\s*\n/)) {
+      // כל פסקה = יחידת חיפוש; כותרת שעומדת לבד מצטרפת לפסקה שאחריה
+      const paras = [];
+      for (const p of block.split(/\n\s*\n/)) {
+        const prev = paras[paras.length - 1];
+        if (prev && /^#{1,3}\s/.test(prev.trim()) && !prev.trim().includes('\n')) paras[paras.length - 1] = `${prev}\n${p}`;
+        else paras.push(p);
+      }
+      for (const para of paras) {
         if (query && !para.toLowerCase().includes(query)) continue;
         const box = el('div', { class: 'rules-block' });
         for (const line of para.split('\n')) {
