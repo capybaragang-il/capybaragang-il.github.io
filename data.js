@@ -131,7 +131,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796239098257,
+  "updatedAt": 1796239699405,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://organ-going-friday-novels.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -375,10 +375,10 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-02",
-      "messages": 27,
+      "messages": 43,
       "voice": 175,
-      "joins": 0,
-      "members": 13
+      "joins": 1,
+      "members": 14
     }
   ],
   "application": {
@@ -458,8 +458,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 15,
-    "humans": 13,
+    "members": 16,
+    "humans": 14,
     "boosts": 0,
     "boostTier": 0,
     "createdAt": 1792932931413,
@@ -468,7 +468,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 25,
     "giveaways": 10,
-    "totalXp": 18105
+    "totalXp": 18153
   },
   "leaderboard": [
     {
@@ -510,10 +510,10 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 2971,
+      "xp": 2977,
       "level": 5,
-      "progress": 0.628,
-      "toNext": 279,
+      "progress": 0.636,
+      "toNext": 273,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -535,6 +535,15 @@ window.CAPY_DATA = {
       "level": 0,
       "progress": 0.472,
       "toNext": 264,
+      "levelRole": null
+    },
+    {
+      "name": "tdiwayne",
+      "avatar": "https://cdn.discordapp.com/avatars/1168896519114592307/7fbe33d3c9be3f5a54c4c61ad9a5b702.png?size=128",
+      "xp": 42,
+      "level": 0,
+      "progress": 0.084,
+      "toNext": 458,
       "levelRole": null
     },
     {
