@@ -1,8 +1,8 @@
 // נוצר אוטומטית ע"י הבוט (website-export.js) – לא לערוך ידנית
 window.CAPY_DATA = {
-  "updatedAt": 1796221642430,
+  "updatedAt": 1796221964406,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://reliance-explaining-draw-preservation.trycloudflare.com",
+  "apiUrl": null,
   "clientId": "1563896983662366722",
   "birthdays": [
     {
