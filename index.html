@@ -312,6 +312,9 @@
   /* ---------- staff zone ---------- */
   #staff-zone { background: linear-gradient(180deg, #1d1526, #17121c); border-block: 1px solid #3b2d4a; }
   #staff-zone .kicker { color: #c9a3ff; }
+  #dev-zone { background: linear-gradient(180deg, #11201d, #0f1916); border-block: 1px solid #234a40; }
+  #dtabs button.on { background: #1f9e7e; border-color: #1f9e7e; }
+  .errline { font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; white-space: pre-wrap; direction: ltr; text-align: left; background: #0d1412; border: 1px solid #1f3a33; border-radius: 10px; padding: 8px 10px; margin-top: 6px; max-height: 180px; overflow: auto; color: #cfe9e1; }
   .stabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; justify-content: center; }
   .stabs button { font: inherit; font-size: 14.5px; font-weight: 700; padding: 9px 15px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--muted); cursor: pointer; }
   .stabs button:hover { color: var(--text); }
@@ -454,6 +457,7 @@
       <a href="#rules">חוקים</a>
       <a href="#staff">הצוות</a>
       <a href="#staff-zone" id="nav-staff" hidden>🔒 אזור צוות</a>
+      <a href="#dev-zone" id="nav-dev" hidden>🛠️ מפתחים</a>
     </div>
     <button class="btn small login-btn" id="nav-login" type="button">התחברות</button>
     <button class="nav-user" id="nav-user" type="button" title="התנתקות"><img alt="" src=""><span></span></button>
@@ -629,6 +633,24 @@
       <button type="button" data-st="say" data-mgr hidden>📢 הודעה בשם הבוט</button>
     </div>
     <div class="panel sbody" id="sbody"></div>
+  </div>
+</section>
+
+<section id="dev-zone" hidden>
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker" style="color:#6ee7c8">אזור המפתחים 🛠️</div>
+      <h2>מאחורי הקלעים של הבוט</h2>
+      <p>רק מי שיש לו הרשאת Administrator בשרת רואה את החלק הזה.</p>
+    </div>
+    <div class="stabs" id="dtabs">
+      <button type="button" data-dt="status">📟 מצב הבוט</button>
+      <button type="button" data-dt="errors">🐞 שגיאות</button>
+      <button type="button" data-dt="files">🗂️ קבצי מצב</button>
+      <button type="button" data-dt="commands">⌨️ פקודות</button>
+      <button type="button" data-dt="actions">⚙️ פעולות</button>
+    </div>
+    <div class="panel sbody" id="dbody"></div>
   </div>
 </section>
 
@@ -1095,6 +1117,9 @@ function renderSite() {
     $('nav-user').style.display = logged ? 'flex' : 'none';
     $('staff-zone').hidden = !profile?.isStaff;
     $('nav-staff').hidden = !profile?.isStaff;
+    $('dev-zone').hidden = !profile?.isAdmin;
+    $('nav-dev').hidden = !profile?.isAdmin;
+    if (profile?.isAdmin) setupDevZone();
     renderChatGate();
     if (!logged) { pet = null; renderPet(); return; }
     if (!pet) loadPet();
@@ -1564,6 +1589,92 @@ function renderSite() {
     staffIsManager = Boolean(r?.isManager);
     document.querySelectorAll('#stabs [data-mgr]').forEach((b) => { b.hidden = !staffIsManager; });
     openStaffTab('me');
+  }
+
+  // ---------- אזור המפתחים (Administrator) ----------
+  let devReady = false;
+  const dget = (p) => api(`/api/dev${p}`).catch(() => null);
+  const bytes = (n) => (n > 1048576 ? `${(n / 1048576).toFixed(1)} MB` : n > 1024 ? `${(n / 1024).toFixed(1)} KB` : `${n} B`);
+  const dur = (ms) => { const m = Math.floor(ms / 60000); const h = Math.floor(m / 60); const d = Math.floor(h / 24); return d ? `${d} ימים ${h % 24} שע'` : h ? `${h} שע' ${m % 60} דק'` : `${m} דק'`; };
+  const DEV_TABS = {
+    async status(body) {
+      const r = await dget('/status');
+      if (!r?.ok) throw new Error(r?.message);
+      const s = r.status;
+      const tile = (v, l) => el('div', {}, el('b', { text: String(v) }), el('span', { text: l }));
+      body.append(el('h4', { text: `📟 ${s.bot || 'הבוט'}` }),
+        el('div', { class: 'card-grid' },
+          tile(dur(s.uptimeMs), 'זמן פעילות מאז הפעלה'), tile(`${s.ping}ms`, 'פינג לדיסקורד'), tile(`${s.memoryMb} MB`, `זיכרון (heap ${s.heapMb} MB)`), tile(s.node, 'גרסת Node'),
+          tile(s.errors, 'שגיאות מאז הפעלה'), tile(s.warnings, 'אזהרות'), tile(s.guilds, 'שרתים')));
+      if (s.guild) body.append(el('h4', { style: 'margin-top:14px', text: `🏠 ${s.guild.name}` }), el('div', { class: 'card-grid' },
+        tile(fmt(s.guild.members), 'חברים'), tile(s.guild.channels, 'חדרים'), tile(s.guild.roles, 'רולים'), tile(s.guild.boosts, 'בוסטים'), tile(s.guild.emojis, 'אימוג\'ים')));
+      const w = s.website || {};
+      body.append(el('h4', { style: 'margin-top:14px', text: '🌐 האתר' }), el('div', { class: 'card-grid' },
+        tile(w.githubConnected ? '✅ מחובר' : '❌ לא מחובר', 'GitHub'), tile(w.tunnelRunning ? '✅ פעיל' : '❌ כבוי', 'מנהרת ה־API'),
+        tile(w.lastSync ? ago2(w.lastSync) : '—', 'העלאה אחרונה ל־GitHub')),
+        el('p', { style: 'margin:8px 0 0;font-size:13px;color:var(--dim);direction:ltr;text-align:left', text: `API: ${w.apiUrl || '—'}` }));
+    },
+    async errors(body) {
+      const r = await dget('/errors');
+      if (!r?.ok) throw new Error(r?.message);
+      const clear = button('🧹 ניקוי הרשימה', 'ghost', async () => { if (!confirm('לנקות את רשימת השגיאות?')) return; await api('/api/dev/errors', { method: 'DELETE' }).catch(() => null); openDevTab('errors'); });
+      body.append(el('div', { style: 'display:flex;justify-content:space-between;align-items:center;gap:8px' }, el('h4', { style: 'margin:0', text: `🐞 שגיאות ואזהרות אחרונות (${r.list.length})` }), clear));
+      if (!r.list.length) body.append(el('div', { class: 'empty', text: 'אין שגיאות מאז ההפעלה האחרונה 🎉' }));
+      for (const e of r.list.slice(0, 80)) {
+        body.append(el('div', { style: 'margin-top:12px' },
+          el('span', { class: `pill ${e.level === 'error' ? 'bad' : 'warn'}`, text: e.level === 'error' ? 'שגיאה' : 'אזהרה' }), ' ',
+          el('span', { class: 't2', style: 'color:var(--dim);font-size:13px', text: `${new Date(e.at).toLocaleString('he-IL', { timeZone: 'Asia/Jerusalem' })} (${ago2(e.at)})` }),
+          el('div', { class: 'errline', text: e.text })));
+      }
+    },
+    async files(body) {
+      const r = await dget('/files');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: '🗂️ קבצי המצב של המערכות (מה שהבוט שומר)' }));
+      for (const f of r.list) {
+        body.append(el('div', { class: 'srow' }, el('div', { class: 'grow' }, el('div', { class: 't1', style: 'direction:ltr;text-align:right', text: f.name }), el('div', { class: 't2', text: `עודכן ${ago2(f.modified)}` })), el('span', { class: 'pill', text: bytes(f.size) })));
+      }
+    },
+    async commands(body) {
+      const r = await dget('/commands');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: `⌨️ פקודות Slash רשומות בשרת (${r.list.length})` }));
+      for (const c of r.list) {
+        body.append(el('div', { class: 'srow' }, el('div', { class: 'grow' },
+          el('div', { class: 't1', style: 'direction:ltr;text-align:right', text: `/${c.name}${c.options.length ? ` (${c.options.join(', ')})` : ''}` }),
+          el('div', { class: 't2', text: c.description })), c.adminOnly ? el('span', { class: 'pill warn', text: 'אדמין' }) : null));
+      }
+    },
+    async actions(body) {
+      const msg = el('div', { class: 'msg' });
+      const run = async (action, btn) => {
+        btn.disabled = true; setMsg(msg, 'מבצע...', true);
+        const res = await api('/api/dev/action', { method: 'POST', body: { action }, timeout: 60000 }).catch(() => null);
+        btn.disabled = false; setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+      };
+      const row = (title, desc, action) => {
+        const b = button('הפעלה', 'orange', () => run(action, b));
+        return el('div', { class: 'srow' }, el('div', { class: 'grow' }, el('div', { class: 't1', text: title }), el('div', { class: 't2', text: desc })), b);
+      };
+      body.append(el('h4', { text: '⚙️ פעולות תחזוקה' }),
+        row('🔄 לעדכן את נתוני האתר עכשיו', 'טבלאות, ימי הולדת, גרפים, חוקים – בלי לחכות 5 דקות, ומעלה ל־GitHub.', 'export'),
+        row('⬆️ להעלות את קבצי האתר ל־GitHub', 'אחרי שינוי בעיצוב האתר.', 'sync'),
+        row('🦫 לטעון מחדש את הידע של העוזר', 'אחרי שמשנים את server-info או את החוקים.', 'knowledge'),
+        msg);
+    },
+  };
+  async function openDevTab(name) {
+    document.querySelectorAll('#dtabs [data-dt]').forEach((b) => b.classList.toggle('on', b.dataset.dt === name));
+    const body = $('dbody');
+    body.replaceChildren(el('div', { class: 'empty', text: 'טוען...' }));
+    const box = el('div');
+    try { await DEV_TABS[name](box); body.replaceChildren(box); } catch (e) { body.replaceChildren(el('div', { class: 'empty', text: e?.message || 'השירות לא זמין כרגע.' })); }
+  }
+  function setupDevZone() {
+    if (devReady) return;
+    devReady = true;
+    document.querySelectorAll('#dtabs [data-dt]').forEach((b) => b.addEventListener('click', () => openDevTab(b.dataset.dt)));
+    openDevTab('status');
   }
 
   // ---------- הקפיברה שלי ----------
