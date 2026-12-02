@@ -595,27 +595,58 @@
         </div>
         <div class="pet-scene" id="pet-scene">
           <svg viewBox="0 0 300 220" id="pet-svg" aria-hidden="true">
-            <ellipse cx="150" cy="196" rx="110" ry="12" fill="rgba(0,0,0,.28)"/>
+            <defs>
+              <linearGradient id="capyFur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bf8553"/><stop offset=".55" stop-color="#a36a3f"/><stop offset="1" stop-color="#7e4e2d"/></linearGradient>
+              <linearGradient id="capyHead" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c48b59"/><stop offset="1" stop-color="#99633a"/></linearGradient>
+              <linearGradient id="capySnout" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5937"/><stop offset="1" stop-color="#5f3a22"/></linearGradient>
+              <linearGradient id="capyLegFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4b2b"/><stop offset="1" stop-color="#5c371f"/></linearGradient>
+              <radialGradient id="capyShine" cx=".35" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+              <radialGradient id="orangeFruit" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ffc36b"/><stop offset="1" stop-color="#e8801c"/></radialGradient>
+            </defs>
+            <ellipse cx="150" cy="198" rx="118" ry="11" fill="rgba(0,0,0,.3)"/>
             <g class="pet-body">
-              <rect x="78" y="160" width="22" height="34" rx="10" fill="#8a5734"/>
-              <rect x="190" y="160" width="22" height="34" rx="10" fill="#8a5734"/>
-              <ellipse cx="140" cy="138" rx="98" ry="56" fill="#a5693f"/>
-              <rect x="105" y="166" width="22" height="30" rx="10" fill="#9a6139"/>
-              <rect x="165" y="166" width="22" height="30" rx="10" fill="#9a6139"/>
-              <g class="pet-mud"><ellipse cx="100" cy="128" rx="14" ry="8" fill="#5a3a22"/><ellipse cx="150" cy="150" rx="10" ry="6" fill="#5a3a22"/><ellipse cx="72" cy="150" rx="7" ry="5" fill="#5a3a22"/></g>
-              <rect x="182" y="66" width="98" height="80" rx="36" fill="#ad7246"/>
-              <ellipse cx="204" cy="70" rx="11" ry="9" fill="#7c4d2d"/>
-              <rect x="246" y="94" width="44" height="46" rx="20" fill="#7d4f2f"/>
-              <ellipse cx="278" cy="106" rx="4" ry="3" fill="#2a1a10"/>
-              <g class="eye-open"><circle cx="240" cy="94" r="6" fill="#1d120a"/><circle cx="242" cy="92" r="2" fill="#fff"/></g>
-              <path class="eye-closed" d="M233 95 Q240 100 247 95" stroke="#1d120a" stroke-width="3" fill="none" stroke-linecap="round"/>
-              <ellipse class="blush" cx="232" cy="112" rx="8" ry="5" fill="#ff8a8a" opacity=".55"/>
-              <path class="mouth-happy" d="M262 128 Q270 134 278 128" stroke="#2a1a10" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-              <path class="mouth-sad" d="M262 132 Q270 126 278 132" stroke="#2a1a10" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-              <g class="hat"><path d="M190 70 Q230 30 272 70 Z" fill="#f1c40f"/><rect x="184" y="66" width="94" height="8" rx="4" fill="#d4a90c"/></g>
-              <g class="orange"><circle cx="224" cy="56" r="15" fill="#f5a043"/><path d="M224 41 q6 -9 14 -6 q-6 6 -14 6" fill="#6fbf5a"/></g>
+              <!-- רגליים רחוקות -->
+              <path d="M74 150 C70 172 72 188 80 194 L98 194 C102 186 100 168 98 152 Z" fill="url(#capyLegFar)"/>
+              <path d="M196 150 C194 170 196 186 202 194 L218 194 C222 184 220 166 216 150 Z" fill="url(#capyLegFar)"/>
+              <!-- גוף -->
+              <path d="M52 140 C46 104 82 80 132 78 C178 76 214 86 230 108 C242 126 240 158 222 174 C204 188 168 190 132 189 C94 188 60 178 52 140 Z" fill="url(#capyFur)"/>
+              <path d="M52 140 C46 104 82 80 132 78 C178 76 214 86 230 108 C242 126 240 158 222 174 C204 188 168 190 132 189 C94 188 60 178 52 140 Z" fill="url(#capyShine)"/>
+              <!-- בטן בהירה -->
+              <path d="M84 176 C110 186 168 188 206 176 C196 186 170 190 132 190 C108 190 92 186 84 176 Z" fill="#c99467" opacity=".55"/>
+              <!-- מרקם פרווה -->
+              <g stroke="#6e4325" stroke-width="2" stroke-linecap="round" fill="none" opacity=".35">
+                <path d="M90 104 q6 -4 12 0"/><path d="M118 96 q6 -4 12 0"/><path d="M150 98 q6 -4 12 0"/><path d="M178 104 q6 -4 12 0"/>
+                <path d="M76 128 q6 -4 12 0"/><path d="M104 124 q6 -4 12 0"/><path d="M136 120 q6 -4 12 0"/><path d="M164 126 q6 -4 12 0"/><path d="M196 128 q6 -4 12 0"/>
+                <path d="M92 152 q6 -4 12 0"/><path d="M124 150 q6 -4 12 0"/><path d="M156 154 q6 -4 12 0"/>
+              </g>
+              <g class="pet-mud" fill="#4e321d"><ellipse cx="98" cy="134" rx="15" ry="8"/><circle cx="112" cy="128" r="4"/><ellipse cx="160" cy="158" rx="11" ry="6"/><ellipse cx="70" cy="150" rx="7" ry="5"/><circle cx="196" cy="112" r="5"/></g>
+              <!-- רגליים קרובות -->
+              <path d="M104 160 C100 178 102 190 108 196 L128 196 C132 188 131 174 128 160 Z" fill="#94603a"/>
+              <path d="M170 160 C168 178 170 190 176 196 L196 196 C200 188 198 174 195 160 Z" fill="#94603a"/>
+              <g stroke="#4a2c18" stroke-width="1.6" stroke-linecap="round" opacity=".7"><path d="M114 196 v-5"/><path d="M121 196 v-5"/><path d="M182 196 v-5"/><path d="M189 196 v-5"/></g>
+              <!-- ראש -->
+              <path d="M188 104 C184 78 204 58 234 58 C262 58 282 70 288 96 C292 114 290 134 278 144 C264 154 230 154 210 146 C194 138 190 122 188 104 Z" fill="url(#capyHead)"/>
+              <!-- אוזן -->
+              <ellipse cx="212" cy="64" rx="12" ry="10" fill="#8f5c36" transform="rotate(-18 212 64)"/>
+              <ellipse cx="213" cy="66" rx="6" ry="5" fill="#5e3a22" transform="rotate(-18 213 66)"/>
+              <!-- חוטם -->
+              <path d="M256 86 C276 82 294 94 295 114 C296 132 284 144 266 144 C250 144 244 130 244 114 C244 100 248 89 256 86 Z" fill="url(#capySnout)"/>
+              <ellipse cx="286" cy="99" rx="4.2" ry="2.6" fill="#1e120a" transform="rotate(-25 286 99)"/>
+              <ellipse cx="278" cy="96" rx="3.4" ry="2.2" fill="#1e120a" transform="rotate(-25 278 96)"/>
+              <path d="M270 118 q8 3 16 -2" stroke="#3b2414" stroke-width="2" fill="none" stroke-linecap="round" opacity=".6"/>
+              <!-- עין וגבה -->
+              <path d="M226 80 q10 -6 20 -1" stroke="#6b4124" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+              <g class="eye-open"><ellipse cx="236" cy="92" rx="6.5" ry="7" fill="#1b100a"/><circle cx="238.5" cy="89" r="2.4" fill="#fff"/><circle cx="234" cy="95" r="1" fill="#fff" opacity=".7"/></g>
+              <path class="eye-closed" d="M229 93 Q236 99 243 93" stroke="#1b100a" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <ellipse class="blush" cx="232" cy="114" rx="9" ry="5.5" fill="#ff8f8f" opacity=".5"/>
+              <path class="mouth-happy" d="M262 134 Q271 140 280 133" stroke="#2a1a10" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <path class="mouth-sad" d="M262 138 Q271 131 280 137" stroke="#2a1a10" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <!-- קסדת עבודה -->
+              <g class="hat"><path d="M200 70 C202 44 222 34 242 34 C262 34 278 46 280 66 Z" fill="#f4c518"/><path d="M238 35 v31" stroke="#d9a90b" stroke-width="5"/><rect x="194" y="64" width="94" height="9" rx="4.5" fill="#d9a90b"/></g>
+              <!-- תפוז (כמו קפיברה אמיתית ברגע של שלווה) -->
+              <g class="orange"><circle cx="240" cy="44" r="16" fill="url(#orangeFruit)"/><circle cx="240" cy="44" r="16" fill="none" stroke="#c96a12" stroke-width="1" opacity=".5"/><path d="M240 29 q8 -11 18 -7 q-8 8 -18 7" fill="#5fae4b"/><rect x="238.5" y="25" width="3" height="6" rx="1.5" fill="#6b4a2a"/></g>
             </g>
-            <text class="zzz" x="250" y="50">Z<tspan dx="4" dy="-10" font-size="20">z</tspan><tspan dx="4" dy="-10" font-size="14">z</tspan></text>
+            <text class="zzz" x="252" y="46">Z<tspan dx="4" dy="-10" font-size="20">z</tspan><tspan dx="4" dy="-10" font-size="14">z</tspan></text>
           </svg>
           <div class="pet-mood" id="pet-mood"></div>
         </div>
