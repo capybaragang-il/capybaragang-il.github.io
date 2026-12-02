@@ -108,7 +108,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796227741577,
+  "updatedAt": 1796228325628,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://expansion-dee-required-warrant.trycloudflare.com",
   "clientId": "1563896983662366722",
