@@ -1,0 +1,272 @@
+// נוצר אוטומטית ע"י הבוט (website-export.js) – לא לערוך ידנית
+window.CAPY_DATA = {
+  "updatedAt": 1796219369895,
+  "invite": "https://discord.gg/w8H8GUQJgv",
+  "guild": {
+    "name": "Capybara Gang",
+    "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
+    "members": 15,
+    "humans": 13,
+    "boosts": 0,
+    "boostTier": 0,
+    "createdAt": 1792932931413,
+    "staffCount": 7
+  },
+  "stats": {
+    "drops": 25,
+    "giveaways": 10,
+    "totalXp": 18041
+  },
+  "leaderboard": [
+    {
+      "name": "OW | Amitos836",
+      "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
+      "xp": 5710,
+      "level": 9,
+      "progress": 0.28,
+      "toNext": 540,
+      "levelRole": {
+        "name": "Lvl 5 |  קפיברה מטימו",
+        "color": "#e56b14"
+      }
+    },
+    {
+      "name": "VIP | ƳARIƝØS🔥",
+      "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
+      "xp": 5512,
+      "level": 9,
+      "progress": 0.016,
+      "toNext": 738,
+      "levelRole": {
+        "name": "Lvl 5 |  קפיברה מטימו",
+        "color": "#e56b14"
+      }
+    },
+    {
+      "name": "CA | Gevos",
+      "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
+      "xp": 3000,
+      "level": 5,
+      "progress": 0.6666666666666666,
+      "toNext": 250,
+      "levelRole": {
+        "name": "Lvl 5 |  קפיברה מטימו",
+        "color": "#e56b14"
+      }
+    },
+    {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "xp": 2910,
+      "level": 5,
+      "progress": 0.5466666666666666,
+      "toNext": 340,
+      "levelRole": {
+        "name": "Lvl 5 |  קפיברה מטימו",
+        "color": "#e56b14"
+      }
+    },
+    {
+      "name": "STM | Dor The Boss",
+      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+      "xp": 649,
+      "level": 1,
+      "progress": 0.298,
+      "toNext": 351,
+      "levelRole": null
+    },
+    {
+      "name": "STM | Nil",
+      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/eeea4d94c5cb06988bcfaca263cffa86.png?size=128",
+      "xp": 236,
+      "level": 0,
+      "progress": 0.472,
+      "toNext": 264,
+      "levelRole": null
+    },
+    {
+      "name": "MR | Noam_E",
+      "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
+      "xp": 12,
+      "level": 0,
+      "progress": 0.024,
+      "toNext": 488,
+      "levelRole": null
+    },
+    {
+      "name": "Co | 𝑅𝑜𝑒𝑒𝑚𝑎𝑛 龍",
+      "avatar": "https://cdn.discordapp.com/avatars/1171358160737542144/12c00731de3c5b276e52e3e5521e55ac.png?size=128",
+      "xp": 12,
+      "level": 0,
+      "progress": 0.024,
+      "toNext": 488,
+      "levelRole": null
+    }
+  ],
+  "levels": [
+    {
+      "level": 5,
+      "name": "Lvl 5 |  קפיברה מטימו",
+      "color": "#e56b14"
+    },
+    {
+      "level": 10,
+      "name": "Lvl 10 | קפיברה אלפא",
+      "color": "#178eb0"
+    },
+    {
+      "level": 20,
+      "name": "Lvl 20 | איש הקפיברות",
+      "color": "#fa070b"
+    },
+    {
+      "level": 30,
+      "name": "Lvl 30 | קפיברה בכירה",
+      "color": "#15e734"
+    },
+    {
+      "level": 50,
+      "name": "Lvl 50 | קפיברה אגדית",
+      "color": "#f1c40f"
+    },
+    {
+      "level": 75,
+      "name": "Lvl 75 | קפיברה ראשית",
+      "color": "#cc18fa"
+    },
+    {
+      "level": 100,
+      "name": "Lvl 100 | מלך הקפיברות",
+      "color": "#119cff"
+    }
+  ],
+  "staff": [
+    {
+      "name": "הנהלה",
+      "members": [
+        {
+          "name": "OW | Amitos836",
+          "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
+          "role": "Owners",
+          "color": "#5998c1"
+        },
+        {
+          "name": "OW | teom",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "role": "Owners",
+          "color": "#5998c1"
+        },
+        {
+          "name": "Co | 𝑅𝑜𝑒𝑒𝑚𝑎𝑛 龍",
+          "avatar": "https://cdn.discordapp.com/avatars/1171358160737542144/12c00731de3c5b276e52e3e5521e55ac.png?size=128",
+          "role": "Co owner",
+          "color": "#ee509f"
+        },
+        {
+          "name": "MR | Noam_E",
+          "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
+          "role": "Manager",
+          "color": "#e38200"
+        },
+        {
+          "name": "STM | Dor The Boss",
+          "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+          "role": "Staff Manager",
+          "color": "#c010e3"
+        },
+        {
+          "name": "STM | Nil",
+          "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/eeea4d94c5cb06988bcfaca263cffa86.png?size=128",
+          "role": "Staff Manager",
+          "color": "#c010e3"
+        }
+      ]
+    },
+    {
+      "name": "צוות גבוה",
+      "members": [
+        {
+          "name": "CA | Gevos",
+          "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
+          "role": "Co admin",
+          "color": "#ff69b4"
+        }
+      ]
+    }
+  ],
+  "winners": [
+    {
+      "kind": "drop",
+      "title": "הגרלה מהירה",
+      "prize": "200 XP",
+      "names": [
+        "STM | Nil"
+      ],
+      "at": 1796214831991
+    },
+    {
+      "kind": "drop",
+      "title": "מירוץ קפיברות",
+      "prize": "10,000 XP",
+      "names": [
+        "VIP | ƳARIƝØS🔥",
+        "STM | Dor The Boss"
+      ],
+      "at": 1796212241552
+    },
+    {
+      "kind": "drop",
+      "title": "מירוץ קפיברות",
+      "prize": "5,000 XP",
+      "names": [
+        "VIP | ƳARIƝØS🔥"
+      ],
+      "at": 1796206173115
+    },
+    {
+      "kind": "drop",
+      "title": "מירוץ קפיברות",
+      "prize": "2,000 XP",
+      "names": [
+        "CA | Gevos"
+      ],
+      "at": 1796206112600
+    },
+    {
+      "kind": "drop",
+      "title": "הכפתור הנכון",
+      "prize": "1,000 XP",
+      "names": [
+        "OW | teom"
+      ],
+      "at": 1796206045969
+    },
+    {
+      "kind": "drop",
+      "title": "שאלה ותשובות",
+      "prize": "1,000 XP",
+      "names": [
+        "CA | Gevos"
+      ],
+      "at": 1796206041993
+    },
+    {
+      "kind": "drop",
+      "title": "מילת זכייה",
+      "prize": "500 XP",
+      "names": [
+        "OW | Amitos836"
+      ],
+      "at": 1796205984856
+    },
+    {
+      "kind": "drop",
+      "title": "הכפתור הנכון",
+      "prize": "500 XP",
+      "names": [
+        "OW | teom"
+      ],
+      "at": 1796205803552
+    }
+  ]
+};
