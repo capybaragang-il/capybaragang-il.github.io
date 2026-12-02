@@ -309,6 +309,26 @@
   .chat-in button { width: 46px; border-radius: 12px; border: 0; background: var(--orange); cursor: pointer; font-size: 18px; }
   .chat-gate { padding: 30px 22px; text-align: center; color: var(--muted); }
 
+  /* ---------- rules / faq ---------- */
+  .rules-body { line-height: 1.75; }
+  .rules-body h4 { margin: 18px 0 6px; font-size: 19px; color: var(--orange-2); }
+  .rules-body h4:first-child { margin-top: 0; }
+  .rules-body p { margin: 4px 0; }
+  .rules-body .quote { border-inline-start: 3px solid var(--line); padding-inline-start: 12px; color: var(--muted); margin: 4px 0; }
+  .rules-body .small { font-size: 13px; color: var(--dim); }
+  .rules-block { padding: 6px 0; }
+  .rules-block + .rules-block { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 14px; }
+  .faq-item { background: var(--card); border: 1px solid var(--line); border-radius: 16px; margin-bottom: 10px; }
+  .faq-item summary { cursor: pointer; padding: 16px 20px; font-weight: 700; font-size: 16px; list-style: none; display: flex; justify-content: space-between; gap: 10px; }
+  .faq-item summary::after { content: '+'; color: var(--orange); font-size: 22px; line-height: 1; }
+  .faq-item[open] summary::after { content: '−'; }
+  .faq-item .a { padding: 0 20px 16px; color: var(--muted); white-space: pre-line; }
+  mark { background: rgba(245, 160, 67, .35); color: inherit; border-radius: 3px; padding: 0 1px; }
+  .champ { display: flex; align-items: center; gap: 12px; }
+  .champ img { width: 36px; height: 36px; border-radius: 50%; }
+  .champ .gname { font-size: 13px; color: var(--dim); }
+  .champ .cname { font-weight: 700; }
+
   @media (max-width: 960px) {
     .me-grid, .charts { grid-template-columns: 1fr; }
   }
@@ -348,8 +368,8 @@
       <a href="#features">מה יש בשרת</a>
       <a href="#leaderboard">טבלת XP</a>
       <a href="#me">האזור האישי</a>
-      <a href="#birthdays">ימי הולדת</a>
-      <a href="#stats">גרפים</a>
+      <a href="#arcade">ארקייד</a>
+      <a href="#rules">חוקים</a>
       <a href="#staff">הצוות</a>
     </div>
     <button class="btn small login-btn" id="nav-login" type="button">התחברות</button>
@@ -537,6 +557,43 @@
       <div class="chart reveal" id="chart-members"></div>
       <div class="chart reveal" id="chart-messages"></div>
       <div class="chart reveal" id="chart-voice"></div>
+    </div>
+  </div>
+</section>
+
+<section id="arcade">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="kicker">טבלת הארקייד</div>
+      <h2>מי מלך הארקייד? 🕹️</h2>
+      <p>הכי הרבה ניצחונות במשחקי הארקייד, נגד הבוט ונגד חברים.</p>
+    </div>
+    <div class="board-wrap">
+      <div class="board reveal" id="arcade-board"></div>
+      <div class="panel reveal">
+        <h3>👑 האלופים של כל משחק</h3>
+        <div class="ladder" id="arcade-champs" style="gap:12px"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="rules">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="kicker">חוקים ושאלות נפוצות</div>
+      <h2>כל מה שצריך לדעת 📜</h2>
+      <p>החוקים של השרת ותשובות לשאלות הכי נפוצות. אפשר לחפש.</p>
+    </div>
+    <div style="max-width:780px;margin:0 auto">
+      <input class="in" id="rules-search" type="search" placeholder="🔍 חיפוש בחוקים ובשאלות... (למשל: קללות, XP, בוסט)" style="font-size:16px;padding:14px 16px">
+      <div class="tabs" style="display:flex;gap:8px;margin:16px 0 18px">
+        <button class="btn small" type="button" data-tab="rules">📜 חוקים</button>
+        <button class="btn small ghost" type="button" data-tab="faq">❓ שאלות נפוצות</button>
+      </div>
+      <div class="panel rules-body" id="rules-list"></div>
+      <div id="faq-list" hidden></div>
+      <div class="empty" id="rules-empty" hidden>לא נמצא שום דבר. נסו מילה אחרת, או שאלו את הקפיברה בצ'אט 🦫</div>
     </div>
   </div>
 </section>
@@ -1051,6 +1108,113 @@ function renderSite() {
     chart($('chart-voice'), { title: 'דקות בקול ביום', unit: 'דקות ב־30 יום', key: 'voice', points: pts, kind: 'bar', total: sum('voice') });
   }
 
+  // ---------- טבלת ארקייד ----------
+  function renderArcade() {
+    const board = $('arcade-board');
+    const top = data?.arcade?.top || [];
+    if (!top.length) board.append(el('div', { class: 'empty', text: 'הטבלה מתחילה לספור מהיום. שחקו בארקייד ותופיעו כאן! 🎮' }));
+    const medals = ['🥇', '🥈', '🥉'];
+    top.forEach((p, i) => {
+      const img = el('img', { class: 'avatar', alt: '', loading: 'lazy', src: p.avatar });
+      img.onerror = () => { img.style.visibility = 'hidden'; };
+      board.append(el('div', { class: `row${i === 0 ? ' top1' : ''}` },
+        el('div', { class: `rank${i < 3 ? ' medal' : ''}`, text: medals[i] || String(i + 1) }),
+        img,
+        el('div', { class: 'who' }, el('div', { class: 'name', text: p.name }),
+          el('div', { class: 'meta', text: `${fmt(p.played)} משחקים • ${Math.round(p.rate * 100)}% ניצחונות${p.fav ? ` • הכי משחק: ${p.fav}` : ''}` })),
+        el('div', { class: 'xp' }, el('b', { text: fmt(p.wins) }), el('span', { text: 'ניצחונות' }))));
+    });
+    for (const c of data?.arcade?.champions || []) {
+      const row = el('div', { class: 'champ' });
+      if (c.champion) {
+        const img = el('img', { alt: '', loading: 'lazy', src: c.champion.avatar });
+        img.onerror = () => { img.style.visibility = 'hidden'; };
+        row.append(img, el('div', {}, el('div', { class: 'gname', text: c.name }), el('div', { class: 'cname', text: `${c.champion.name} • ${fmt(c.champion.wins)} ניצחונות` })));
+      } else {
+        row.append(el('span', { style: 'width:36px;text-align:center;font-size:20px', text: '❔' }),
+          el('div', {}, el('div', { class: 'gname', text: c.name }), el('div', { class: 'cname', style: 'color:var(--dim)', text: 'עוד אין אלוף' })));
+      }
+      $('arcade-champs').append(row);
+    }
+  }
+
+  // ---------- חוקים ושאלות נפוצות ----------
+  // מרנדר טקסט בסגנון דיסקורד (כותרות, ציטוטים, מודגש) – הכול כטקסט, בלי HTML מבחוץ
+  function inline(node, text, q) {
+    const parts = text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/__/g, '').split(/(\*\*[^*]+\*\*|`[^`]+`)/).filter(Boolean);
+    for (const part of parts) {
+      const bold = part.startsWith('**') && part.endsWith('**');
+      const code = part.startsWith('`') && part.endsWith('`');
+      const raw = bold ? part.slice(2, -2) : code ? part.slice(1, -1) : part;
+      const holder = bold ? el('b') : code ? el('code', { style: 'background:var(--card-2);padding:1px 5px;border-radius:5px' }) : null;
+      const target = holder || node;
+      if (q) {
+        raw.split(new RegExp(`(${q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'i')).forEach((seg, i) => target.append(i % 2 ? el('mark', { text: seg }) : document.createTextNode(seg)));
+      } else target.append(document.createTextNode(raw));
+      if (holder) node.append(holder);
+    }
+  }
+  function renderRules(q = '') {
+    const query = q.trim().toLowerCase();
+    const list = $('rules-list');
+    list.replaceChildren();
+    let shown = 0;
+    for (const block of data?.rules || []) {
+      // כל פסקה = יחידת חיפוש
+      for (const para of block.split(/\n\s*\n/)) {
+        if (query && !para.toLowerCase().includes(query)) continue;
+        const box = el('div', { class: 'rules-block' });
+        for (const line of para.split('\n')) {
+          const t = line.trim();
+          if (!t) continue;
+          let node;
+          if (/^#{1,3}\s/.test(t)) node = el('h4');
+          else if (/^-#\s/.test(t)) node = el('p', { class: 'small' });
+          else if (/^>\s?/.test(t)) node = el('p', { class: 'quote' });
+          else node = el('p');
+          inline(node, t.replace(/^(#{1,3}|-#|>)\s?/, ''), query);
+          box.append(node);
+        }
+        list.append(box);
+        shown++;
+      }
+    }
+    if (!data?.rules?.length) list.append(el('div', { class: 'empty', text: 'החוקים נמצאים בחדר rules בשרת.' }));
+    const faq = $('faq-list');
+    faq.replaceChildren();
+    let faqShown = 0;
+    for (const item of data?.faq || []) {
+      if (query && !(item.q + item.a).toLowerCase().includes(query)) continue;
+      const a = el('div', { class: 'a' });
+      inline(a, item.a, query);
+      const s = el('summary');
+      inline(s, item.q, query);
+      faq.append(el('details', { class: 'faq-item', ...(query ? { open: '' } : {}) }, s, a));
+      faqShown++;
+    }
+    const tab = document.querySelector('[data-tab].active-tab')?.dataset.tab || 'rules';
+    $('rules-empty').hidden = (tab === 'rules' ? shown : faqShown) > 0 || !query;
+  }
+  function setupRules() {
+    const tabs = document.querySelectorAll('[data-tab]');
+    const select = (name) => {
+      tabs.forEach((t) => { t.classList.toggle('ghost', t.dataset.tab !== name); t.classList.toggle('active-tab', t.dataset.tab === name); });
+      $('rules-list').hidden = name !== 'rules';
+      $('faq-list').hidden = name !== 'faq';
+      renderRules($('rules-search').value);
+    };
+    tabs.forEach((t) => t.addEventListener('click', () => select(t.dataset.tab)));
+    $('rules-search').addEventListener('input', () => {
+      // בחיפוש: עוברים אוטומטית ללשונית שיש בה תוצאות
+      renderRules($('rules-search').value);
+      const q = $('rules-search').value.trim();
+      const tab = document.querySelector('[data-tab].active-tab')?.dataset.tab;
+      if (q && tab === 'rules' && !$('rules-list').children.length && $('faq-list').children.length) select('faq');
+      else if (q && tab === 'faq' && !$('faq-list').children.length && $('rules-list').children.length) select('rules');
+    });
+    select('rules');
+  }
+
   // ---------- צ'אט AI ----------
   const chatHistory = [];
   function renderChatGate() {
@@ -1113,6 +1277,8 @@ function renderSite() {
     renderSite();
     renderBirthdays();
     renderCharts();
+    renderArcade();
+    setupRules();
     setupForms();
     setupApply();
     setupChat();
