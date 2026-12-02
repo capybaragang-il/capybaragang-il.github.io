@@ -1,8 +1,8 @@
 // נוצר אוטומטית ע"י הבוט (website-export.js) – לא לערוך ידנית
 window.CAPY_DATA = {
-  "updatedAt": 1796222481712,
+  "updatedAt": 1796222997435,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://allen-packs-understand-protein.trycloudflare.com",
+  "apiUrl": "https://weed-karaoke-rochester-entitled.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
