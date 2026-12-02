@@ -131,9 +131,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796237424934,
+  "updatedAt": 1796238208994,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://register-risks-carried-direction.trycloudflare.com",
+  "apiUrl": "https://organ-going-friday-novels.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -143,6 +143,14 @@ window.CAPY_DATA = {
       "day": 30,
       "month": 12,
       "daysLeft": 28
+    },
+    {
+      "name": "yanyan_2014",
+      "avatar": "https://cdn.discordapp.com/avatars/1487480007843643565/db6b2dbac17bdbf295ebfa58f6041cf9.png?size=128",
+      "text": "13 ביוני",
+      "day": 13,
+      "month": 6,
+      "daysLeft": 193
     },
     {
       "name": "OW | teom",
