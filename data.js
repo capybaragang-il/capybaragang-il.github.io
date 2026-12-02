@@ -1,6 +1,6 @@
 // נוצר אוטומטית ע"י הבוט (website-export.js) – לא לערוך ידנית
 window.CAPY_DATA = {
-  "updatedAt": 1796219369895,
+  "updatedAt": 1796219640183,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "guild": {
     "name": "Capybara Gang",
