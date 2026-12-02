@@ -616,61 +616,6 @@
   </div>
 </section>
 
-<section id="staff-zone" hidden>
-  <div class="wrap">
-    <div class="head">
-      <div class="kicker">אזור הצוות 🔒</div>
-      <h2>כלים לצוות</h2>
-      <p>רק אנשי צוות רואים את החלק הזה. חלק מהכלים רק להנהלה.</p>
-    </div>
-    <div class="stabs" id="stabs">
-      <button type="button" data-st="me">📊 הפעילות שלי</button>
-      <button type="button" data-st="team">👥 כל הצוות</button>
-      <button type="button" data-st="users">🔍 משתמשים</button>
-      <button type="button" data-st="apps">📨 בקשות לצוות</button>
-      <button type="button" data-st="sugs">💡 הצעות</button>
-      <button type="button" data-st="tickets">🎫 טיקטים</button>
-      <button type="button" data-st="breaks">🏖️ הפסקות</button>
-      <button type="button" data-st="docs">📚 נהלים</button>
-      <button type="button" data-st="tpl">📝 תבניות</button>
-      <button type="button" data-st="say" data-mgr hidden>📢 הודעה בשם הבוט</button>
-    </div>
-    <div class="panel sbody" id="sbody"></div>
-  </div>
-</section>
-
-<section id="admin-zone" hidden>
-  <div class="wrap">
-    <div class="head">
-      <div class="kicker" style="color:#ffd36b">אזור ההנהלה 👑</div>
-      <h2>תמונת מצב של השרת</h2>
-      <p>רק מי שיש לו הרשאת Administrator רואה את החלק הזה.</p>
-    </div>
-    <div class="stabs" id="atabs">
-      <button type="button" data-at="overview">📊 סקירה שבועית</button>
-    </div>
-    <div class="panel sbody" id="abody"></div>
-  </div>
-</section>
-
-<section id="dev-zone" hidden>
-  <div class="wrap">
-    <div class="head">
-      <div class="kicker" style="color:#6ee7c8">אזור המפתחים 🛠️</div>
-      <h2>מאחורי הקלעים של הבוט</h2>
-      <p>רק אתה רואה את החלק הזה.</p>
-    </div>
-    <div class="stabs" id="dtabs">
-      <button type="button" data-dt="status">📟 מצב הבוט</button>
-      <button type="button" data-dt="errors">🐞 שגיאות</button>
-      <button type="button" data-dt="files">🗂️ קבצי מצב</button>
-      <button type="button" data-dt="commands">⌨️ פקודות</button>
-      <button type="button" data-dt="actions">⚙️ פעולות</button>
-    </div>
-    <div class="panel sbody" id="dbody"></div>
-  </div>
-</section>
-
 <section id="pet">
   <div class="wrap">
     <div class="head reveal">
@@ -863,6 +808,67 @@
     <h2>מוכנים להצטרף לחבורה? 🦫</h2>
     <p>לוחצים, נכנסים, ומתחילים לצבור XP כבר מההודעה הראשונה.</p>
     <a class="btn join" href="#" target="_blank" rel="noopener">הצטרפו ל־Capybara Gang</a>
+  </div>
+</section>
+
+<section id="staff-zone" hidden>
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker">אזור הצוות 🔒</div>
+      <h2>כלים לצוות</h2>
+      <p>רק אנשי צוות רואים את החלק הזה. חלק מהכלים רק להנהלה.</p>
+    </div>
+    <div class="stabs" id="stabs">
+      <button type="button" data-st="me">📊 הפעילות שלי</button>
+      <button type="button" data-st="team">👥 כל הצוות</button>
+      <button type="button" data-st="users">🔍 משתמשים</button>
+      <button type="button" data-st="sugs">💡 הצעות</button>
+      <button type="button" data-st="tickets">🎫 טיקטים</button>
+      <button type="button" data-st="docs">📚 נהלים</button>
+      <button type="button" data-st="tpl">📝 תבניות</button>
+    </div>
+    <div class="panel sbody" id="sbody"></div>
+  </div>
+</section>
+
+<section id="admin-zone" hidden>
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker" style="color:#ffd36b">אזור ההנהלה 👑</div>
+      <h2>ניהול השרת</h2>
+      <p>רק מי שיש לו הרשאת Administrator רואה את החלק הזה. כל פעולה כאן נרשמת בלוג.</p>
+    </div>
+    <div class="stabs" id="atabs">
+      <button type="button" data-at="overview">📊 סקירה שבועית</button>
+      <button type="button" data-at="monthly">📈 דוח חודשי</button>
+      <button type="button" data-at="user">👤 ניהול משתמש</button>
+      <button type="button" data-at="staff">👔 ניהול צוות</button>
+      <button type="button" data-at="apps">📨 בקשות לצוות</button>
+      <button type="button" data-at="breaks">🏖️ הפסקות</button>
+      <button type="button" data-at="blocks">🚫 חסימות ובאנים</button>
+      <button type="button" data-at="say">📢 הודעה בשם הבוט</button>
+      <button type="button" data-at="settings">⚙️ הגדרות</button>
+      <button type="button" data-at="log">📜 לוג פעולות</button>
+    </div>
+    <div class="panel sbody" id="abody"></div>
+  </div>
+</section>
+
+<section id="dev-zone" hidden>
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker" style="color:#6ee7c8">אזור המפתחים 🛠️</div>
+      <h2>מאחורי הקלעים של הבוט</h2>
+      <p>רק אתה רואה את החלק הזה.</p>
+    </div>
+    <div class="stabs" id="dtabs">
+      <button type="button" data-dt="status">📟 מצב הבוט</button>
+      <button type="button" data-dt="errors">🐞 שגיאות</button>
+      <button type="button" data-dt="files">🗂️ קבצי מצב</button>
+      <button type="button" data-dt="commands">⌨️ פקודות</button>
+      <button type="button" data-dt="actions">⚙️ פעולות</button>
+    </div>
+    <div class="panel sbody" id="dbody"></div>
   </div>
 </section>
 
@@ -1407,37 +1413,6 @@ function renderSite() {
         }
       });
     },
-    async apps(body) {
-      const r = await sget('/applications');
-      if (!r?.ok) throw new Error(r?.message);
-      body.append(el('h4', { text: `📨 בקשות פתוחות לצוות (${r.list.length})` }));
-      if (!r.list.length) body.append(el('div', { class: 'empty', text: 'אין בקשות פתוחות 🎉' }));
-      const statusText = { pending_claim: 'מחכה שאיש צוות ייקח', in_progress: 'עונה על השאלות בטיקט', pending_review: 'מחכה להחלטה' };
-      for (const a of r.list) {
-        const card = el('div', { class: 'app' },
-          el('div', { class: 'srow', style: 'padding:0;border:0' }, img(a.applicant.avatar),
-            el('div', { class: 'grow' }, el('div', { class: 't1', text: a.applicant.name }), el('div', { class: 't2', text: `${ago2(a.createdAt)} • ${a.source === 'website' ? 'מהאתר' : 'מדיסקורד'}` })),
-            el('span', { class: `pill ${a.status === 'pending_review' ? 'warn' : ''}`, text: statusText[a.status] || a.status })));
-        const det = el('details', {}, el('summary', { text: 'התשובות' }));
-        for (const qa of a.answers) det.append(el('div', { class: 'qa' }, el('b', { text: qa.label }), el('span', { text: qa.text || '—' })));
-        card.append(det);
-        if (a.status === 'pending_review' && !a.mine) {
-          const sel = el('select', { class: 'in' }, el('option', { value: '', text: 'בחרו רול לקבלה...' }));
-          for (const role of r.roles) sel.append(el('option', { value: role.id, text: role.name }));
-          const msg = el('div', { class: 'msg' });
-          const act = async (decision) => {
-            if (decision === 'accept' && !sel.value) { setMsg(msg, 'צריך לבחור רול.', false); return; }
-            if (!confirm(decision === 'accept' ? 'לקבל את הבקשה ולתת את הרול?' : 'לדחות את הבקשה?')) return;
-            setMsg(msg, 'מטפל...', true);
-            const res = await ssend('/applications', 'POST', { channelId: a.channelId, decision, roleId: sel.value });
-            setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
-            if (res?.ok) setTimeout(() => openStaffTab('apps'), 1500);
-          };
-          card.append(el('div', { class: 'acts' }, sel, button('✅ קבלה', 'green', () => act('accept')), button('❌ דחייה', 'red', () => act('reject'))), msg);
-        } else if (a.mine) card.append(el('p', { class: 't2', style: 'margin:6px 0 0;color:var(--dim)', text: 'זו הבקשה שלך, אי אפשר לבדוק אותה.' }));
-        body.append(card);
-      }
-    },
     async sugs(body) {
       const r = await sget('/suggestions');
       if (!r?.ok) throw new Error(r?.message);
@@ -1462,16 +1437,6 @@ function renderSite() {
           el('span', { class: `pill ${t.claimedBy ? 'ok' : 'bad'}`, text: t.claimedBy ? `בטיפול: ${t.claimedBy}` : 'לא נלקח' }),
           waiting && Date.now() - t.lastAt > 30 * 60000 ? el('span', { class: 'pill warn', text: '⏰ מחכה לתשובה' }) : null,
           el('a', { href: t.url, target: '_blank', rel: 'noopener', class: 'pill', text: 'פתיחה ↗' })));
-      }
-    },
-    async breaks(body) {
-      const r = await sget('/breaks');
-      if (!r?.ok) throw new Error(r?.message);
-      body.append(el('h4', { text: '🏖️ דיווחי הפסקה (30 הימים האחרונים)' }));
-      if (!r.list.length) body.append(el('div', { class: 'empty', text: 'אף אחד לא בהפסקה.' }));
-      for (const b of r.list) {
-        body.append(el('div', { class: 'srow', style: 'align-items:flex-start' }, img(b.avatar),
-          el('div', { class: 'grow' }, el('div', { class: 't1', text: b.name }), el('div', { style: 'font-size:14px;color:var(--muted);white-space:pre-wrap', text: b.text }), el('div', { class: 't2', text: ago2(b.at) }))));
       }
     },
     async docs(body) {
@@ -1520,30 +1485,6 @@ function renderSite() {
         });
         body.append(form);
       }
-    },
-    async say(body) {
-      const r = await sget('/channels');
-      if (!r?.ok) throw new Error(r?.message);
-      const sel = el('select', { class: 'in', required: '' }, el('option', { value: '', text: 'בחרו חדר...' }));
-      let lastCat = null;
-      let group = sel;
-      for (const c of r.list) {
-        if (c.category !== lastCat) { group = el('optgroup', { label: c.category || 'בלי קטגוריה' }); sel.append(group); lastCat = c.category; }
-        group.append(el('option', { value: c.id, text: `#${c.name}` }));
-      }
-      const text = el('textarea', { class: 'in', maxlength: '2000', required: '', placeholder: 'מה הבוט יכתוב? (אפשר עיצוב של דיסקורד: **מודגש**, # כותרת...)', style: 'min-height:140px' });
-      const msg = el('div', { class: 'msg' });
-      const form = el('form', {}, el('h4', { text: '📢 הודעה בשם הבוט (הנהלה בלבד)' }),
-        el('p', { style: 'margin:0 0 10px;color:var(--dim);font-size:14px', text: 'ההודעה נשלחת בלי תיוגים (@everyone לא יתייג), ונרשמת בלוג message-log.' }),
-        sel, el('div', { style: 'height:8px' }), text, el('button', { class: 'btn small orange', type: 'submit', text: 'שליחה', style: 'margin-top:10px' }), msg);
-      form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        if (!confirm('לשלוח את ההודעה בשם הבוט?')) return;
-        const res = await ssend('/say', 'POST', { channelId: sel.value, content: text.value });
-        setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
-        if (res?.ok) text.value = '';
-      });
-      body.append(form);
     },
   };
 
