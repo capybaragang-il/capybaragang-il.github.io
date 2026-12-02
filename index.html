@@ -410,6 +410,7 @@
       <a href="#arcade">ארקייד</a>
       <a href="#rules">חוקים</a>
       <a href="#staff">הצוות</a>
+      <a href="#staff-zone" id="nav-staff" hidden>🔒 אזור צוות</a>
     </div>
     <button class="btn small login-btn" id="nav-login" type="button">התחברות</button>
     <button class="nav-user" id="nav-user" type="button" title="התנתקות"><img alt="" src=""><span></span></button>
@@ -561,8 +562,20 @@
         </form>
         <div class="msg" id="sug-msg"></div>
       </div>
-      <div class="panel" id="staff-tools" style="grid-column:1/-1" hidden>
-        <h3>🔍 בדיקת XP של חבר <span style="font-size:13px;font-weight:500;color:var(--dim)">• רק לצוות</span></h3>
+    </div>
+  </div>
+</section>
+
+<section id="staff-zone" hidden>
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker">אזור הצוות 🔒</div>
+      <h2>כלים לצוות</h2>
+      <p>רק אנשי צוות רואים את החלק הזה.</p>
+    </div>
+    <div class="grid" style="grid-template-columns:1fr">
+      <div class="panel">
+        <h3>🔍 בדיקת XP של חבר</h3>
         <form id="lookup-form" style="display:flex;gap:10px">
           <input class="in" id="lookup-q" placeholder="שם או שם משתמש של החבר" minlength="2" required>
           <button class="btn orange" type="submit" style="margin:0;width:auto;white-space:nowrap">בדיקה</button>
@@ -1035,6 +1048,8 @@ function renderSite() {
     $('me-area').hidden = !logged;
     $('nav-login').style.display = logged ? 'none' : '';
     $('nav-user').style.display = logged ? 'flex' : 'none';
+    $('staff-zone').hidden = !profile?.isStaff;
+    $('nav-staff').hidden = !profile?.isStaff;
     renderChatGate();
     if (!logged) { pet = null; renderPet(); return; }
     if (!pet) loadPet();
@@ -1046,7 +1061,7 @@ function renderSite() {
     // XP רק לצוות ומעלה
     $('me-xp-box').hidden = !profile.isStaff;
     $('me-basic-box').hidden = profile.isStaff;
-    $('staff-tools').hidden = !profile.isStaff;
+    $('staff-zone').hidden = !profile.isStaff;
     $('me-days').textContent = fmt(profile.daysInServer);
     $('me-joined').textContent = new Date(profile.joinedAt).toLocaleDateString('he-IL', { timeZone: 'Asia/Jerusalem' });
     if (profile.isStaff) {
