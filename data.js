@@ -131,7 +131,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796243527622,
+  "updatedAt": 1796243531571,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://buffalo-hang-expertise-assessed.trycloudflare.com",
   "clientId": "1563896983662366722",
