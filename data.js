@@ -108,9 +108,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796227057771,
+  "updatedAt": 1796227635608,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://continuing-nav-diane-abstract.trycloudflare.com",
+  "apiUrl": "https://canberra-select-breathing-latter.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
