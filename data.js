@@ -131,7 +131,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796248671067,
+  "updatedAt": 1796249270726,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://honolulu-amplifier-inventory-treasurer.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -142,7 +142,7 @@ window.CAPY_DATA = {
       "text": "30 בדצמבר",
       "day": 30,
       "month": 12,
-      "daysLeft": 28
+      "daysLeft": 27
     },
     {
       "name": "yanyan_2014",
@@ -150,7 +150,7 @@ window.CAPY_DATA = {
       "text": "13 ביוני",
       "day": 13,
       "month": 6,
-      "daysLeft": 193
+      "daysLeft": 192
     },
     {
       "name": "OW | teom",
@@ -158,7 +158,7 @@ window.CAPY_DATA = {
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
-      "daysLeft": 289
+      "daysLeft": 288
     },
     {
       "name": "OW | Amitos836",
@@ -166,17 +166,10 @@ window.CAPY_DATA = {
       "text": "29 באוקטובר",
       "day": 29,
       "month": 10,
-      "daysLeft": 331
+      "daysLeft": 330
     }
   ],
   "charts": [
-    {
-      "date": "2026-11-03",
-      "messages": 0,
-      "voice": 0,
-      "joins": 0,
-      "members": 3
-    },
     {
       "date": "2026-11-04",
       "messages": 0,
@@ -378,6 +371,13 @@ window.CAPY_DATA = {
       "messages": 44,
       "voice": 175,
       "joins": 1,
+      "members": 14
+    },
+    {
+      "date": "2026-12-03",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
       "members": 14
     }
   ],
