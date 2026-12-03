@@ -955,10 +955,10 @@
     </div>
     <div class="panel" id="games-panel" style="margin-top:18px" hidden>
       <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">
-        <h3 style="margin:0">🎮 משחקים עם הקפיברה</h3>
-        <span class="pet-coins" id="games-coins"></span>
+        <h3 style="margin:0">🎾 במה לשחק עם הקפיברה?</h3>
+        <span style="display:flex;gap:8px;align-items:center"><span class="pet-coins" id="games-coins"></span><button class="btn small ghost" type="button" id="games-close" style="margin:0">✖ סגירה</button></span>
       </div>
-      <p style="margin:6px 0 0;color:var(--dim);font-size:14px">משחקים איתה באמת! כל משחק משמח אותה (+15 שמחה) ומביא 🪙 לפי הניקוד, עד 8 למשחק ו־40 ביום. משחק עולה קצת אנרגיה.</p>
+      <p style="margin:6px 0 0;color:var(--dim);font-size:14px">כל משחק משמח אותה (+15 שמחה) ומביא 🪙 לפי הניקוד, עד 8 למשחק ו־40 ביום. משחק עולה קצת אנרגיה.</p>
       <div class="games" id="games-list"></div>
       <div id="game-stage" hidden></div>
       <div class="msg" id="games-msg"></div>
@@ -2486,6 +2486,12 @@ function renderSite() {
         small.textContent = '';
         continue;
       }
+      if (act === 'play') {
+        // 🎾 לשחק = פותח את המשחקים (בלי זמן המתנה)
+        btn.disabled = busy || pet.sleeping;
+        small.textContent = pet.sleeping ? 'היא ישנה' : gamesOpen ? 'בחרו משחק ⬇️' : '3 משחקים';
+        continue;
+      }
       const wait = Math.max(0, (pet.cooldowns[act] || 0) - passed);
       btn.disabled = busy || pet.sleeping || wait > 0;
       small.textContent = wait > 0 ? `בעוד ${mmss(wait)}` : '';
@@ -2511,7 +2517,7 @@ function renderSite() {
     const shop = $('pet-shop');
     shop.hidden = !profile || !pet?.shop;
     $('house-panel').hidden = shop.hidden;
-    $('games-panel').hidden = shop.hidden;
+    $('games-panel').hidden = shop.hidden || !gamesOpen;
     if (shop.hidden) return;
     $('shop-coins').textContent = `יש לך 🪙 ${fmt(pet.coins || 0)}${pet.careCoinsLeft ? ` • עוד ${pet.careCoinsLeft} מטיפול היום` : ''}`;
     $('house-coins').textContent = `🪙 ${fmt(pet.coins || 0)}`;
@@ -2592,6 +2598,7 @@ function renderSite() {
     memory: { emoji: '🧠', how: 'הופכים קלפים ומוצאים זוגות. כמה שפחות ניסיונות, יותר נקודות.' },
   };
   let gameRunning = false;
+  let gamesOpen = false; // נפתח כשלוחצים על "🎾 לשחק"
   function renderGames() {
     if (!pet?.games) return;
     $('games-coins').textContent = `🪙 עוד ${pet.gameCoinsLeft} ממשחקים היום`;
@@ -2782,8 +2789,22 @@ function renderSite() {
     setTimeout(() => p.remove(), 650);
   }
   function setupPet() {
-    $('pet-actions').querySelectorAll('[data-act]').forEach((b) => b.addEventListener('click', () => petAction(b.dataset.act)));
+    $('pet-actions').querySelectorAll('[data-act]').forEach((b) => b.addEventListener('click', () => {
+      if (b.dataset.act !== 'play') { petAction(b.dataset.act); return; }
+      gamesOpen = true;
+      renderShop();
+      renderPet();
+      $('games-panel').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }));
     $('pet-work').addEventListener('click', (e) => { if (e.currentTarget.dataset.act) petAction(e.currentTarget.dataset.act); });
+    $('games-close').addEventListener('click', () => {
+      if (gameRunning && !confirm('לצאת מהמשחק באמצע?')) return;
+      $('game-stage').querySelector('.btn.ghost')?.click(); // עוצר משחק פעיל
+      gamesOpen = false;
+      renderShop();
+      renderPet();
+      $('pet-scene').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
     $('pet-name').addEventListener('click', () => {
       const name = prompt('איך לקרוא לקפיברה?', pet?.name || '');
       if (name) petAction('rename', { name });
