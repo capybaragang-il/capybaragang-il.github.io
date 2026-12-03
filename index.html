@@ -465,6 +465,60 @@
   .ev-date b { display: block; font-size: 20px; }
   .ev-date span { font-size: 12px; color: var(--dim); }
   @media (max-width: 960px) { .live-grid, .cal-grid { grid-template-columns: 1fr; } }
+
+  /* ---------- 🤝 קפיברות של חברים ---------- */
+  .friends { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; margin-top: 12px; }
+  .friend { border: 1px solid var(--line); background: var(--card-2); border-radius: 14px; padding: 10px; display: flex; gap: 10px; align-items: center; cursor: pointer; text-align: start; color: inherit; font: inherit; }
+  .friend:hover { border-color: var(--orange); }
+  .friend img { width: 38px; height: 38px; border-radius: 50%; flex: none; }
+  .friend .t2 { font-size: 12.5px; color: var(--dim); }
+  .visit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 14px; border-top: 1px solid var(--line); padding-top: 14px; }
+  .visit .pet-scene { margin: 0; padding: 10px 8px 6px; }
+  .visit .pet-scene svg { max-width: 320px; }
+  @media (max-width: 700px) { .visit { grid-template-columns: 1fr; } }
+
+  /* ---------- 💭 צ'אט • 🗳️ סקרים • 🏆 תחרות • 🏅 הישגים ---------- */
+  .comm-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 18px; align-items: start; margin-top: 18px; }
+  @media (max-width: 960px) { .comm-grid { grid-template-columns: 1fr; } }
+  .chat-box { height: 420px; overflow-y: auto; display: flex; flex-direction: column; gap: 2px; padding: 4px 2px; overscroll-behavior: contain; }
+  .cmsg { display: flex; gap: 8px; align-items: flex-start; padding: 6px 4px; border-radius: 10px; }
+  .cmsg:hover { background: var(--card-2); }
+  .cmsg img { width: 32px; height: 32px; border-radius: 50%; flex: none; background: var(--card-2); }
+  .cmsg .grow { flex: 1; min-width: 0; }
+  .cmsg .who { font-weight: 700; font-size: 14px; }
+  .cmsg .who small { color: var(--dim); font-weight: 400; font-size: 12px; margin-inline-start: 6px; }
+  .cmsg .txt { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 15px; unicode-bidi: plaintext; }
+  .cmsg .tools { display: none; gap: 4px; }
+  .cmsg:hover .tools, .cmsg:focus-within .tools { display: flex; }
+  .cmsg .tools button { background: none; border: 0; cursor: pointer; font-size: 14px; padding: 2px; }
+  .chat-form { display: flex; gap: 8px; margin-top: 10px; }
+  .chat-form .in { margin: 0; flex: 1; }
+  .poll { border: 1px solid var(--line); background: var(--card-2); border-radius: 14px; padding: 12px; margin-top: 10px; }
+  .poll .q { font-weight: 700; margin-bottom: 8px; }
+  .popt { position: relative; display: flex; justify-content: space-between; gap: 8px; width: 100%; text-align: start; border: 1px solid var(--line); background: var(--card); color: inherit; font: inherit; border-radius: 10px; padding: 8px 12px; margin-top: 6px; overflow: hidden; }
+  button.popt { cursor: pointer; }
+  button.popt:hover { border-color: var(--orange); }
+  .popt i { position: absolute; inset: 0 auto 0 0; background: rgba(245, 160, 67, .18); inset-inline-start: 0; }
+  .popt span, .popt b { position: relative; }
+  .popt.mine { border-color: var(--orange); }
+  .comp-head { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+  .comp-head .ic { font-size: 42px; }
+  .prizes { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .trivia-q { border: 1px solid var(--line); background: var(--card-2); border-radius: 14px; padding: 12px; margin-top: 10px; }
+  .trivia-q .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 8px; }
+  .trivia-q label { display: flex; gap: 6px; align-items: center; border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; cursor: pointer; background: var(--card); }
+  .trivia-q label.right { border-color: var(--green); background: rgba(124, 197, 107, .15); }
+  .trivia-q label.wrong { border-color: #ff6b5b; background: rgba(255, 107, 91, .12); }
+  @media (max-width: 600px) { .trivia-q .opts { grid-template-columns: 1fr; } }
+  .badges { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; margin-top: 12px; }
+  .badge { border: 1px solid var(--line); background: var(--card-2); border-radius: 14px; padding: 10px 12px; display: flex; gap: 10px; align-items: center; }
+  .badge .ic { font-size: 30px; flex: none; }
+  .badge.locked .ic { filter: grayscale(1); opacity: .45; }
+  .badge.done { border-color: rgba(245, 160, 67, .6); }
+  .badge .nm { font-weight: 700; font-size: 14.5px; }
+  .badge .ds { font-size: 12.5px; color: var(--dim); }
+  .badge .track { height: 5px; border-radius: 9px; background: var(--card); margin-top: 5px; overflow: hidden; }
+  .badge .track i { display: block; height: 100%; background: var(--orange); }
   @media (max-width: 600px) { .pet-actions { grid-template-columns: repeat(2, 1fr); } }
 
   /* ---------- rules / faq ---------- */
@@ -528,6 +582,7 @@
       <a href="#events">אירועים</a>
       <a href="#leaderboard">טבלת XP</a>
       <a href="#me">האזור האישי</a>
+      <a href="#community">קהילה</a>
       <a href="#arcade">ארקייד</a>
       <a href="#rules">חוקים</a>
       <a href="#staff">הצוות</a>
@@ -732,6 +787,15 @@
         <div class="msg" id="sug-msg"></div>
       </div>
     </div>
+    <div class="panel" id="ach-panel" style="margin-top:18px" hidden>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">
+        <h3 style="margin:0">🏅 ההישגים שלי</h3>
+        <span class="pill" id="ach-count"></span>
+      </div>
+      <p style="margin:6px 0 0;color:var(--dim);font-size:14px">כל הישג שפותחים מביא 🪙 מטבעות לקפיברה שלכם.</p>
+      <div class="msg ok" id="ach-msg"></div>
+      <div class="badges" id="ach-list"></div>
+    </div>
   </div>
 </section>
 
@@ -846,6 +910,49 @@
       </div>
       <p style="margin:6px 0 0;color:var(--dim);font-size:14px">מרוויחים 🪙 מטבעות מכל משמרת עבודה, ועוד 2 על כל האכלה, משחק או מקלחת (עד 10 ביום). כל מה שקונים נשאר שלכם לתמיד.</p>
       <div id="shop-items"></div>
+    </div>
+    <div class="panel" id="friends-panel" style="margin-top:18px" hidden>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">
+        <h3 style="margin:0">🤝 הקפיברות של החברים</h3>
+        <input class="in" id="friends-q" placeholder="🔎 לחפש חבר או קפיברה" style="max-width:240px;margin:0">
+      </div>
+      <p style="margin:6px 0 0;color:var(--dim);font-size:14px">מבקרים את הקפיברות של חברי השרת ונותנים להן עוגייה 🍪 (פעם ביום לכל חבר, עד 5 ביום). על כל פינוק מקבלים 🪙 אחד.</p>
+      <div class="friends" id="friends-list"></div>
+      <div id="friend-visit"></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="community">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="kicker">הקהילה באתר</div>
+      <h2>מתחרים, מצביעים ומדברים 🏆</h2>
+      <p>תחרות XP חדשה כל יום, סקרים של ההנהלה, וצ'אט עם כל חברי השרת שמחוברים לאתר.</p>
+    </div>
+    <div id="comm-gate" class="panel gate reveal">
+      <div style="font-size:44px">🏆</div>
+      <h3 style="margin:6px 0 0">מתחברים ומצטרפים</h3>
+      <p>התחרויות, הסקרים והצ'אט פתוחים לחברי השרת שמחוברים עם דיסקורד.</p>
+      <button class="btn" type="button" data-login>התחברות עם דיסקורד</button>
+    </div>
+    <div id="comm-area" hidden>
+      <div class="panel" id="comp-panel"></div>
+      <div class="comm-grid">
+        <div class="panel">
+          <h3>🗳️ סקרים</h3>
+          <div id="polls-list"></div>
+        </div>
+        <div class="panel">
+          <h3>💭 הצ'אט של האתר <span class="live-dot" aria-hidden="true"></span></h3>
+          <div class="chat-box" id="chat-box" aria-live="polite"></div>
+          <form class="chat-form" id="chat-form">
+            <input class="in" id="chat-in" maxlength="300" placeholder="כתבו משהו לכולם..." autocomplete="off">
+            <button class="btn small orange" type="submit">שליחה</button>
+          </form>
+          <p style="margin:6px 0 0;color:var(--dim);font-size:12.5px">שומרים על החוקים של השרת גם כאן 🙂 בלי קישורים. הצוות יכול למחוק הודעות.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -982,6 +1089,9 @@
       <button type="button" data-at="monthly">📈 דוח חודשי</button>
       <button type="button" data-at="user">👤 ניהול משתמש</button>
       <button type="button" data-at="events">📅 לוח אירועים</button>
+      <button type="button" data-at="polls">🗳️ סקרים</button>
+      <button type="button" data-at="comp">🏆 תחרויות</button>
+      <button type="button" data-at="sitechat">💭 צ'אט האתר</button>
       <button type="button" data-at="staff">👔 ניהול צוות</button>
       <button type="button" data-at="team">👥 חובות הצוות</button>
       <button type="button" data-at="apps">📨 בקשות לצוות</button>
@@ -1291,6 +1401,7 @@ function renderSite() {
     $('nav-admin').hidden = !profile?.isAdmin;
     if (profile?.isAdmin) setupAdminZone();
     renderChatGate();
+    renderSocial();
     if (!logged) { pet = null; renderPet(); return; }
     if (!pet) loadPet();
     $('nav-user').querySelector('img').src = profile.avatar;
@@ -1868,6 +1979,94 @@ function renderSite() {
         el('p', { style: 'margin:0 0 6px;color:var(--dim);font-size:13px', text: 'אירוע חדש נשמר כטיוטה שרק ההנהלה רואה. "📢 פרסום" מציג אותו לכולם באתר, ואפשר גם לשלוח הודעה בחדר event-updates. הגרלות פעילות נכנסות לבד.' }));
       if (!r.list.length) body.append(el('div', { class: 'empty', text: 'הלוח ריק.' }));
       for (const ev of r.list) body.append(eventRow(ev, refresh));
+    },
+    async polls(body) {
+      const r = await aget('/social/polls');
+      if (!r?.ok) throw new Error(r?.message);
+      const question = el('input', { class: 'in', maxlength: '150', placeholder: 'השאלה (למשל: איזה אירוע לעשות בשבוע הבא?)' });
+      const optsBox = el('div');
+      const addOpt = (v = '') => { if (optsBox.children.length < 6) optsBox.append(el('input', { class: 'in', maxlength: '60', placeholder: `תשובה ${optsBox.children.length + 1}`, value: v, style: 'margin-top:6px' })); };
+      addOpt(); addOpt();
+      const hours = el('select', { class: 'in', style: 'max-width:180px' }, ...[[6, '6 שעות'], [24, 'יום'], [72, '3 ימים'], [168, 'שבוע'], [336, 'שבועיים']].map(([v, t]) => el('option', { value: String(v), text: t })));
+      hours.value = '24';
+      const msg = el('div', { class: 'msg' });
+      const submit = el('button', { class: 'btn small orange', type: 'submit', text: '🗳️ פרסום הסקר', style: 'margin-top:10px' });
+      const form = el('form', {}, question, optsBox, button('➕ עוד תשובה', 'ghost', () => addOpt()),
+        el('label', { style: 'display:flex;gap:8px;align-items:center;margin-top:10px' }, el('span', { text: 'כמה זמן פתוח:' }), hours), submit, msg);
+      form.addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        submit.disabled = true;
+        const res = await asend('/social/polls', { question: question.value, options: [...optsBox.querySelectorAll('input')].map((i) => i.value), hours: Number(hours.value) });
+        submit.disabled = false;
+        setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+        if (res?.ok) setTimeout(() => openAdminTab('polls'), 800);
+      });
+      body.append(el('h4', { text: '➕ סקר חדש' }), el('p', { style: 'margin:0 0 6px;color:var(--dim);font-size:13px', text: 'הסקר מופיע מיד באתר בחלק "קהילה". כל אחד מצביע פעם אחת, והתוצאות מוצגות אחרי שמצביעים.' }), form);
+      body.append(el('h4', { style: 'margin-top:20px', text: `🗳️ הסקרים (${r.list.length})` }));
+      if (!r.list.length) body.append(el('div', { class: 'empty', text: 'עוד אין סקרים.' }));
+      for (const p of r.list) {
+        const act = async (fn) => { const res = await fn(); alert(res?.message || 'השירות לא זמין.'); if (res?.ok) openAdminTab('polls'); };
+        const card = pollCard(p, null);
+        const btns = el('div', { style: 'display:flex;gap:6px;margin-top:8px;flex-wrap:wrap' });
+        if (!p.ended) btns.append(button('🔒 לסגור עכשיו', 'ghost', () => { if (confirm('לסגור את הסקר?')) act(() => asend('/social/polls/close', { id: p.id })); }));
+        btns.append(button('🗑️ מחיקה', 'ghost', () => { if (confirm('למחוק את הסקר?')) act(() => api(`/api/admin/social/polls?id=${encodeURIComponent(p.id)}`, { method: 'DELETE' }).catch(() => null)); }));
+        card.append(el('div', { class: 't2', style: 'margin-top:6px;font-size:12.5px;color:var(--dim)', text: `נוצר ע"י ${p.by}` }), btns);
+        body.append(card);
+      }
+    },
+    async comp(body) {
+      const r = await aget('/social/comp');
+      if (!r?.ok) throw new Error(r?.message);
+      const act = async (payload, ask) => { if (ask && !confirm(ask)) return; const res = await asend('/social/comp', payload); alert(res?.message || 'השירות לא זמין.'); if (res?.ok) openAdminTab('comp'); };
+      const c = r.current;
+      body.append(el('h4', { text: '🏆 התחרות עכשיו' }));
+      if (c) {
+        body.append(el('div', { class: 'srow' }, el('span', { style: 'font-size:30px', text: c.emoji }), el('div', { class: 'grow' },
+          el('div', { class: 't1', text: c.title }), el('div', { class: 't2', text: `${c.players} משתתפים • נגמרת ${new Date(c.endAt).toLocaleString('he-IL', { timeZone: 'Asia/Jerusalem', weekday: 'long', hour: '2-digit', minute: '2-digit' })} • פרסים ${c.prizes.join(' / ')} XP` }))));
+        c.top.slice(0, 3).forEach((u, i) => body.append(el('div', { class: 't2', style: 'font-size:14px', text: `${['🥇', '🥈', '🥉'][i]} ${u.name} • ${fmt(u.score)} ${c.unit}` })));
+        body.append(el('div', { style: 'display:flex;gap:6px;flex-wrap:wrap;margin-top:10px' },
+          button('🏁 לסיים עכשיו ולחלק פרסים', 'orange', () => act({ action: 'end', award: true }, 'לסיים את התחרות עכשיו ולתת את ה־XP למקומות 1–3?')),
+          button('⛔ לבטל בלי פרסים', 'ghost', () => act({ action: 'end', award: false }, 'לבטל את התחרות בלי לתת פרסים?'))));
+      } else body.append(el('div', { class: 'empty', text: 'אין תחרות פעילה כרגע.' }));
+      const type = el('select', { class: 'in', style: 'max-width:260px' }, el('option', { value: '', text: '🎲 אקראי' }), ...r.types.map((t) => el('option', { value: t.type, text: `${t.emoji} ${t.title}` })));
+      body.append(el('h4', { style: 'margin-top:20px', text: '▶️ להתחיל תחרות חדשה' }),
+        el('p', { style: 'margin:0 0 6px;color:var(--dim);font-size:13px', text: c ? 'התחרות הנוכחית תסתיים (בלי פרסים) ותתחיל חדשה.' : 'התחרות תתחיל מיד.' }),
+        el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap;align-items:center' }, type,
+          button('▶️ להתחיל', 'orange', () => act({ action: 'new', type: type.value }, c ? 'לעצור את התחרות הנוכחית בלי פרסים ולהתחיל חדשה?' : null))));
+      const s = r.settings;
+      const auto = el('input', { type: 'checkbox' }); auto.checked = s.auto;
+      const prize = (v) => el('input', { class: 'in', type: 'number', min: '0', max: '5000', value: String(v), style: 'max-width:110px;margin:0' });
+      const p = [prize(s.prizes[0]), prize(s.prizes[1]), prize(s.prizes[2])];
+      const hours = el('input', { class: 'in', type: 'number', min: '1', max: '168', value: String(s.hours), style: 'max-width:110px;margin:0' });
+      body.append(el('h4', { style: 'margin-top:20px', text: '⚙️ הגדרות' }),
+        el('label', { style: 'display:flex;gap:8px;align-items:center' }, auto, el('span', { text: 'כשתחרות נגמרת, להתחיל לבד תחרות אקראית חדשה' })),
+        el('div', { style: 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px' }, el('span', { text: 'פרסים ב־XP: 🥇' }), p[0], el('span', { text: '🥈' }), p[1], el('span', { text: '🥉' }), p[2]),
+        el('div', { style: 'display:flex;gap:8px;align-items:center;margin-top:10px' }, el('span', { text: 'כמה שעות כל תחרות:' }), hours),
+        button('💾 שמירה', 'orange', () => act({ action: 'settings', auto: auto.checked, prizes: p.map((x) => Number(x.value)), hours: Number(hours.value) })));
+      body.append(el('h4', { style: 'margin-top:20px', text: '📜 תחרויות אחרונות' }));
+      if (!r.history.length) body.append(el('div', { class: 'empty', text: 'עוד לא הסתיימו תחרויות.' }));
+      for (const h of r.history) body.append(compHistoryRow(h));
+    },
+    async sitechat(body) {
+      const r = await aget('/social/chat/blocked');
+      if (!r?.ok) throw new Error(r?.message);
+      body.append(el('h4', { text: '💭 הצ\'אט של האתר' }),
+        el('p', { style: 'margin:0 0 6px;color:var(--dim);font-size:14px', text: 'כל הצוות יכול למחוק הודעות ישר מהצ\'אט (🗑️ כשעוברים על הודעה). ההנהלה יכולה גם לחסום (🚫). חסימה מוחקת את כל ההודעות של המשתמש.' }));
+      const out = el('div');
+      body.append(el('h4', { style: 'margin-top:14px', text: '🚫 לחסום משתמש מהצ\'אט' }), userPicker(async (u) => {
+        const reason = prompt(`למה לחסום את ${u.name} מהצ'אט?`);
+        if (reason === null) return;
+        const res = await asend('/social/chat/block', { userId: u.id, block: true, reason });
+        alert(res?.message || 'השירות לא זמין.');
+        if (res?.ok) openAdminTab('sitechat');
+      }, 'שם או ID'), out);
+      body.append(el('h4', { style: 'margin-top:20px', text: `חסומים (${r.list.length})` }));
+      if (!r.list.length) body.append(el('div', { class: 'empty', text: 'אף אחד לא חסום.' }));
+      for (const b of r.list) {
+        body.append(el('div', { class: 'srow' }, img(b.avatar), el('div', { class: 'grow' }, el('div', { class: 't1', text: b.name }),
+          el('div', { class: 't2', text: `ע"י ${b.by} • ${ago2(b.at)}${b.reason ? ` • ${b.reason}` : ''}` })),
+          button('✅ להסיר חסימה', 'ghost', async () => { const res = await asend('/social/chat/block', { userId: b.id, block: false }); alert(res?.message || 'השירות לא זמין.'); if (res?.ok) openAdminTab('sitechat'); })));
+      }
     },
     async staff(body) {
       const r = await aget('/staff');
@@ -2488,6 +2687,7 @@ function renderSite() {
     setupApply();
     setupChat();
     setupCommunity();
+    setupSocial();
     renderMe();
     // בודקים שה־API זמין (המחשב של השרת דולק)
     const status = data?.apiUrl ? await api('/api/status', { timeout: 8000 }).catch(() => null) : null;
@@ -2698,6 +2898,318 @@ function renderSite() {
     $('cal-prev').addEventListener('click', () => { calMonth.m -= 1; if (calMonth.m < 0) { calMonth.m = 11; calMonth.y -= 1; } renderCalendar(); });
     $('cal-next').addEventListener('click', () => { calMonth.m += 1; if (calMonth.m > 11) { calMonth.m = 0; calMonth.y += 1; } renderCalendar(); });
   }
+  // ---------- 🏆 תחרויות • 🗳️ סקרים • 💭 צ'אט • 🏅 הישגים • 🤝 חברים ----------
+  const sget2 = (p) => api(`/api/social${p}`).catch(() => null);
+  const ssend2 = (p, body) => api(`/api/social${p}`, { method: 'POST', body }).catch(() => null);
+  const clock = (ts) => new Date(ts).toLocaleTimeString('he-IL', { timeZone: 'Asia/Jerusalem', hour: '2-digit', minute: '2-digit' });
+  const leftText = (ms) => {
+    if (ms <= 0) return 'מסתיימת עכשיו...';
+    const h = Math.floor(ms / 3_600_000);
+    const m = Math.floor((ms % 3_600_000) / 60_000);
+    return h ? `${h} שע' ו־${m} דק'` : m ? `${m} דק'` : `${Math.ceil(ms / 1000)} שנ'`;
+  };
+  let socialStarted = false;
+  let commVisible = false;
+  let comp = null;
+  let triviaOn = false;
+
+  function pollCard(p, onVote) {
+    const card = el('div', { class: 'poll' }, el('div', { class: 'q', text: p.question }));
+    const total = p.counts ? p.counts.reduce((a, b) => a + b, 0) : 0;
+    p.options.forEach((o, i) => {
+      if (p.counts) {
+        const pct = total ? Math.round((p.counts[i] / total) * 100) : 0;
+        card.append(el('div', { class: `popt${p.myVote === i ? ' mine' : ''}` }, el('i', { style: `width:${pct}%` }),
+          el('span', { text: `${p.myVote === i ? '✔️ ' : ''}${o}` }), el('b', { text: `${pct}% (${p.counts[i]})` })));
+      } else {
+        const b = el('button', { type: 'button', class: 'popt' }, el('span', { text: o }));
+        b.addEventListener('click', () => onVote?.(i, o));
+        card.append(b);
+      }
+    });
+    card.append(el('div', { class: 't2', style: 'margin-top:8px;font-size:12.5px;color:var(--dim)', text: p.ended ? `🔒 הסקר נסגר • ${p.total} הצביעו` : `${p.total} הצביעו • נסגר בעוד ${leftText(p.endsAt - Date.now())}${p.counts ? '' : ' • התוצאות מוצגות אחרי שמצביעים'}` }));
+    return card;
+  }
+  function compHistoryRow(h) {
+    const w = h.winners.length ? h.winners.map((u, i) => `${['🥇', '🥈', '🥉'][i] || ''} ${u.name} (${fmt(u.score)}${u.prize ? ` • +${fmt(u.prize)} XP` : ''})`).join('  ') : (h.cancelled ? 'בוטלה' : 'לא היו משתתפים');
+    return el('div', { class: 'srow', style: 'align-items:flex-start' }, el('span', { style: 'font-size:24px', text: h.emoji }),
+      el('div', { class: 'grow' }, el('div', { class: 't1', text: h.title }), el('div', { style: 'font-size:14px;color:var(--muted)', text: w }),
+        el('div', { class: 't2', text: new Date(h.endedAt).toLocaleDateString('he-IL', { timeZone: 'Asia/Jerusalem', weekday: 'long', day: 'numeric', month: 'numeric' }) })));
+  }
+
+  // ----- 🏆 התחרות -----
+  async function loadComp() {
+    if (triviaOn) return;
+    const r = await sget2('/comp');
+    if (r?.ok) { comp = r; renderComp(); }
+  }
+  function renderComp() {
+    const box = $('comp-panel');
+    if (triviaOn || !comp) return;
+    box.replaceChildren();
+    const c = comp.current;
+    if (!c) {
+      box.append(el('h3', { text: '🏆 תחרות XP' }), el('div', { class: 'empty', text: 'אין תחרות כרגע. תחרות חדשה תתחיל בקרוב!' }));
+    } else {
+      box.append(el('div', { class: 'comp-head' }, el('span', { class: 'ic', text: c.emoji }),
+        el('div', { class: 'grow', style: 'flex:1;min-width:200px' }, el('div', { class: 'kicker', style: 'margin:0', text: '🏆 התחרות של עכשיו' }), el('h3', { style: 'margin:2px 0', text: c.title }),
+          el('div', { style: 'color:var(--muted);font-size:14.5px', text: c.desc })),
+        el('div', { style: 'text-align:center' }, el('div', { class: 't2', style: 'color:var(--dim);font-size:13px', text: 'נגמרת בעוד' }), el('b', { id: 'comp-left', style: 'font-size:20px', text: leftText(c.endAt - Date.now()) }))));
+      box.append(el('div', { class: 'prizes' }, ...c.prizes.map((p, i) => el('span', { class: 'pill warn', text: `${['🥇', '🥈', '🥉'][i]} ${fmt(p)} XP` })),
+        el('span', { class: 'pill', text: `👥 ${c.players} משתתפים` }),
+        c.me ? el('span', { class: 'pill ok', text: `אתם במקום ${c.me.place} • ${fmt(c.me.score)} ${c.unit}` }) : null));
+      if (c.trivia) {
+        if (c.trivia.played) box.append(el('p', { style: 'margin:12px 0 0;color:var(--green)', text: '✔️ כבר שיחקתם בטריוויה הזו. בהצלחה!' }));
+        else box.append(button(`❓ להתחיל טריוויה (${c.trivia.count} שאלות • ${Math.round(c.trivia.seconds / 60)} דקות)`, 'orange', startTrivia));
+      }
+      const list = el('div', { style: 'margin-top:10px' });
+      if (!c.top.length) list.append(el('div', { class: 'empty', style: 'padding:16px', text: c.trivia ? 'עוד אף אחד לא ענה נכון. תהיו הראשונים!' : 'עוד אין משתתפים. מתחילים עכשיו בדיסקורד!' }));
+      c.top.forEach((u, i) => list.append(el('div', { class: 'srow', style: 'padding:8px 4px' }, el('b', { style: 'width:26px;text-align:center', text: ['🥇', '🥈', '🥉'][i] || String(i + 1) }), img(u.avatar),
+        el('div', { class: 'grow' }, el('div', { class: 't1', text: u.name })), el('b', { text: `${fmt(u.score)} ${c.unit}` }))));
+      box.append(list);
+    }
+    if (comp.history?.length) {
+      const d = el('details', { style: 'margin-top:12px' }, el('summary', { style: 'cursor:pointer;color:var(--muted)', text: '📜 הזוכים בתחרויות הקודמות' }));
+      comp.history.forEach((h) => d.append(compHistoryRow(h)));
+      box.append(d);
+    }
+  }
+  async function startTrivia() {
+    if (!confirm('יש לכם ניסיון אחד בלבד, ו־3 דקות לענות. מתחילים?')) return;
+    const r = await ssend2('/comp/trivia/start');
+    if (!r?.ok) { alert(r?.message || 'השירות לא זמין.'); return; }
+    triviaOn = true;
+    const box = $('comp-panel');
+    const end = Date.now() + r.leftMs;
+    const timer = el('b', { style: 'font-size:20px' });
+    const form = el('form');
+    r.questions.forEach((q, qi) => {
+      const opts = el('div', { class: 'opts' });
+      q.options.forEach((o, oi) => opts.append(el('label', {}, el('input', { type: 'radio', name: `tq${qi}`, value: String(oi) }), el('span', { text: o }))));
+      form.append(el('div', { class: 'trivia-q' }, el('div', { class: 't1', text: `${qi + 1}. ${q.q}` }), opts));
+    });
+    const submit = el('button', { class: 'btn orange', type: 'submit', text: '✔️ לשלוח תשובות', style: 'margin-top:12px' });
+    const msg = el('div', { class: 'msg' });
+    form.append(submit, msg);
+    box.replaceChildren(el('div', { class: 'comp-head' }, el('span', { class: 'ic', text: '❓' }), el('h3', { style: 'margin:0;flex:1', text: 'טריוויה על השרת' }), timer), form);
+    let sent = false;
+    const send = async () => {
+      if (sent) return;
+      sent = true;
+      clearInterval(tick);
+      submit.disabled = true;
+      const answers = r.questions.map((_, qi) => { const c = form.querySelector(`input[name="tq${qi}"]:checked`); return c ? Number(c.value) : -1; });
+      const res = await ssend2('/comp/trivia/answer', { answers });
+      setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
+      if (res?.correct) {
+        res.correct.forEach((ci, qi) => form.querySelectorAll(`input[name="tq${qi}"]`).forEach((inp) => {
+          const lab = inp.closest('label');
+          if (Number(inp.value) === ci) lab.classList.add('right'); else if (inp.checked) lab.classList.add('wrong');
+          inp.disabled = true;
+        }));
+      }
+      submit.replaceWith(button('🏆 חזרה לטבלה', 'ghost', () => { triviaOn = false; loadComp(); }));
+    };
+    const tick = setInterval(() => {
+      const left = end - Date.now();
+      timer.textContent = `⏱️ ${Math.max(0, Math.ceil(left / 1000))}`;
+      if (left <= 0) send();
+    }, 250);
+    form.addEventListener('submit', (e) => { e.preventDefault(); send(); });
+  }
+
+  // ----- 🗳️ סקרים -----
+  async function loadPolls() {
+    const r = await sget2('/polls');
+    const box = $('polls-list');
+    if (!r?.ok) return;
+    box.replaceChildren();
+    if (!r.list.length) { box.append(el('div', { class: 'empty', text: 'אין סקרים כרגע. ההנהלה תפרסם כאן סקרים 🙂' })); return; }
+    for (const p of r.list) {
+      box.append(pollCard(p, async (i, o) => {
+        if (!confirm(`להצביע "${o}"? אי אפשר לשנות אחר כך.`)) return;
+        const res = await ssend2('/polls/vote', { id: p.id, option: i });
+        if (!res?.ok) alert(res?.message || 'השירות לא זמין.');
+        loadPolls();
+      }));
+    }
+  }
+
+  // ----- 💭 צ'אט -----
+  let chatMsgs = [];
+  let chatMeta = {};
+  let chatBusy = false;
+  async function loadChat() {
+    if (chatBusy) return;
+    chatBusy = true;
+    const last = chatMsgs[chatMsgs.length - 1]?.id;
+    const r = await sget2(`/chat${last ? `?after=${encodeURIComponent(last)}` : ''}`);
+    chatBusy = false;
+    if (!r?.ok) return;
+    chatMeta = r;
+    const before = chatMsgs.length;
+    const deleted = new Set(r.deleted || []);
+    chatMsgs = chatMsgs.filter((m) => !deleted.has(m.id));
+    const known = new Set(chatMsgs.map((m) => m.id));
+    chatMsgs.push(...r.list.filter((m) => !known.has(m.id)));
+    chatMsgs = chatMsgs.slice(-150);
+    if (chatMsgs.length !== before || r.list.length || deleted.size) renderChat();
+    $('chat-in').disabled = r.blocked;
+    $('chat-in').placeholder = r.blocked ? '🚫 נחסמת מהצ\'אט' : 'כתבו משהו לכולם...';
+  }
+  function renderChat() {
+    const box = $('chat-box');
+    const atBottom = box.scrollHeight - box.scrollTop - box.clientHeight < 80;
+    box.replaceChildren();
+    if (!chatMsgs.length) box.append(el('div', { class: 'empty', text: 'עוד אין הודעות. תגידו שלום! 👋' }));
+    for (const m of chatMsgs) {
+      const tools = el('div', { class: 'tools' });
+      if (m.userId === profile?.id || chatMeta.canModerate) {
+        const del = el('button', { type: 'button', title: 'מחיקה', text: '🗑️' });
+        del.addEventListener('click', async () => {
+          if (!confirm('למחוק את ההודעה?')) return;
+          const res = await api(`/api/social/chat?id=${encodeURIComponent(m.id)}`, { method: 'DELETE' }).catch(() => null);
+          if (!res?.ok) { alert(res?.message || 'השירות לא זמין.'); return; }
+          chatMsgs = chatMsgs.filter((x) => x.id !== m.id);
+          renderChat();
+        });
+        tools.append(del);
+      }
+      if (chatMeta.canBlock && m.userId !== profile?.id) {
+        const blk = el('button', { type: 'button', title: 'חסימה מהצ\'אט', text: '🚫' });
+        blk.addEventListener('click', async () => {
+          const reason = prompt(`לחסום את ${m.name} מהצ'אט? (כל ההודעות שלו יימחקו)\nסיבה:`);
+          if (reason === null) return;
+          const res = await ssend2('/chat/block', { userId: m.userId, block: true, reason });
+          alert(res?.message || 'השירות לא זמין.');
+          if (res?.ok) { chatMsgs = chatMsgs.filter((x) => x.userId !== m.userId); renderChat(); }
+        });
+        tools.append(blk);
+      }
+      box.append(el('div', { class: 'cmsg' }, img(m.avatar), el('div', { class: 'grow' },
+        el('div', { class: 'who' }, document.createTextNode(m.name), m.staff ? el('span', { class: 'pill warn', style: 'margin-inline-start:6px;font-size:11px', text: 'צוות' }) : null, el('small', { text: clock(m.at) })),
+        el('div', { class: 'txt', text: m.text })), tools));
+    }
+    if (atBottom || chatMsgs[chatMsgs.length - 1]?.userId === profile?.id) box.scrollTop = box.scrollHeight;
+  }
+  async function sendSiteChat(e) {
+    e.preventDefault();
+    const input = $('chat-in');
+    const text = input.value.trim();
+    if (!text) return;
+    input.disabled = true;
+    const r = await ssend2('/chat', { text });
+    input.disabled = false;
+    if (!r?.ok) { alert(r?.message || 'השירות לא זמין.'); input.focus(); return; }
+    input.value = '';
+    chatMsgs.push(r.message);
+    renderChat();
+    $('chat-box').scrollTop = $('chat-box').scrollHeight;
+    input.focus();
+  }
+
+  // ----- 🏅 הישגים -----
+  async function loadAchievements() {
+    const r = await sget2('/achievements');
+    if (!r?.ok) return;
+    $('ach-panel').hidden = false;
+    $('ach-count').textContent = `${r.done}/${r.total}`;
+    const box = $('ach-list');
+    box.replaceChildren();
+    const sorted = [...r.list].sort((a, b) => Number(b.done) - Number(a.done) || b.value / b.goal - a.value / a.goal);
+    for (const a of sorted) {
+      box.append(el('div', { class: `badge ${a.done ? 'done' : 'locked'}`, title: a.desc }, el('span', { class: 'ic', text: a.emoji }),
+        el('div', { style: 'flex:1;min-width:0' }, el('div', { class: 'nm', text: a.name }), el('div', { class: 'ds', text: a.done ? `✔️ ${a.desc}` : `${a.desc} • ${fmt(a.value)}/${fmt(a.goal)}` }),
+          a.done ? null : el('div', { class: 'track' }, el('i', { style: `width:${Math.round((a.value / a.goal) * 100)}%` }))),
+        el('span', { class: 'pill', text: `🪙 ${a.coins}` })));
+    }
+    if (r.fresh.length) {
+      setMsg($('ach-msg'), `🎉 פתחתם ${r.fresh.length === 1 ? 'הישג חדש' : `${r.fresh.length} הישגים חדשים`}: ${r.fresh.map((a) => `${a.emoji} ${a.name}`).join(', ')} • קיבלתם ${r.fresh.reduce((s, a) => s + a.coins, 0)} 🪙 לקפיברה!`, true);
+      loadPet();
+    }
+  }
+
+  // ----- 🤝 קפיברות של חברים -----
+  let friendsTimer = null;
+  async function loadFriends(q = '') {
+    const r = await sget2(`/pets${q ? `?q=${encodeURIComponent(q)}` : ''}`);
+    if (!r?.ok) return;
+    $('friends-panel').hidden = false;
+    const box = $('friends-list');
+    box.replaceChildren();
+    if (!r.list.length) box.append(el('div', { class: 'empty', style: 'grid-column:1/-1', text: q ? 'לא נמצאו קפיברות.' : 'עוד אין קפיברות של חברים.' }));
+    for (const f of r.list) {
+      const b = el('button', { type: 'button', class: 'friend' }, img(f.avatar), el('div', { style: 'min-width:0' }, el('div', { class: 't1', text: `🦫 ${f.name}` }), el('div', { class: 't2', text: `של ${f.owner} • ${f.shifts} משמרות` })));
+      b.addEventListener('click', () => visitFriend(f.id));
+      box.append(b);
+    }
+  }
+  async function visitFriend(id) {
+    const r = await sget2(`/pet?id=${encodeURIComponent(id)}`);
+    if (!r?.ok) { alert(r?.message || 'השירות לא זמין.'); return; }
+    showVisit(id, r.pet);
+  }
+  function showVisit(id, p, message, ok) {
+    const out = $('friend-visit');
+    const scene = el('div', { class: 'pet-scene' });
+    const svg = $('pet-svg').cloneNode(true);
+    svg.removeAttribute('id');
+    scene.append(svg);
+    const low = Math.min(p.food, p.fun);
+    scene.className = 'pet-scene ' + [p.sleeping ? 'sleep night' : '', p.working ? 'work' : '', p.mood.key === 'happy' ? 'happy' : '', low < 25 || p.mood.key === 'tired' ? 'sad' : '', p.clean < 35 ? 'dirty' : ''].join(' ');
+    const eq = p.equipped || {};
+    scene.classList.toggle('has-hat', Boolean(eq.hat));
+    if (eq.bg) scene.dataset.bg = eq.bg;
+    scene.querySelectorAll('.item').forEach((g) => g.classList.toggle('on', Object.values(eq).includes(g.dataset.item)));
+    const stats = el('div', { class: 'stats' }, ...STATS.map(([key, label]) => {
+      const v = p[key];
+      const color = v >= 50 ? 'var(--green)' : v >= 20 ? 'var(--orange)' : '#ff6b5b';
+      return el('div', { class: 'stat' }, el('span', { text: label }), el('div', { class: 'track' }, el('i', { style: `width:${v}%;background:${color}` })), el('b', { text: `${v}%` }));
+    }));
+    const treat = button(p.treatedByMe ? '✔️ כבר פינקת היום' : `🍪 לתת עוגייה (נשארו לך ${p.treatsLeft} היום)`, 'orange', async () => {
+      treat.disabled = true;
+      const res = await ssend2('/pet/treat', { id });
+      if (res?.pet) showVisit(id, res.pet, res.message, true);
+      else { setMsg(msgBox, res?.message || 'השירות לא זמין.', false); treat.disabled = false; }
+      if (res?.ok) loadPet();
+    });
+    treat.disabled = p.treatedByMe || !p.treatsLeft;
+    treat.style.width = '100%';
+    const msgBox = el('div', { class: 'msg' });
+    if (message) setMsg(msgBox, message, ok);
+    const close = button('✖ סגירה', 'ghost', () => out.replaceChildren());
+    out.replaceChildren(el('div', { class: 'visit' }, scene,
+      el('div', {}, el('div', { class: 'srow', style: 'padding-top:0' }, img(p.ownerAvatar), el('div', { class: 'grow' }, el('div', { class: 't1', text: `🦫 ${p.name}` }), el('div', { class: 't2', text: `הקפיברה של ${p.owner} • גיל ${p.ageDays} ימים` })), close),
+        el('div', { style: 'color:var(--muted);margin:6px 0', text: p.mood.text }),
+        el('div', { class: 'prizes', style: 'margin:0 0 10px' }, el('span', { class: 'pill', text: `💼 ${p.totalShifts} משמרות` }), el('span', { class: 'pill', text: `👒 ${p.items} פריטים` }), el('span', { class: 'pill', text: `🏅 ${p.badges} הישגים` }), el('span', { class: 'pill', text: `🍪 ${p.treatsToday} פינוקים היום` })),
+        stats, el('div', { style: 'margin-top:12px' }, treat), msgBox)));
+    out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  function renderSocial() {
+    const logged = Boolean(profile);
+    $('comm-gate').hidden = logged;
+    $('comm-area').hidden = !logged;
+    if (!logged) { $('ach-panel').hidden = true; $('friends-panel').hidden = true; socialStarted = false; chatMsgs = []; return; }
+    if (socialStarted) return;
+    socialStarted = true;
+    loadComp();
+    loadPolls();
+    loadChat();
+    loadAchievements();
+    loadFriends();
+  }
+  function setupSocial() {
+    $('chat-form').addEventListener('submit', sendSiteChat);
+    $('friends-q').addEventListener('input', (e) => { clearTimeout(friendsTimer); friendsTimer = setTimeout(() => loadFriends(e.target.value.trim()), 350); });
+    if ('IntersectionObserver' in window) new IntersectionObserver((en) => { commVisible = en[0].isIntersecting; if (commVisible && profile) loadChat(); }).observe($('community'));
+    else commVisible = true;
+    setInterval(() => { if (profile && commVisible && !document.hidden) loadChat(); }, 4000);
+    setInterval(() => { if (profile && !document.hidden) { loadComp(); if (commVisible) loadPolls(); } }, 60 * 1000);
+    setInterval(() => { if (profile && !document.hidden) loadAchievements(); }, 5 * 60 * 1000);
+    setInterval(() => { const n = $('comp-left'); if (n && comp?.current) n.textContent = leftText(comp.current.endAt - Date.now()); }, 1000);
+  }
+
   // data.js נטען בלי מטמון, כדי לקבל תמיד את הנתונים וכתובת ה־API העדכניים
   const s = document.createElement('script');
   s.src = `data.js?v=${Date.now()}`;
