@@ -28,9 +28,9 @@ window.CAPY_DATA = {
       {
         "name": "SV | juice",
         "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-        "wins": 20,
-        "played": 44,
-        "rate": 0.45454545454545453,
+        "wins": 22,
+        "played": 46,
+        "rate": 0.4782608695652174,
         "fav": "עץ או פלי"
       },
       {
@@ -63,8 +63,8 @@ window.CAPY_DATA = {
         "type": "ttt",
         "name": "איקס עיגול",
         "champion": {
-          "name": "OW | teom",
-          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "name": "SV | juice",
+          "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
           "wins": 2
         }
       },
@@ -176,7 +176,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796331113541,
+  "updatedAt": 1796331713658,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://securities-says-notify-par.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -474,7 +474,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-03",
-      "messages": 23,
+      "messages": 24,
       "voice": 573,
       "joins": 1,
       "members": 15
@@ -567,16 +567,16 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 13864371
+    "totalXp": 9364374
   },
   "leaderboard": [
     {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "xp": 8000006,
-      "level": 3587,
-      "progress": 0.7804444444444445,
-      "toNext": 494,
+      "xp": 3500009,
+      "level": 1587,
+      "progress": 0.7817777777777778,
+      "toNext": 491,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
