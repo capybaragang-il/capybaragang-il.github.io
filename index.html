@@ -859,7 +859,7 @@
     <div id="pet-gate" class="panel gate reveal">
       <div style="font-size:44px">🦫</div>
       <h3 style="margin:6px 0 0">הקפיברה שלכם מחכה לכם</h3>
-      <p>מתחברים עם דיסקורד ומקבלים קפיברה משלכם.<br>🎁 הצטרפתם עכשיו לשרת? מחכה לכם מתנה: <b>100 🪙 וכובע מצטרף חדש</b>!</p>
+      <p>מתחברים עם דיסקורד ומקבלים קפיברה משלכם.</p>
       <button class="btn" type="button" data-login>התחברות עם דיסקורד</button>
     </div>
     <div id="pet-area" class="pet-grid" hidden>
@@ -932,7 +932,6 @@
               <g class="item slot-hat" data-item="flower"><g fill="#ff9ccd"><circle cx="206" cy="46" r="7"/><circle cx="216" cy="52" r="7"/><circle cx="212" cy="64" r="7"/><circle cx="199" cy="63" r="7"/><circle cx="196" cy="51" r="7"/></g><circle cx="206" cy="56" r="5.5" fill="#ffd23f"/></g>
               <g class="item slot-hat" data-item="cap"><path d="M206 68 C206 46 224 36 242 36 C262 36 276 48 277 66 Z" fill="#2f6fe0"/><path d="M262 62 C276 56 292 58 298 66 L264 71 Z" fill="#1f4fb0"/><circle cx="242" cy="37" r="3.5" fill="#1f4fb0"/><path d="M242 38 V66" stroke="#1f4fb0" stroke-width="2" opacity=".6"/></g>
               <g class="item slot-hat" data-item="crown"><path d="M210 64 L212 36 L226 50 L240 28 L254 50 L268 36 L270 64 Z" fill="#ffd23f" stroke="#c99a06" stroke-width="2" stroke-linejoin="round"/><circle cx="212" cy="35" r="3.5" fill="#ffd23f"/><circle cx="240" cy="27" r="3.5" fill="#ffd23f"/><circle cx="268" cy="35" r="3.5" fill="#ffd23f"/><circle cx="226" cy="57" r="3.5" fill="#e0245e"/><circle cx="240" cy="55" r="4" fill="#2f6fe0"/><circle cx="254" cy="57" r="3.5" fill="#3fbf6a"/></g>
-              <g class="item slot-hat" data-item="newbie"><path d="M206 68 C204 44 222 32 242 32 C262 32 279 44 278 68 Z" fill="#2bb5a0"/><path d="M212 48 h60 M208 58 h68" stroke="#7fe3d2" stroke-width="4" opacity=".7"/><rect x="202" y="63" width="80" height="10" rx="5" fill="#1d8c7b"/><circle cx="242" cy="28" r="8" fill="#ffd23f" stroke="#c99a06" stroke-width="1.5"/><path d="M242 44 l3.2 6.6 7.2 1 -5.2 5 1.3 7.2 -6.5 -3.4 -6.5 3.4 1.3 -7.2 -5.2 -5 7.2 -1 Z" fill="#ffd23f" stroke="#c99a06" stroke-width="1"/></g>
               <g class="item slot-hat" data-item="wizard"><ellipse cx="240" cy="62" rx="42" ry="8" fill="#4b2a86"/><path d="M214 62 L248 4 L266 62 Z" fill="#6b3fc2"/><path d="M219 54 Q240 60 263 54" stroke="#ffd23f" stroke-width="4" fill="none"/><circle cx="243" cy="34" r="3" fill="#ffd23f"/><circle cx="236" cy="46" r="2.2" fill="#ffd23f"/><circle cx="250" cy="44" r="2" fill="#fff"/></g>
             </g>
             <text class="zzz" x="252" y="46">Z<tspan dx="4" dy="-10" font-size="20">z</tspan><tspan dx="4" dy="-10" font-size="14">z</tspan></text>
@@ -2560,9 +2559,7 @@ function renderSite() {
       const items = pet.shop.filter((i) => i.slot === slot);
       const grid = el('div', { class: 'shop-items' });
       for (const item of items) {
-        const owned = pet.owned.includes(item.id);
-        if (item.exclusive && !owned) continue; // פריטי מתנה מופיעים רק למי שקיבל
-        const worn = eq[slot] === item.id;
+        const owned = pet.owned.includes(item.id);        const worn = eq[slot] === item.id;
         const where = house ? 'house' : 'pet';
         let btn;
         if (worn) btn = button(house ? '✔️ להוציא' : '✔️ להוריד', 'ghost', () => petAction('unequip', { slot }, where));
@@ -2582,9 +2579,7 @@ function renderSite() {
     const res = await api('/api/pet').catch(() => null);
     if (res?.ok) { pet = res.pet; petLoadedAt = Date.now(); }
     renderPet();
-    renderShop();
-    if (pet?.giftNotice) setMsg($('pet-msg'), '🎁 ברוכים הבאים ל־Capybara Gang! קיבלתם מתנת הצטרפות: 100 🪙 וכובע מצטרף חדש 🎉 הקפיברה כבר חובשת אותו!', true);
-  }
+    renderShop();  }
   async function petAction(action, extra = {}, fromShop = false) {
     const res = await api('/api/pet', { method: 'POST', body: { action, ...extra } }).catch(() => null);
     if (res?.pet) { pet = res.pet; petLoadedAt = Date.now(); }
