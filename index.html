@@ -2598,6 +2598,35 @@ function renderSite() {
     shopSlots($('house-shop'), pet.houseSlots || {}, true);
     renderGames();
   }
+  // עותק של ציור הקפיברה עם מזהים משלו (אחרת הצבעים "נעלמים" כשהמקור לא על המסך)
+  let capyCloneN = 0;
+  function cloneCapySvg() {
+    const svg = $('pet-svg').cloneNode(true);
+    svg.removeAttribute('id');
+    const tag = `c${++capyCloneN}`;
+    svg.querySelectorAll('[id]').forEach((n) => { n.id = `${n.id}-${tag}`; });
+    svg.querySelectorAll('[fill^="url(#"], [stroke^="url(#"]').forEach((n) => {
+      for (const a of ['fill', 'stroke']) {
+        const v = n.getAttribute(a);
+        if (v?.startsWith('url(#')) n.setAttribute(a, v.replace(/url\(#([^)]+)\)/, `url(#$1-${tag})`));
+      }
+    });
+    return svg;
+  }
+  // 💬 מה הקפיברה אומרת כשלוחצים עליה
+  function capyLine(p, items) {
+    const k = p.mood?.key;
+    const lines = {
+      hungry: ['אני רעבה... יש אבטיח? 🍉', 'הבטן שלי מקרקרת 🍉'],
+      tired: ['אני עייפה... 😴', 'בא לי לישון קצת 💤'],
+      dirty: ['אני צריכה מקלחת 🛁', 'התלכלכתי בבוץ 🙈'],
+      bored: ['בואו נשחק! 🎾', 'משעמם לי... 🎾'],
+      happy: ['אני הכי מאושרת בעולם 🍊', 'תודה שאתם דואגים לי 💛', 'בא לי חיבוק! 🤗', 'החיים טובים 🍊'],
+    }[k] || ['היי! 👋', 'מה נשמע? 🙂', 'כיף לי בבית 🏠'];
+    const all = [...lines];
+    if (items.length) { const it = items[Math.floor(Math.random() * items.length)]; all.push(`אני אוהבת את ה${it.name} ${it.emoji}`); }
+    return all[Math.floor(Math.random() * all.length)];
+  }
   // 🏠 מצייר את הבית (גם לקפיברה של חבר)
   let houseEditing = false;
   let houseDraft = null; // { slot: {x, y} } בזמן סידור
@@ -2646,16 +2675,60 @@ function renderSite() {
         node.addEventListener('pointercancel', up);
       });
     }
-    const capy = el('div', { class: 'h-capy pet-scene' });
-    const svg = $('pet-svg').cloneNode(true);
-    svg.removeAttribute('id');
-    svg.querySelector('ellipse')?.remove(); // בלי הצל של הרקע
-    capy.append(svg);
-    const low = Math.min(p.food, p.fun);
-    capy.classList.add(...[p.sleeping && 'sleep', p.working && 'work', p.mood?.key === 'happy' && 'happy', (low < 25 || p.mood?.key === 'tired') && 'sad', p.clean < 35 && 'dirty'].filter(Boolean));
-    capy.classList.toggle('has-hat', Boolean(eq.hat));
-    capy.querySelectorAll('.item').forEach((g) => g.classList.toggle('on', Object.values(eq).includes(g.dataset.item)));
-    house.append(capy);
+    // ✨ עומק לחדר: פס עץ בתחתית הקיר, הצללות ואור מהמנורה ומהחלון
+    house.append(el('div', { class: 'h-base' }), el('div', { class: 'h-shade' }));
+    if (eq.lamp) house.append(el('div', { class: 'h-glow', style: layout?.lamp ? `left:${layout.lamp.x}%;top:${layout.lamp.y}%` : '' }));
+    if (eq.view && !p.sleeping) house.append(el('div', { class: 'h-sun', style: layout?.view ? `left:${layout.view.x}%` : '' }));
+
+    // 🦫 הקפיברה: מסתובבת בבית, ישנה ליד המיטה, ויוצאת כשהיא בעבודה
+    if (p.working) {
+      house.append(el('div', { class: 'h-note' }, el('b', { text: '💼 יצאתי לעבודה!' }), el('span', { text: 'אחזור עם XP ומטבעות' })));
+    } else {
+      const items = ['bed', 'lamp', 'plant', 'deco', 'toy', 'friend', 'extra', 'yard', 'view'].map(shopItem).filter(Boolean);
+      const capy = el('div', { class: 'h-capy pet-scene' });
+      const svg = cloneCapySvg();
+      svg.querySelector('ellipse')?.remove(); // בלי הצל של הרקע
+      const turn = el('div', { class: 'h-turn' }, svg);
+      const walker = el('div', { class: 'h-walker' }, el('div', { class: 'h-shadow' }), turn);
+      capy.append(walker);
+      const low = Math.min(p.food, p.fun);
+      capy.classList.add(...[p.sleeping && 'sleep', p.mood?.key === 'happy' && 'happy', (low < 25 || p.mood?.key === 'tired') && 'sad', p.clean < 35 && 'dirty'].filter(Boolean));
+      capy.classList.toggle('has-hat', Boolean(eq.hat));
+      capy.querySelectorAll('.item').forEach((g) => g.classList.toggle('on', Object.values(eq).includes(g.dataset.item)));
+      if (p.sleeping) {
+        // ישנה ליד המיטה (גם אם הזיזו אותה)
+        const bedX = layout?.bed?.x ?? (eq.bed ? 80 : 55);
+        capy.style.left = `${Math.max(18, Math.min(70, bedX - 22))}%`;
+      } else {
+        // ההליכה ממשיכה מאותה נקודה גם כשהבית מתרענן
+        const delay = `-${(Date.now() % 22000) / 1000}s`;
+        walker.style.animationDelay = delay;
+        turn.style.animationDelay = delay;
+      }
+      // 💭 מחשבה על מה שחסר לה
+      const need = p.sleeping ? null : p.food < 30 ? '🍉' : p.clean < 30 ? '🛁' : p.fun < 30 ? '🎾' : p.energy < 20 ? '😴' : null;
+      const bubble = el('div', { class: 'h-say' });
+      walker.append(bubble);
+      if (need) walker.append(el('div', { class: 'h-think', text: need }));
+      // לחיצה על הקפיברה: קופצת, לבבות ומשפט
+      capy.addEventListener('click', () => {
+        if (house.classList.contains('editing')) return;
+        if (p.sleeping) { bubble.textContent = 'ששש... אני ישנה 💤'; }
+        else bubble.textContent = capyLine(p, items);
+        capy.classList.remove('poke');
+        void capy.offsetWidth;
+        capy.classList.add('poke');
+        bubble.classList.remove('show');
+        void bubble.offsetWidth;
+        bubble.classList.add('show');
+        for (let i = 0; i < 4; i++) {
+          const heart = el('span', { class: 'h-heart', text: p.sleeping ? '💤' : ['💛', '🧡', '💕', '✨'][i], style: `left:${30 + Math.random() * 40}%;animation-delay:${i * 0.12}s` });
+          walker.append(heart);
+          setTimeout(() => heart.remove(), 1600);
+        }
+      });
+      house.append(capy);
+    }
     if (!Object.keys(pet?.houseSlots || {}).some((s) => eq[s])) house.append(el('div', { class: 'h-empty', text: 'הבית עוד ריק... קונים רהיטים בחנות 🛋️' }));
     container.replaceChildren(house);
   }
@@ -3776,9 +3849,7 @@ function renderSite() {
   function showVisit(id, p, message, ok) {
     const out = $('friend-visit');
     const scene = el('div', { class: 'pet-scene' });
-    const svg = $('pet-svg').cloneNode(true);
-    svg.removeAttribute('id');
-    scene.append(svg);
+    scene.append(cloneCapySvg());
     const low = Math.min(p.food, p.fun);
     scene.className = 'pet-scene ' + [p.sleeping ? 'sleep night' : '', p.working ? 'work' : '', p.mood.key === 'happy' ? 'happy' : '', low < 25 || p.mood.key === 'tired' ? 'sad' : '', p.clean < 35 ? 'dirty' : ''].join(' ');
     const eq = p.equipped || {};
