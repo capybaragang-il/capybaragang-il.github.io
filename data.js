@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796303147150,
+  "updatedAt": 1796303666336,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://potentially-messages-aqua-dependent.trycloudflare.com",
+  "apiUrl": "https://coming-everyone-reid-bids.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
