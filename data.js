@@ -131,7 +131,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796258271279,
+  "updatedAt": 1796258871354,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://honolulu-amplifier-inventory-treasurer.trycloudflare.com",
   "clientId": "1563896983662366722",
