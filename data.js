@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796324765525,
+  "updatedAt": 1796324930689,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://pages-elegant-interstate-tier.trycloudflare.com",
+  "apiUrl": "https://buttons-timing-operating-ton.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -228,6 +228,44 @@ window.CAPY_DATA = {
       "day": 29,
       "month": 10,
       "daysLeft": 330
+    }
+  ],
+  "calendarBirthdays": [
+    {
+      "name": "VIP | ƳARIƝØS🔥",
+      "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=64",
+      "day": 30,
+      "month": 12
+    },
+    {
+      "name": "SV | juice",
+      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=64",
+      "day": 1,
+      "month": 6
+    },
+    {
+      "name": "yanyan_2014",
+      "avatar": "https://cdn.discordapp.com/avatars/1487480007843643565/db6b2dbac17bdbf295ebfa58f6041cf9.png?size=64",
+      "day": 13,
+      "month": 6
+    },
+    {
+      "name": "STM | Dor The Boss",
+      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=64",
+      "day": 23,
+      "month": 6
+    },
+    {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
+      "day": 17,
+      "month": 9
+    },
+    {
+      "name": "OW | Amitos836",
+      "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=64",
+      "day": 29,
+      "month": 10
     }
   ],
   "charts": [
