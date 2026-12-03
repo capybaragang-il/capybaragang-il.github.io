@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796327785220,
+  "updatedAt": 1796327850737,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://stroke-scientific-rhode-favor.trycloudflare.com",
+  "apiUrl": "https://know-elimination-throat-mountains.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
