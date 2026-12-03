@@ -176,7 +176,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796330401345,
+  "updatedAt": 1796330409291,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://protective-weekend-subcommittee-rating.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -573,10 +573,10 @@ window.CAPY_DATA = {
     {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "xp": 8500003,
-      "level": 3810,
-      "progress": 0.0013333333333333333,
-      "toNext": 2247,
+      "xp": 8000003,
+      "level": 3587,
+      "progress": 0.7791111111111111,
+      "toNext": 497,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
