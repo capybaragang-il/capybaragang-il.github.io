@@ -24,7 +24,16 @@ window.CAPY_DATA = {
   ],
   "events": [],
   "arcade": {
-    "top": [],
+    "top": [
+      {
+        "name": "SV | juice",
+        "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
+        "wins": 4,
+        "played": 5,
+        "rate": 0.8,
+        "fav": "עץ או פלי"
+      }
+    ],
     "champions": [
       {
         "type": "ttt",
@@ -44,7 +53,11 @@ window.CAPY_DATA = {
       {
         "type": "coin",
         "name": "עץ או פלי",
-        "champion": null
+        "champion": {
+          "name": "SV | juice",
+          "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
+          "wins": 4
+        }
       },
       {
         "type": "vault",
@@ -131,7 +144,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796285143384,
+  "updatedAt": 1796285745192,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://potentially-messages-aqua-dependent.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -376,7 +389,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-03",
       "messages": 0,
-      "voice": 0,
+      "voice": 2,
       "joins": 1,
       "members": 15
     }
@@ -463,12 +476,12 @@ window.CAPY_DATA = {
     "boosts": 0,
     "boostTier": 0,
     "createdAt": 1792932931413,
-    "staffCount": 7
+    "staffCount": 8
   },
   "stats": {
     "drops": 25,
     "giveaways": 10,
-    "totalXp": 18266
+    "totalXp": 20816
   },
   "leaderboard": [
     {
@@ -514,6 +527,18 @@ window.CAPY_DATA = {
       "level": 5,
       "progress": 0.6666666666666666,
       "toNext": 250,
+      "levelRole": {
+        "name": "Lvl 5 |  קפיברה מטימו",
+        "color": "#e56b14"
+      }
+    },
+    {
+      "name": "SV | juice",
+      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
+      "xp": 2550,
+      "level": 5,
+      "progress": 0.06666666666666667,
+      "toNext": 700,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -652,6 +677,17 @@ window.CAPY_DATA = {
           "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
           "role": "Co admin",
           "color": "#ff69b4"
+        }
+      ]
+    },
+    {
+      "name": "צוות נמוך",
+      "members": [
+        {
+          "name": "SV | juice",
+          "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
+          "role": "Supervisor",
+          "color": "#2274d8"
         }
       ]
     }
