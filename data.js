@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796324035294,
+  "updatedAt": 1796324498602,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://ultimately-stanford-shakespeare-loops.trycloudflare.com",
+  "apiUrl": "https://angela-involvement-performing-practice.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
