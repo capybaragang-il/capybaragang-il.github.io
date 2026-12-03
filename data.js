@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796320881691,
+  "updatedAt": 1796321052119,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://lands-macro-parental-foods.trycloudflare.com",
+  "apiUrl": "https://indicates-bulletin-gbp-miss.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
