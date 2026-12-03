@@ -493,6 +493,41 @@
   .house.night::before { content: ''; position: absolute; inset: 0; background: rgba(5, 8, 25, .55); z-index: 3; pointer-events: none; }
   .house.night.lit::before { background: radial-gradient(circle at 60% 12%, rgba(255, 214, 120, .25), rgba(5, 8, 25, .5) 45%); }
   .house .h-empty { position: absolute; top: 40%; left: 0; right: 0; text-align: center; color: rgba(255, 255, 255, .55); font-size: 14px; direction: rtl; }
+  .house[data-wall="wall_sun"] .h-wall { background: linear-gradient(#ff9a5a, #ffcf7a 60%, #ffe3a8); }
+  .house[data-wall="wall_brick"] .h-wall { background: repeating-linear-gradient(0deg, transparent 0 22px, rgba(0, 0, 0, .25) 22px 24px), repeating-linear-gradient(90deg, #b5553a 0 46px, #9c4630 46px 48px); }
+  .house[data-wall="wall_gold"] .h-wall { background: linear-gradient(135deg, #f7d774, #d9a92e 40%, #ffe9a0 60%, #c9921f); }
+  .house[data-floor="floor_marble"] .h-floor { background: repeating-linear-gradient(45deg, #f2f0ec 0 30px, #e2ded6 30px 32px, #f7f5f1 32px 60px); }
+  .house[data-floor="floor_sand"] .h-floor { background: radial-gradient(circle at 30% 40%, #f3dba0, #e2c27a); }
+  /* שלבי הבית */
+  .house.lvl-2 { height: 320px; }
+  .house.lvl-3 { height: 340px; }
+  .house.lvl-4 { height: 360px; }
+  .house.lvl-5 { height: 380px; box-shadow: 0 0 0 4px #e8b93a, 0 0 22px rgba(232, 185, 58, .45); }
+  .house.lvl-3 .h-wall::after, .house.lvl-4 .h-wall::after, .house.lvl-5 .h-wall::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 26%; background: rgba(0, 0, 0, .12); border-top: 4px solid rgba(255, 255, 255, .25); }
+  .house.lvl-4 .h-wall::before, .house.lvl-5 .h-wall::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 10px; background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .35) 0 14px, transparent 14px 22px); }
+  .house .h-lvl { position: absolute; top: 8px; right: 10px; z-index: 4; background: rgba(0, 0, 0, .45); color: #fff; border-radius: 999px; padding: 3px 10px; font-size: 12.5px; direction: rtl; }
+  /* נוף מהחלון */
+  .house .h-view { position: absolute; top: 10%; right: 9%; width: 96px; height: 74px; border-radius: 8px; border: 6px solid #f3e2c4; box-shadow: inset 0 0 0 2px rgba(0, 0, 0, .2), 0 4px 6px rgba(0, 0, 0, .3); overflow: hidden; background: #9fd2ef; }
+  .house .h-view::after { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 4px; margin-left: -2px; background: #f3e2c4; }
+  .house .h-view.view_sea { background: linear-gradient(#8fd0ff 0 50%, #2a8fd4 50% 75%, #f1d79a 75%); }
+  .house .h-view.view_forest { background: radial-gradient(circle at 25% 75%, #2f7a3a 0 22%, transparent 23%), radial-gradient(circle at 70% 70%, #3d8f45 0 26%, transparent 27%), linear-gradient(#bfe6ff, #a6d8a0); }
+  .house .h-view.view_city { background: linear-gradient(transparent 55%, #1b1f3a 55%) 0 0 / 22px 100%, linear-gradient(transparent 35%, #262b4f 35%) 11px 0 / 22px 100%, radial-gradient(1px 1px at 30% 20%, #fff, transparent), linear-gradient(#0d1030, #2a2160); }
+  .house .h-view.view_space { background: radial-gradient(circle at 70% 40%, #e0a35a 0 14%, transparent 15%), radial-gradient(1.5px 1.5px at 20% 30%, #fff, transparent), radial-gradient(1px 1px at 45% 70%, #fff, transparent), radial-gradient(1.5px 1.5px at 85% 80%, #fff, transparent), #070a1f; }
+  .house .h-friend { bottom: 6%; left: 66%; font-size: 40px; z-index: 2; }
+  .house .h-extra { bottom: 30%; left: 2%; font-size: 58px; }
+  .house .h-yard { bottom: 2%; left: 74%; font-size: 54px; }
+  /* מצב סידור */
+  .house.editing { outline: 3px dashed var(--orange); outline-offset: 3px; }
+  .house.editing .h-it, .house.editing .h-rug, .house.editing .h-view { pointer-events: auto; cursor: grab; touch-action: none; outline: 2px dashed rgba(255, 255, 255, .7); outline-offset: 2px; border-radius: 8px; z-index: 5; }
+  .house.editing .dragging { cursor: grabbing; outline-color: var(--orange); }
+  .house-tools { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+  .house-tools .btn { margin: 0; }
+  .house-up { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; border: 1px solid var(--line); background: var(--card-2); border-radius: 14px; padding: 10px 12px; margin-top: 12px; }
+  .house-up .steps { display: flex; gap: 4px; font-size: 22px; }
+  .house-up .steps span { opacity: .3; }
+  .house-up .steps span.on { opacity: 1; }
+  .shop-slot.locked h4 { color: var(--dim); }
+  .shop-slot.locked .shop-item { opacity: .55; }
   .house-wrap { display: grid; grid-template-columns: 1.15fr 1fr; gap: 18px; align-items: start; margin-top: 12px; }
   @media (max-width: 960px) { .house-wrap { grid-template-columns: 1fr; } }
 
@@ -514,6 +549,18 @@
   .mem-card { border-radius: 12px; border: 0; font-size: 34px; background: linear-gradient(135deg, var(--orange), #e07a1f); cursor: pointer; color: transparent; transition: transform .15s; }
   .mem-card.open { background: var(--card); color: inherit; transform: scale(1.04); }
   .mem-card.done { background: rgba(124, 197, 107, .25); color: inherit; cursor: default; }
+  .whack-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 16px; height: 100%; box-sizing: border-box; }
+  .hole { position: relative; border: 0; border-radius: 50%; background: radial-gradient(ellipse at 50% 60%, #2a1a10 0 55%, #5a3a22 56% 70%, transparent 71%); cursor: pointer; font-size: 46px; padding: 0; overflow: hidden; }
+  .hole span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -30%) scale(.2); opacity: 0; transition: transform .12s, opacity .12s; pointer-events: none; }
+  .hole.up span { transform: translate(-50%, -55%) scale(1); opacity: 1; }
+  .hole.hit span { transform: translate(-50%, -40%) scale(.7) rotate(20deg); opacity: .4; }
+  .simon { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding: 18px; height: 100%; box-sizing: border-box; }
+  .simon button { border: 0; border-radius: 22px; font-size: 54px; cursor: pointer; opacity: .55; transition: opacity .1s, transform .1s; }
+  .simon button.lit { opacity: 1; transform: scale(1.05); box-shadow: 0 0 26px rgba(255, 255, 255, .55); }
+  .simon .s-note { position: absolute; top: 8px; left: 0; right: 0; text-align: center; color: #fff; font-weight: 700; direction: rtl; pointer-events: none; text-shadow: 0 2px 4px #000; }
+  .jump-area { cursor: pointer; background: linear-gradient(#7cc4ff 0%, #bfe6ff 75%, #6b4a33 75%) !important; }
+  .j-sprite { position: absolute; line-height: 1; pointer-events: none; }
+  .j-cloud { position: absolute; font-size: 38px; opacity: .85; pointer-events: none; }
   .g-over { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: rgba(10, 12, 20, .7); color: #fff; text-align: center; direction: rtl; font-size: 18px; z-index: 5; }
 
   /* ---------- 🏡 שכונת הקפיברות ---------- */
@@ -525,9 +572,20 @@
   .hut[data-wall="wall_blue"] { --w: #8fc6e3; }
   .hut[data-wall="wall_mint"] { --w: #9fd6b4; }
   .hut[data-wall="wall_night"] { --w: #4a3f8a; }
-  .hut .roof { width: 104px; height: 40px; background: #b5452f; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
-  .hut.mine .roof { background: var(--orange); }
-  .hut .body { position: relative; width: 86px; height: 62px; background: var(--w); border-radius: 0 0 6px 6px; box-shadow: 0 6px 8px rgba(0, 0, 0, .3); }
+  .hut { --s: .9; --r: #b5452f; }
+  .hut.lvl-2 { --s: 1; }
+  .hut.lvl-3 { --s: 1.08; }
+  .hut.lvl-4 { --s: 1.16; }
+  .hut.lvl-5 { --s: 1.25; }
+  .hut.mine { --r: var(--orange); }
+  .hut[data-roof="roof_blue"] { --r: #3f7fd4; }
+  .hut[data-roof="roof_green"] { --r: #3f9a4a; }
+  .hut[data-roof="roof_purple"] { --r: #8a55c9; }
+  .hut[data-roof="roof_gold"] { --r: linear-gradient(135deg, #f7d774, #d9a92e, #ffe9a0); }
+  .hut .roof { width: calc(104px * var(--s)); height: calc(40px * var(--s)); background: var(--r); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+  .hut.lvl-5 .body { box-shadow: 0 0 14px rgba(255, 214, 90, .6), 0 6px 8px rgba(0, 0, 0, .3); }
+  .hut .lvl { font-size: 11px; color: #fff; opacity: .85; }
+  .hut .body { position: relative; width: calc(86px * var(--s)); height: calc(62px * var(--s)); background: var(--w); border-radius: 0 0 6px 6px; box-shadow: 0 6px 8px rgba(0, 0, 0, .3); }
   .hut .win { position: absolute; top: 10px; left: 10px; width: 20px; height: 18px; border-radius: 3px; background: #9fd2ef; border: 2px solid rgba(0, 0, 0, .25); }
   .hut.sleep .win { background: #ffd56b; box-shadow: 0 0 10px #ffd56b; }
   .hut .door { position: absolute; bottom: 0; right: 14px; width: 22px; height: 34px; border-radius: 10px 10px 0 0; background: #6b4226; }
@@ -996,7 +1054,9 @@
         <h3 style="margin:0" id="house-title">🏠 הבית של הקפיברה</h3>
         <span class="pet-coins" id="house-coins"></span>
       </div>
-      <p style="margin:6px 0 0;color:var(--dim);font-size:14px">מרהטים לה את הבית עם 🪙: קירות, רצפה, מיטה, תאורה, צמחים, שטיח וצעצועים. חברים שמבקרים אותה רואים גם את הבית.</p>
+      <p style="margin:6px 0 0;color:var(--dim);font-size:14px">מרהטים לה את הבית עם 🪙, משדרגים אותו לבית גדול יותר (כל שלב פותח דברים חדשים), ומזיזים כל רהיט לאן שרוצים. חברים שמבקרים אותה רואים את הבית בדיוק כמו שעיצבתם.</p>
+      <div class="house-up" id="house-up"></div>
+      <div class="house-tools" id="house-tools"></div>
       <div class="house-wrap">
         <div id="house-scene"></div>
         <div id="house-shop" style="max-height:420px;overflow-y:auto"></div>
@@ -1353,8 +1413,7 @@ function renderSite() {
   }
   document.getElementById('totals').append(
     el('div', {}, '🎁 ', el('b', { text: fmt(data.stats.drops) }), ' דרופים'),
-    el('div', {}, '🎉 ', el('b', { text: fmt(data.stats.giveaways) }), ' הגרלות'),
-    el('div', {}, '✨ ', el('b', { text: fmt(data.stats.totalXp) }), ' XP חולקו'));
+    el('div', {}, '🎉 ', el('b', { text: fmt(data.stats.giveaways) }), ' הגרלות'));
 
   // צוות
   const staffList = document.getElementById('staff-list');
@@ -2513,22 +2572,59 @@ function renderSite() {
     $('shop-coins').textContent = `יש לך 🪙 ${fmt(pet.coins || 0)}${pet.careCoinsLeft ? ` • עוד ${pet.careCoinsLeft} מטיפול היום` : ''}`;
     $('house-coins').textContent = `🪙 ${fmt(pet.coins || 0)}`;
     $('house-title').textContent = `🏠 הבית של ${pet.name}`;
-    renderHouse($('house-scene'), pet);
+    renderHouse($('house-scene'), pet, true);
+    renderHouseTools();
     shopSlots($('shop-items'), pet.slots || {});
     shopSlots($('house-shop'), pet.houseSlots || {}, true);
     renderGames();
   }
   // 🏠 מצייר את הבית (גם לקפיברה של חבר)
-  function renderHouse(container, p) {
+  let houseEditing = false;
+  let houseDraft = null; // { slot: {x, y} } בזמן סידור
+  function renderHouse(container, p, mine = false) {
     const eq = p.equipped || {};
+    const level = p.houseLevel || 1;
+    const lv = (pet?.houseLevels || [])[level - 1];
+    const editing = mine && houseEditing;
+    const layout = editing ? houseDraft : (p.layout || {});
     const shopItem = (slot) => (pet?.shop || []).find((i) => i.id === eq[slot]);
-    const house = el('div', { class: `house${p.sleeping ? ' night' : ''}${p.sleeping && eq.lamp ? ' lit' : ''}` }, el('div', { class: 'h-wall' }), el('div', { class: 'h-floor' }));
+    const house = el('div', { class: `house lvl-${level}${p.sleeping && !editing ? ' night' : ''}${p.sleeping && eq.lamp ? ' lit' : ''}${editing ? ' editing' : ''}` }, el('div', { class: 'h-wall' }), el('div', { class: 'h-floor' }));
     if (eq.wall) house.dataset.wall = eq.wall;
     if (eq.floor) house.dataset.floor = eq.floor;
-    if (eq.rug) house.append(el('div', { class: `h-rug ${eq.rug}` }));
-    for (const slot of ['deco', 'lamp', 'plant', 'bed', 'toy']) {
+    if (lv) house.append(el('div', { class: 'h-lvl', text: `${lv.emoji} ${lv.name}` }));
+    const place = (node, slot) => {
+      node.dataset.slot = slot;
+      const pos = layout?.[slot];
+      if (pos) Object.assign(node.style, { left: `${pos.x}%`, top: `${pos.y}%`, right: 'auto', bottom: 'auto', transform: 'translate(-50%, -50%)' });
+      house.append(node);
+    };
+    if (eq.view) place(el('div', { class: `h-view ${eq.view}` }), 'view');
+    if (eq.rug) place(el('div', { class: `h-rug ${eq.rug}` }), 'rug');
+    for (const slot of ['deco', 'lamp', 'extra', 'plant', 'bed', 'yard', 'toy', 'friend']) {
       const it = shopItem(slot);
-      if (it) house.append(el('span', { class: `h-it h-${slot}`, text: it.emoji }));
+      if (it) place(el('span', { class: `h-it h-${slot}`, text: it.emoji }), slot);
+    }
+    if (editing) {
+      // גוררים רהיטים עם העכבר או האצבע
+      house.addEventListener('pointerdown', (e) => {
+        const node = e.target.closest('[data-slot]');
+        if (!node) return;
+        e.preventDefault();
+        node.setPointerCapture(e.pointerId);
+        node.classList.add('dragging');
+        const move = (ev) => {
+          const r = house.getBoundingClientRect();
+          const x = Math.max(0, Math.min(100, ((ev.clientX - r.left) / r.width) * 100));
+          const y = Math.max(0, Math.min(100, ((ev.clientY - r.top) / r.height) * 100));
+          houseDraft[node.dataset.slot] = { x, y };
+          Object.assign(node.style, { left: `${x}%`, top: `${y}%`, right: 'auto', bottom: 'auto', transform: 'translate(-50%, -50%)' });
+        };
+        move(e);
+        const up = () => { node.classList.remove('dragging'); node.removeEventListener('pointermove', move); node.removeEventListener('pointerup', up); node.removeEventListener('pointercancel', up); };
+        node.addEventListener('pointermove', move);
+        node.addEventListener('pointerup', up);
+        node.addEventListener('pointercancel', up);
+      });
     }
     const capy = el('div', { class: 'h-capy pet-scene' });
     const svg = $('pet-svg').cloneNode(true);
@@ -2543,17 +2639,48 @@ function renderSite() {
     if (!Object.keys(pet?.houseSlots || {}).some((s) => eq[s])) house.append(el('div', { class: 'h-empty', text: 'הבית עוד ריק... קונים רהיטים בחנות 🛋️' }));
     container.replaceChildren(house);
   }
+  // 🏗️ שדרוג הבית + כפתורי סידור
+  function renderHouseTools() {
+    const levels = pet.houseLevels || [];
+    const level = pet.houseLevel || 1;
+    const next = levels[level];
+    const up = $('house-up');
+    const steps = el('div', { class: 'steps' }, ...levels.map((l, i) => el('span', { class: i < level ? 'on' : '', title: l.name, text: l.emoji })));
+    const unlock = next ? Object.entries(pet.slotLevel || {}).filter(([, l]) => l === level + 1).map(([s]) => pet.houseSlots[s]) : [];
+    const info = el('div', { class: 'grow' }, el('b', { text: `שלב ${level}: ${levels[level - 1]?.name || ''}` }),
+      el('div', { style: 'font-size:13px;color:var(--dim)', text: next ? `הבא: ${next.emoji} ${next.name} • בית גדול ויפה יותר${unlock.length ? ` • פותח: ${unlock.join(', ')}` : ''}` : 'הגעתם לשלב הכי גבוה! 🏰' }));
+    up.replaceChildren(steps, info);
+    if (next) {
+      const b = button(`🏗️ לשדרג • 🪙 ${fmt(next.price)}`, 'orange', () => { if (confirm(`לשדרג את הבית ל${next.name} ב־${fmt(next.price)} 🪙?`)) petAction('upgradeHouse', {}, 'house'); });
+      b.disabled = (pet.coins || 0) < next.price;
+      b.style.margin = '0';
+      up.append(b);
+    }
+    const tools = $('house-tools');
+    if (houseEditing) {
+      tools.replaceChildren(
+        el('span', { style: 'color:var(--dim);font-size:14px', text: '✋ גוררים כל רהיט לאן שרוצים' }),
+        button('💾 לשמור', 'green', async () => { const d = houseDraft; houseEditing = false; houseDraft = null; await petAction('layout', { layout: d }, 'house'); }),
+        button('🔄 הכול למקום הרגיל', 'ghost', async () => { if (!confirm('להחזיר את כל הרהיטים למקום הרגיל?')) return; houseEditing = false; houseDraft = null; await petAction('layout', { reset: true }, 'house'); }),
+        button('ביטול', 'ghost', () => { houseEditing = false; houseDraft = null; renderShop(); }));
+    } else {
+      tools.replaceChildren(button('✏️ לסדר את הבית', 'orange', () => { houseEditing = true; houseDraft = JSON.parse(JSON.stringify(pet.layout || {})); renderShop(); $('house-scene').scrollIntoView({ behavior: 'smooth', block: 'center' }); }));
+    }
+  }
   function shopSlots(box, slots, house = false) {
     box.replaceChildren();
     const eq = pet.equipped || {};
     for (const [slot, slotName] of Object.entries(slots)) {
       const items = pet.shop.filter((i) => i.slot === slot);
       const grid = el('div', { class: 'shop-items' });
+      const need = house ? (pet.slotLevel || {})[slot] || 1 : 1;
+      const locked = need > (pet.houseLevel || 1);
       for (const item of items) {
         const owned = pet.owned.includes(item.id);        const worn = eq[slot] === item.id;
         const where = house ? 'house' : 'pet';
         let btn;
-        if (worn) btn = button(house ? '✔️ להוציא' : '✔️ להוריד', 'ghost', () => petAction('unequip', { slot }, where));
+        if (locked) { btn = button(`🔒 שלב ${need}`, 'ghost', () => {}); btn.disabled = true; }
+        else if (worn) btn = button(house ? '✔️ להוציא' : '✔️ להוריד', 'ghost', () => petAction('unequip', { slot }, where));
         else if (owned) btn = button(house ? '🏠 לשים בבית' : '👕 ללבוש', 'green', () => petAction('equip', { item: item.id }, where));
         else {
           btn = button(`קנייה • 🪙 ${item.price}`, 'orange', () => { if (confirm(`לקנות ${item.emoji} ${item.name} ב־${item.price} 🪙?`)) petAction('buy', { item: item.id }, where); });
@@ -2562,7 +2689,7 @@ function renderSite() {
         grid.append(el('div', { class: `shop-item${worn ? ' on' : ''}` }, el('span', { class: 'ic', text: item.emoji }), el('span', { class: 'nm', text: item.name }),
           el('span', { class: 'pr', text: owned ? (worn ? (house ? 'בבית עכשיו' : 'עליה עכשיו') : 'שלך') : `🪙 ${item.price}` }), btn));
       }
-      box.append(el('div', { class: 'shop-slot' }, el('h4', { text: slotName }), grid));
+      box.append(el('div', { class: `shop-slot${locked ? ' locked' : ''}` }, el('h4', { text: locked ? `🔒 ${slotName} (נפתח בשלב ${need})` : slotName }), grid));
     }
   }
   async function loadPet() {
@@ -2585,6 +2712,9 @@ function renderSite() {
     catch: { emoji: '🍉', how: 'מזיזים את הקפיברה עם העכבר או האצבע ותופסים אבטיחים (+1) ותפוזים (+2). להיזהר מפלפלים חריפים (−2)! 30 שניות.' },
     bubbles: { emoji: '🫧', how: 'לוחצים מהר על הבועות לפני שהן נעלמות. כוכב ⭐ שווה 3. ‏20 שניות.' },
     memory: { emoji: '🧠', how: 'הופכים קלפים ומוצאים זוגות. כמה שפחות ניסיונות, יותר נקודות.' },
+    whack: { emoji: '🐊', how: 'תנינים קופצים מהבורות. לוחצים עליהם מהר (+1)! לא ללחוץ על קפיברות (−2). ‏28 שניות.' },
+    simon: { emoji: '🍇', how: 'הקפיברה מראה סדר של פירות. חוזרים עליו בדיוק. כל סיבוב הסדר מתארך (+10 לסיבוב).' },
+    jump: { emoji: '🪨', how: 'הקפיברה רצה. לוחצים (או רווח) כדי לקפוץ מעל סלעים. כל סלע +1, וזה הולך ומהר!' },
   };
   let gameRunning = false;
   let gamesOpen = false; // נפתח כשלוחצים על "🎾 לשחק"
@@ -2769,6 +2899,168 @@ function renderSite() {
         if (left <= 0) { cleanup(); finish(pairs * 5); }
       }, 250);
       const cleanup = () => clearInterval(clock);
+      return cleanup;
+    },
+    whack(area, setScore, setTime, finish) {
+      const LEN = 28_000;
+      let score = 0;
+      const grid = el('div', { class: 'whack-grid' });
+      const holes = Array.from({ length: 9 }, () => {
+        const face = el('span');
+        const h = el('button', { type: 'button', class: 'hole', 'aria-label': 'בור' }, face);
+        h.addEventListener('pointerdown', (e) => {
+          e.preventDefault();
+          if (!h.classList.contains('up')) return;
+          const pts = h.dataset.kind === 'croc' ? 1 : -2;
+          score = Math.max(0, score + pts);
+          setScore(score);
+          pop(area, `${h.offsetLeft + h.offsetWidth / 2}px`, `${h.offsetTop + 10}px`, pts > 0 ? '+1' : '−2');
+          h.classList.replace('up', 'hit');
+          clearTimeout(h._t);
+          h._t = setTimeout(() => h.classList.remove('hit'), 220);
+        });
+        grid.append(h);
+        return { h, face };
+      });
+      area.append(grid);
+      const start = performance.now();
+      let timer;
+      const spawn = () => {
+        const elapsed = performance.now() - start;
+        const free = holes.filter((x) => !x.h.classList.contains('up') && !x.h.classList.contains('hit'));
+        if (free.length) {
+          const pick = free[Math.floor(Math.random() * free.length)];
+          const croc = Math.random() < 0.78;
+          pick.h.dataset.kind = croc ? 'croc' : 'capy';
+          pick.face.textContent = croc ? '🐊' : '🦫';
+          pick.h.classList.add('up');
+          clearTimeout(pick.h._t);
+          pick.h._t = setTimeout(() => pick.h.classList.remove('up'), Math.max(550, 1000 - elapsed / 50));
+        }
+        timer = setTimeout(spawn, Math.max(380, 750 - elapsed / 60));
+      };
+      spawn();
+      const clock = setInterval(() => {
+        const left = LEN - (performance.now() - start);
+        setTime(left);
+        if (left <= 0) { cleanup(); finish(score); }
+      }, 100);
+      const cleanup = () => { clearTimeout(timer); clearInterval(clock); holes.forEach((x) => clearTimeout(x.h._t)); };
+      return cleanup;
+    },
+    simon(area, setScore, setTime, finish) {
+      const PADS = [['🍉', '#d84a3c'], ['🍊', '#e8892b'], ['🍇', '#8a55c9'], ['🥝', '#4f9a3a']];
+      const box = el('div', { class: 'simon' });
+      const note = el('div', { class: 's-note', text: 'מוכנים...' });
+      const pads = PADS.map(([emoji, color], i) => {
+        const b = el('button', { type: 'button', style: `background:${color}`, text: emoji, 'aria-label': emoji });
+        b.addEventListener('pointerdown', (e) => { e.preventDefault(); press(i); });
+        box.append(b);
+        return b;
+      });
+      area.append(box, note);
+      setTime(0);
+      let seq = [];
+      let pos = 0;
+      let listening = false;
+      let score = 0;
+      let stopped = false;
+      const timers = [];
+      const later = (fn, ms) => timers.push(setTimeout(fn, ms));
+      const flash = (i, ms = 380) => { pads[i].classList.add('lit'); later(() => pads[i].classList.remove('lit'), ms); };
+      const round = () => {
+        if (stopped) return;
+        seq.push(Math.floor(Math.random() * 4));
+        pos = 0;
+        listening = false;
+        note.textContent = `👀 סיבוב ${seq.length}: תסתכלו`;
+        const step = Math.max(380, 650 - seq.length * 15);
+        seq.forEach((v, k) => later(() => flash(v, step * 0.65), 500 + k * step));
+        later(() => { listening = true; note.textContent = '👆 עכשיו אתם!'; }, 500 + seq.length * step);
+      };
+      const press = (i) => {
+        if (!listening || stopped) return;
+        flash(i, 200);
+        if (i !== seq[pos]) {
+          listening = false;
+          note.textContent = '❌ טעות!';
+          stopped = true;
+          later(() => finish(score), 600);
+          return;
+        }
+        pos += 1;
+        if (pos === seq.length) {
+          listening = false;
+          score += 10;
+          setScore(score);
+          note.textContent = '✅ מעולה!';
+          if (score >= 300) { stopped = true; later(() => finish(score), 500); return; }
+          later(round, 800);
+        }
+      };
+      later(round, 1200);
+      return () => { stopped = true; timers.forEach(clearTimeout); };
+    },
+    jump(area, setScore, setTime, finish) {
+      area.classList.add('jump-area');
+      setTime(0);
+      let score = 0;
+      const player = el('span', { class: 'j-sprite', style: 'font-size:48px;transform:scaleX(-1)', text: '🦫' });
+      const clouds = [el('span', { class: 'j-cloud', style: 'top:30px', text: '☁️' }), el('span', { class: 'j-cloud', style: 'top:80px', text: '☁️' })];
+      area.append(...clouds, player);
+      const note = el('div', { class: 's-note', text: '👆 לוחצים או רווח כדי לקפוץ' });
+      area.append(note);
+      let y = 0;
+      let vy = 0;
+      let rocks = [];
+      const G = 0.0026;
+      const jump = () => { if (y <= 0.5) vy = 0.82; };
+      const onKey = (e) => { if (e.code === 'Space' || e.key === 'ArrowUp') { e.preventDefault(); jump(); } };
+      area.addEventListener('pointerdown', (e) => { e.preventDefault(); jump(); });
+      window.addEventListener('keydown', onKey);
+      const start = performance.now();
+      let last = start;
+      let nextRock = start + 1400;
+      let raf;
+      let cx = [100, 400];
+      const tick = (now) => {
+        const dt = Math.min(40, now - last);
+        last = now;
+        const elapsed = now - start;
+        if (elapsed > 2500) note.textContent = '';
+        setTime(elapsed + 1000);
+        const w = area.clientWidth;
+        const ground = area.clientHeight * 0.25;
+        const speed = Math.min(0.75, 0.32 + elapsed / 90_000);
+        vy -= G * dt;
+        y = Math.max(0, y + vy * dt);
+        if (y === 0 && vy < 0) vy = 0;
+        player.style.left = '50px';
+        player.style.bottom = `${ground + y - 6}px`;
+        cx = cx.map((c, i) => { let n = c - speed * dt * 0.15; if (n < -60) n = w + 40 * i; clouds[i].style.left = `${n}px`; return n; });
+        if (now >= nextRock) {
+          const big = Math.random() < 0.3;
+          const node = el('span', { class: 'j-sprite', style: `font-size:${big ? 40 : 32}px`, text: Math.random() < 0.2 ? '🌵' : '🪨' });
+          area.append(node);
+          rocks.push({ node, x: w + 20, size: big ? 36 : 28, passed: false });
+          nextRock = now + Math.max(720, (1500 - elapsed / 40)) + Math.random() * 700;
+        }
+        let hit = false;
+        rocks = rocks.filter((r) => {
+          r.x -= speed * dt;
+          r.node.style.left = `${r.x}px`;
+          r.node.style.bottom = `${ground - 4}px`;
+          // התנגשות: הקפיברה ב־50..92 פיקסלים
+          if (r.x < 86 && r.x + r.size > 58 && y < r.size - 6) hit = true;
+          if (!r.passed && r.x + r.size < 50) { r.passed = true; score += 1; setScore(score); pop(area, '70px', `${area.clientHeight - ground - 70}px`, '+1'); }
+          if (r.x < -60) { r.node.remove(); return false; }
+          return true;
+        });
+        if (hit || score >= 300) { player.textContent = '😵'; cleanup(); setTimeout(() => finish(score), 400); return; }
+        raf = requestAnimationFrame(tick);
+      };
+      raf = requestAnimationFrame(tick);
+      const cleanup = () => { cancelAnimationFrame(raf); window.removeEventListener('keydown', onKey); };
       return cleanup;
     },
   };
@@ -3440,12 +3732,15 @@ function renderSite() {
       // עץ בין הבתים, שייראה כמו רחוב
       if (i && i % 5 === 0 && !q) box.append(el('div', { class: 'tree', text: ['🌳', '🌲', '🌴', '🌳'][(i / 5) % 4] }));
       const who = f.sleeping ? '💤' : f.working ? '💼' : '🦫';
-      const hut = el('button', { type: 'button', class: `hut${f.mine ? ' mine' : ''}${f.sleeping ? ' sleep' : ''}`, title: `הבית של ${f.name} (של ${f.owner})` },
+      const lv = (pet?.houseLevels || [])[(f.level || 1) - 1];
+      const hut = el('button', { type: 'button', class: `hut lvl-${f.level || 1}${f.mine ? ' mine' : ''}${f.sleeping ? ' sleep' : ''}`, title: `הבית של ${f.name} (של ${f.owner})${lv ? ` • ${lv.name}` : ''}` },
+        el('div', { class: 'lvl', text: lv ? `${lv.emoji} ${lv.name}` : '' }),
         el('div', { class: 'roof' }),
         el('div', { class: 'body' }, el('span', { class: 'win' }), el('span', { class: 'door' }), el('span', { class: 'who', text: who })),
-        el('div', { class: 'stars', text: '★'.repeat(Math.min(8, f.furnished)) }),
+        el('div', { class: 'stars', text: '★'.repeat(Math.min(10, f.furnished)) }),
         el('div', { class: 'sign' }, el('b', { text: f.mine ? '🏠 הבית שלי' : `🦫 ${f.name}` }), document.createTextNode(f.mine ? f.name : f.owner)));
       if (f.wall) hut.dataset.wall = f.wall;
+      if (f.roof) hut.dataset.roof = f.roof;
       hut.addEventListener('click', () => {
         if (f.mine) { $('house-panel').scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
         visitFriend(f.id);
