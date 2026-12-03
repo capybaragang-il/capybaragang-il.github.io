@@ -36,9 +36,9 @@ window.CAPY_DATA = {
       {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-        "wins": 5,
-        "played": 7,
-        "rate": 0.7142857142857143,
+        "wins": 7,
+        "played": 11,
+        "rate": 0.6363636363636364,
         "fav": "עץ או פלי"
       },
       {
@@ -65,7 +65,7 @@ window.CAPY_DATA = {
         "champion": {
           "name": "OW | teom",
           "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-          "wins": 1
+          "wins": 2
         }
       },
       {
@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796312992765,
+  "updatedAt": 1796313683577,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://nickel-cycle-critical-benefit.trycloudflare.com",
+  "apiUrl": "https://browsers-featuring-soviet-martial.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -527,18 +527,18 @@ window.CAPY_DATA = {
     "staffCount": 8
   },
   "stats": {
-    "drops": 26,
+    "drops": 27,
     "giveaways": 10,
-    "totalXp": 10125497
+    "totalXp": 11125797
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 7261244,
-      "level": 3259,
-      "progress": 0.44177777777777777,
-      "toNext": 1256,
+      "xp": 8261544,
+      "level": 3704,
+      "progress": 0.019555555555555555,
+      "toNext": 2206,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -737,6 +737,15 @@ window.CAPY_DATA = {
   "winners": [
     {
       "kind": "drop",
+      "title": "מירוץ קפיברות",
+      "prize": "300 XP",
+      "names": [
+        "OW | teom"
+      ],
+      "at": 1796313527608
+    },
+    {
+      "kind": "drop",
       "title": "לחיצה ראשונה",
       "prize": "1,000,000 XP",
       "names": [
@@ -798,15 +807,6 @@ window.CAPY_DATA = {
         "CA | Gevos"
       ],
       "at": 1796206041993
-    },
-    {
-      "kind": "drop",
-      "title": "מילת זכייה",
-      "prize": "500 XP",
-      "names": [
-        "OW | Amitos836"
-      ],
-      "at": 1796205984856
     }
   ]
 };
