@@ -28,9 +28,9 @@ window.CAPY_DATA = {
       {
         "name": "SV | juice",
         "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-        "wins": 18,
-        "played": 36,
-        "rate": 0.5,
+        "wins": 20,
+        "played": 43,
+        "rate": 0.46511627906976744,
         "fav": "עץ או פלי"
       },
       {
@@ -88,7 +88,7 @@ window.CAPY_DATA = {
         "champion": {
           "name": "SV | juice",
           "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-          "wins": 16
+          "wins": 18
         }
       },
       {
@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796330235014,
+  "updatedAt": 1796330401345,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://fallen-coal-politics-medium.trycloudflare.com",
+  "apiUrl": "https://protective-weekend-subcommittee-rating.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -474,7 +474,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-03",
-      "messages": 21,
+      "messages": 22,
       "voice": 573,
       "joins": 1,
       "members": 15
@@ -567,16 +567,16 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 12864354
+    "totalXp": 13364357
   },
   "leaderboard": [
     {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "xp": 10000003,
-      "level": 4476,
-      "progress": 0.668,
-      "toNext": 747,
+      "xp": 8500003,
+      "level": 3810,
+      "progress": 0.0013333333333333333,
+      "toNext": 2247,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -589,6 +589,18 @@ window.CAPY_DATA = {
       "level": 1303,
       "progress": 0.25022222222222223,
       "toNext": 1687,
+      "levelRole": {
+        "name": "Lvl 100 | מלך הקפיברות",
+        "color": "#119cff"
+      }
+    },
+    {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "xp": 2500004,
+      "level": 1143,
+      "progress": 0.33511111111111114,
+      "toNext": 1496,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -658,15 +670,6 @@ window.CAPY_DATA = {
       "level": 0,
       "progress": 0.024,
       "toNext": 488,
-      "levelRole": null
-    },
-    {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 1,
-      "level": 0,
-      "progress": 0.002,
-      "toNext": 499,
       "levelRole": null
     }
   ],
