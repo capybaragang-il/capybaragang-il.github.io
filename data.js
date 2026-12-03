@@ -176,7 +176,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796325706323,
+  "updatedAt": 1796325714717,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://functions-political-catalyst-capital.trycloudflare.com",
   "clientId": "1563896983662366722",
