@@ -2438,6 +2438,26 @@ function renderSite() {
     if (h.banned) acts.append(button('♻️ הסרת באן', 'green', () => mod('unban', `להסיר את הבאן של ${u.name}?`)));
     container.append(el('h4', { style: 'margin-top:18px', text: '👮 פעולות' }), reason, acts, msg);
 
+    // 🪙 מטבעות של הקפיברה
+    if (h.inServer) {
+      const coinsNow = el('b', { text: '...' });
+      const amount = el('input', { class: 'in', type: 'number', min: '0', max: '1000000', placeholder: 'כמות', style: 'max-width:140px;margin:0' });
+      const cmsg = el('div', { class: 'msg' });
+      const coinAct = async (mode) => {
+        const n = Math.floor(Number(amount.value));
+        if (!amount.value || !Number.isFinite(n) || n < 0) { setMsg(cmsg, 'צריך לכתוב כמות.', false); return; }
+        const verb = { add: `להוסיף ${fmt(n)} 🪙 ל`, remove: `להוריד ${fmt(n)} 🪙 מ`, set: `לקבוע ${fmt(n)} 🪙 ל` }[mode];
+        if (!confirm(`${verb}${u.name}?`)) return;
+        const res = await asend('/coins', { userId: u.id, mode, amount: n });
+        setMsg(cmsg, res?.message || 'השירות לא זמין.', res?.ok);
+        if (res?.ok) { coinsNow.textContent = fmt(res.coins); amount.value = ''; loadPet(); }
+      };
+      container.append(el('h4', { style: 'margin-top:18px' }, '🪙 מטבעות באתר • יש לו עכשיו ', coinsNow),
+        el('div', { class: 'acts', style: 'flex-wrap:wrap' }, amount,
+          button('➕ להוסיף', 'green', () => coinAct('add')), button('➖ להוריד', 'red', () => coinAct('remove')), button('🎯 לקבוע סכום', 'orange', () => coinAct('set'))), cmsg);
+      aget(`/coins?id=${encodeURIComponent(u.id)}`).then((c) => { coinsNow.textContent = c?.ok ? `${fmt(c.coins)}${c.hasPet ? '' : ' (עוד אין לו קפיברה)'}` : '—'; });
+    }
+
     // 🎭 רולים
     if (roles?.ok) {
       const box = el('div', { style: 'display:flex;flex-wrap:wrap;gap:6px' });
