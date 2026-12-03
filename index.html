@@ -466,6 +466,56 @@
   .ev-date span { font-size: 12px; color: var(--dim); }
   @media (max-width: 960px) { .live-grid, .cal-grid { grid-template-columns: 1fr; } }
 
+  /* ---------- 🏠 הבית של הקפיברה ---------- */
+  .house { position: relative; height: 300px; border-radius: 18px; overflow: hidden; direction: ltr; }
+  .house .h-wall { position: absolute; inset: 0 0 38% 0; background: #4a3a30; }
+  .house .h-floor { position: absolute; inset: 62% 0 0 0; background: #6b4a33; box-shadow: inset 0 6px 0 rgba(0, 0, 0, .25); }
+  .house[data-wall="wall_pink"] .h-wall { background: #e9a3b8; }
+  .house[data-wall="wall_blue"] .h-wall { background: #8fc6e3; }
+  .house[data-wall="wall_mint"] .h-wall { background: #9fd6b4; }
+  .house[data-wall="wall_night"] .h-wall { background: radial-gradient(2px 2px at 20% 20%, #fff, transparent), radial-gradient(1.5px 1.5px at 70% 30%, #fff, transparent), radial-gradient(2px 2px at 45% 12%, #ffe9a8, transparent), radial-gradient(1.5px 1.5px at 85% 15%, #fff, transparent), linear-gradient(#141238, #2c2160); }
+  .house[data-floor="floor_wood"] .h-floor { background: repeating-linear-gradient(90deg, #9a6a3f 0 46px, #8a5c34 46px 48px); }
+  .house[data-floor="floor_tiles"] .h-floor { background: repeating-conic-gradient(#d9d4cc 0 25%, #b9b2a7 0 50%) 0 0 / 44px 44px; }
+  .house[data-floor="floor_grass"] .h-floor { background: linear-gradient(#5fa24a, #3f7a32); }
+  .house .h-it { position: absolute; line-height: 1; pointer-events: none; filter: drop-shadow(0 4px 4px rgba(0, 0, 0, .35)); }
+  .house .h-deco { top: 9%; left: 10%; font-size: 54px; }
+  .house .h-lamp { top: 4%; right: 38%; font-size: 42px; }
+  .house .h-plant { bottom: 12%; left: 3%; font-size: 66px; }
+  .house .h-bed { bottom: 9%; right: 3%; font-size: 96px; }
+  .house .h-toy { bottom: 7%; left: 26%; font-size: 36px; z-index: 2; }
+  .house .h-rug { position: absolute; bottom: 5%; left: 26%; width: 48%; height: 15%; border-radius: 50%; opacity: .9; }
+  .house .h-rug.rug_red { background: radial-gradient(#d84a3c 55%, #a8302a 56% 64%, #d84a3c 65%); }
+  .house .h-rug.rug_blue { background: radial-gradient(#3f7fd4 55%, #2a5ea8 56% 64%, #3f7fd4 65%); }
+  .house .h-rug.rug_rainbow { background: radial-gradient(#ff5f5f 0 20%, #ffb347 20% 38%, #ffe66b 38% 54%, #6fd36f 54% 68%, #5fa8ff 68% 82%, #a77bff 82%); }
+  .house .h-capy { position: absolute; bottom: 4%; left: 27%; width: 46%; z-index: 1; }
+  .house .h-capy.pet-scene { background: none !important; padding: 0; margin: 0; border-radius: 0; overflow: visible; }
+  .house .h-capy svg { max-width: none; }
+  .house.night::before { content: ''; position: absolute; inset: 0; background: rgba(5, 8, 25, .55); z-index: 3; pointer-events: none; }
+  .house.night.lit::before { background: radial-gradient(circle at 60% 12%, rgba(255, 214, 120, .25), rgba(5, 8, 25, .5) 45%); }
+  .house .h-empty { position: absolute; top: 40%; left: 0; right: 0; text-align: center; color: rgba(255, 255, 255, .55); font-size: 14px; direction: rtl; }
+  .house-wrap { display: grid; grid-template-columns: 1.15fr 1fr; gap: 18px; align-items: start; margin-top: 12px; }
+  @media (max-width: 960px) { .house-wrap { grid-template-columns: 1fr; } }
+
+  /* ---------- 🎮 משחקים עם הקפיברה ---------- */
+  .games { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+  @media (max-width: 700px) { .games { grid-template-columns: 1fr; } }
+  .game-card { border: 1px solid var(--line); background: var(--card-2); border-radius: 14px; padding: 12px; text-align: center; display: flex; flex-direction: column; gap: 4px; align-items: center; }
+  .game-card .ic { font-size: 36px; }
+  .game-card .btn { margin-top: 6px; width: 100%; }
+  .game-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin: 12px 0 8px; }
+  .game-area { position: relative; height: 340px; border-radius: 16px; overflow: hidden; background: linear-gradient(#2b3d4f 0%, #3c5a46 75%, #4c7a40 75%); touch-action: none; user-select: none; -webkit-user-select: none; direction: ltr; cursor: crosshair; }
+  .g-item { position: absolute; font-size: 34px; transform: translate(-50%, 0); pointer-events: none; line-height: 1; }
+  .g-player { position: absolute; bottom: 8px; font-size: 52px; transform: translateX(-50%) scaleX(-1); pointer-events: none; line-height: 1; transition: left .05s linear; }
+  .g-bubble { position: absolute; border: 0; background: none; padding: 0; cursor: pointer; transform: translate(-50%, -50%); line-height: 1; animation: g-in .18s ease-out; }
+  .g-pop { position: absolute; transform: translate(-50%, -50%); font-weight: 800; color: #ffe066; pointer-events: none; animation: g-up .6s ease-out forwards; font-size: 20px; }
+  @keyframes g-in { from { transform: translate(-50%, -50%) scale(.2); } }
+  @keyframes g-up { to { transform: translate(-50%, -150%); opacity: 0; } }
+  .mem-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 12px; height: 100%; box-sizing: border-box; }
+  .mem-card { border-radius: 12px; border: 0; font-size: 34px; background: linear-gradient(135deg, var(--orange), #e07a1f); cursor: pointer; color: transparent; transition: transform .15s; }
+  .mem-card.open { background: var(--card); color: inherit; transform: scale(1.04); }
+  .mem-card.done { background: rgba(124, 197, 107, .25); color: inherit; cursor: default; }
+  .g-over { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: rgba(10, 12, 20, .7); color: #fff; text-align: center; direction: rtl; font-size: 18px; z-index: 5; }
+
   /* ---------- 🤝 קפיברות של חברים ---------- */
   .friends { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; margin-top: 12px; }
   .friend { border: 1px solid var(--line); background: var(--card-2); border-radius: 14px; padding: 10px; display: flex; gap: 10px; align-items: center; cursor: pointer; text-align: start; color: inherit; font: inherit; }
@@ -903,6 +953,16 @@
         <p class="pet-foot" id="pet-foot"></p>
       </div>
     </div>
+    <div class="panel" id="games-panel" style="margin-top:18px" hidden>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">
+        <h3 style="margin:0">🎮 משחקים עם הקפיברה</h3>
+        <span class="pet-coins" id="games-coins"></span>
+      </div>
+      <p style="margin:6px 0 0;color:var(--dim);font-size:14px">משחקים איתה באמת! כל משחק משמח אותה (+15 שמחה) ומביא 🪙 לפי הניקוד, עד 8 למשחק ו־40 ביום. משחק עולה קצת אנרגיה.</p>
+      <div class="games" id="games-list"></div>
+      <div id="game-stage" hidden></div>
+      <div class="msg" id="games-msg"></div>
+    </div>
     <div class="panel" id="pet-shop" style="margin-top:18px" hidden>
       <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">
         <h3 style="margin:0">🛍️ החנות של הקפיברה</h3>
@@ -910,6 +970,18 @@
       </div>
       <p style="margin:6px 0 0;color:var(--dim);font-size:14px">מרוויחים 🪙 מטבעות מכל משמרת עבודה, ועוד 2 על כל האכלה, משחק או מקלחת (עד 10 ביום). כל מה שקונים נשאר שלכם לתמיד.</p>
       <div id="shop-items"></div>
+    </div>
+    <div class="panel" id="house-panel" style="margin-top:18px" hidden>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">
+        <h3 style="margin:0" id="house-title">🏠 הבית של הקפיברה</h3>
+        <span class="pet-coins" id="house-coins"></span>
+      </div>
+      <p style="margin:6px 0 0;color:var(--dim);font-size:14px">מרהטים לה את הבית עם 🪙: קירות, רצפה, מיטה, תאורה, צמחים, שטיח וצעצועים. חברים שמבקרים אותה רואים גם את הבית.</p>
+      <div class="house-wrap">
+        <div id="house-scene"></div>
+        <div id="house-shop" style="max-height:420px;overflow-y:auto"></div>
+      </div>
+      <div class="msg" id="house-msg"></div>
     </div>
     <div class="panel" id="friends-panel" style="margin-top:18px" hidden>
       <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">
@@ -2376,7 +2448,7 @@ function renderSite() {
     const logged = Boolean(profile);
     $('pet-gate').hidden = logged;
     $('pet-area').hidden = !logged || !pet;
-    if (!logged || !pet) $('pet-shop').hidden = true;
+    if (!logged || !pet) ['pet-shop', 'house-panel', 'games-panel'].forEach((id) => { $(id).hidden = true; });
     if (!logged || !pet) return;
     const passed = Date.now() - petLoadedAt;
     $('pet-name').textContent = pet.name;
@@ -2438,26 +2510,61 @@ function renderSite() {
   function renderShop() {
     const shop = $('pet-shop');
     shop.hidden = !profile || !pet?.shop;
+    $('house-panel').hidden = shop.hidden;
+    $('games-panel').hidden = shop.hidden;
     if (shop.hidden) return;
     $('shop-coins').textContent = `יש לך 🪙 ${fmt(pet.coins || 0)}${pet.careCoinsLeft ? ` • עוד ${pet.careCoinsLeft} מטיפול היום` : ''}`;
-    const box = $('shop-items');
+    $('house-coins').textContent = `🪙 ${fmt(pet.coins || 0)}`;
+    $('house-title').textContent = `🏠 הבית של ${pet.name}`;
+    renderHouse($('house-scene'), pet);
+    shopSlots($('shop-items'), pet.slots || {});
+    shopSlots($('house-shop'), pet.houseSlots || {}, true);
+    renderGames();
+  }
+  // 🏠 מצייר את הבית (גם לקפיברה של חבר)
+  function renderHouse(container, p) {
+    const eq = p.equipped || {};
+    const shopItem = (slot) => (pet?.shop || []).find((i) => i.id === eq[slot]);
+    const house = el('div', { class: `house${p.sleeping ? ' night' : ''}${p.sleeping && eq.lamp ? ' lit' : ''}` }, el('div', { class: 'h-wall' }), el('div', { class: 'h-floor' }));
+    if (eq.wall) house.dataset.wall = eq.wall;
+    if (eq.floor) house.dataset.floor = eq.floor;
+    if (eq.rug) house.append(el('div', { class: `h-rug ${eq.rug}` }));
+    for (const slot of ['deco', 'lamp', 'plant', 'bed', 'toy']) {
+      const it = shopItem(slot);
+      if (it) house.append(el('span', { class: `h-it h-${slot}`, text: it.emoji }));
+    }
+    const capy = el('div', { class: 'h-capy pet-scene' });
+    const svg = $('pet-svg').cloneNode(true);
+    svg.removeAttribute('id');
+    svg.querySelector('ellipse')?.remove(); // בלי הצל של הרקע
+    capy.append(svg);
+    const low = Math.min(p.food, p.fun);
+    capy.classList.add(...[p.sleeping && 'sleep', p.working && 'work', p.mood?.key === 'happy' && 'happy', (low < 25 || p.mood?.key === 'tired') && 'sad', p.clean < 35 && 'dirty'].filter(Boolean));
+    capy.classList.toggle('has-hat', Boolean(eq.hat));
+    capy.querySelectorAll('.item').forEach((g) => g.classList.toggle('on', Object.values(eq).includes(g.dataset.item)));
+    house.append(capy);
+    if (!Object.keys(pet?.houseSlots || {}).some((s) => eq[s])) house.append(el('div', { class: 'h-empty', text: 'הבית עוד ריק... קונים רהיטים בחנות 🛋️' }));
+    container.replaceChildren(house);
+  }
+  function shopSlots(box, slots, house = false) {
     box.replaceChildren();
     const eq = pet.equipped || {};
-    for (const [slot, slotName] of Object.entries(pet.slots || {})) {
+    for (const [slot, slotName] of Object.entries(slots)) {
       const items = pet.shop.filter((i) => i.slot === slot);
       const grid = el('div', { class: 'shop-items' });
       for (const item of items) {
         const owned = pet.owned.includes(item.id);
         const worn = eq[slot] === item.id;
+        const where = house ? 'house' : 'pet';
         let btn;
-        if (worn) btn = button('✔️ להוריד', 'ghost', () => petAction('unequip', { slot }, true));
-        else if (owned) btn = button('👕 ללבוש', 'green', () => petAction('equip', { item: item.id }, true));
+        if (worn) btn = button(house ? '✔️ להוציא' : '✔️ להוריד', 'ghost', () => petAction('unequip', { slot }, where));
+        else if (owned) btn = button(house ? '🏠 לשים בבית' : '👕 ללבוש', 'green', () => petAction('equip', { item: item.id }, where));
         else {
-          btn = button(`קנייה • 🪙 ${item.price}`, 'orange', () => { if (confirm(`לקנות ${item.emoji} ${item.name} ב־${item.price} 🪙?`)) petAction('buy', { item: item.id }, true); });
+          btn = button(`קנייה • 🪙 ${item.price}`, 'orange', () => { if (confirm(`לקנות ${item.emoji} ${item.name} ב־${item.price} 🪙?`)) petAction('buy', { item: item.id }, where); });
           btn.disabled = (pet.coins || 0) < item.price;
         }
         grid.append(el('div', { class: `shop-item${worn ? ' on' : ''}` }, el('span', { class: 'ic', text: item.emoji }), el('span', { class: 'nm', text: item.name }),
-          el('span', { class: 'pr', text: owned ? (worn ? 'עליה עכשיו' : 'שלך') : `🪙 ${item.price}` }), btn));
+          el('span', { class: 'pr', text: owned ? (worn ? (house ? 'בבית עכשיו' : 'עליה עכשיו') : 'שלך') : `🪙 ${item.price}` }), btn));
       }
       box.append(el('div', { class: 'shop-slot' }, el('h4', { text: slotName }), grid));
     }
@@ -2472,10 +2579,207 @@ function renderSite() {
   async function petAction(action, extra = {}, fromShop = false) {
     const res = await api('/api/pet', { method: 'POST', body: { action, ...extra } }).catch(() => null);
     if (res?.pet) { pet = res.pet; petLoadedAt = Date.now(); }
-    setMsg($('pet-msg'), res?.message || 'השירות לא זמין כרגע.', res?.ok);
+    setMsg($(fromShop === 'house' ? 'house-msg' : 'pet-msg'), res?.message || 'השירות לא זמין כרגע.', res?.ok);
     renderPet();
     renderShop();
-    if (fromShop && res?.ok) $('pet-scene').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    if (fromShop && res?.ok) $(fromShop === 'house' ? 'house-scene' : 'pet-scene').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  // ---------- 🎮 משחקים עם הקפיברה ----------
+  const GAME_INFO = {
+    catch: { emoji: '🍉', how: 'מזיזים את הקפיברה עם העכבר או האצבע ותופסים אבטיחים (+1) ותפוזים (+2). להיזהר מפלפלים חריפים (−2)! 30 שניות.' },
+    bubbles: { emoji: '🫧', how: 'לוחצים מהר על הבועות לפני שהן נעלמות. כוכב ⭐ שווה 3. ‏20 שניות.' },
+    memory: { emoji: '🧠', how: 'הופכים קלפים ומוצאים זוגות. כמה שפחות ניסיונות, יותר נקודות.' },
+  };
+  let gameRunning = false;
+  function renderGames() {
+    if (!pet?.games) return;
+    $('games-coins').textContent = `🪙 עוד ${pet.gameCoinsLeft} ממשחקים היום`;
+    const box = $('games-list');
+    box.replaceChildren();
+    for (const [id, g] of Object.entries(pet.games)) {
+      const info = GAME_INFO[id];
+      if (!info) continue;
+      const b = button('▶️ לשחק', 'orange', () => playGame(id));
+      b.disabled = gameRunning;
+      box.append(el('div', { class: 'game-card' }, el('span', { class: 'ic', text: info.emoji }), el('b', { text: g.name }),
+        el('span', { style: 'font-size:13px;color:var(--dim)', text: info.how }), el('span', { class: 'pill', text: `🏆 שיא: ${g.best}` }), b));
+    }
+  }
+  async function playGame(id) {
+    if (gameRunning) return;
+    const res = await api('/api/pet', { method: 'POST', body: { action: 'gameStart', game: id } }).catch(() => null);
+    if (!res?.ok) { setMsg($('games-msg'), res?.message || 'השירות לא זמין כרגע.', false); return; }
+    setMsg($('games-msg'), '', true);
+    gameRunning = true;
+    renderGames();
+    const stage = $('game-stage');
+    stage.hidden = false;
+    const scoreEl = el('b', { text: '0' });
+    const timeEl = el('b');
+    const area = el('div', { class: 'game-area' });
+    let stop = null;
+    const quit = button('✖ יציאה', 'ghost', () => { stop?.(); finish(null); });
+    stage.replaceChildren(el('div', { class: 'game-head' }, el('b', { text: `${GAME_INFO[id].emoji} ${pet.games[id].name}` }),
+      el('span', {}, 'ניקוד: ', scoreEl), el('span', {}, '⏱️ ', timeEl), quit), area);
+    stage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    let ended = false;
+    const finish = async (score) => {
+      if (ended) return;
+      ended = true;
+      gameRunning = false;
+      if (score === null) { stage.hidden = true; stage.replaceChildren(); renderGames(); return; }
+      quit.remove();
+      const r = await api('/api/pet', { method: 'POST', body: { action: 'gameEnd', session: res.session, score } }).catch(() => null);
+      if (r?.pet) { pet = r.pet; petLoadedAt = Date.now(); }
+      const again = button('🔁 עוד פעם', 'orange', () => { stage.hidden = true; playGame(id); });
+      const close = button('סגירה', 'ghost', () => { stage.hidden = true; stage.replaceChildren(); });
+      area.append(el('div', { class: 'g-over' }, el('div', { style: 'font-size:40px', text: '🦫' }), el('b', { text: `${score} נקודות` }),
+        el('div', { style: 'font-size:15px;max-width:90%', text: r?.message || 'השירות לא זמין כרגע.' }), el('div', { style: 'display:flex;gap:8px' }, again, close)));
+      renderPet();
+      renderShop();
+    };
+    const setScore = (n) => { scoreEl.textContent = String(n); };
+    const setTime = (ms) => { timeEl.textContent = String(Math.max(0, Math.ceil(ms / 1000))); };
+    stop = (GAMES_PLAY[id])(area, setScore, setTime, finish);
+  }
+
+  // כל משחק מחזיר פונקציה שעוצרת אותו
+  const GAMES_PLAY = {
+    catch(area, setScore, setTime, finish) {
+      const LEN = 30_000;
+      let score = 0;
+      let x = 0.5;
+      let items = [];
+      const player = el('span', { class: 'g-player', text: '🦫' });
+      area.append(player);
+      const move = (clientX) => { const r = area.getBoundingClientRect(); x = Math.min(0.95, Math.max(0.05, (clientX - r.left) / r.width)); };
+      const onPointer = (e) => move(e.clientX);
+      const onKey = (e) => { if (e.key === 'ArrowLeft') x = Math.max(0.05, x - 0.06); if (e.key === 'ArrowRight') x = Math.min(0.95, x + 0.06); };
+      area.addEventListener('pointermove', onPointer);
+      area.addEventListener('pointerdown', onPointer);
+      window.addEventListener('keydown', onKey);
+      const start = performance.now();
+      let last = start;
+      let nextSpawn = start;
+      let raf;
+      const tick = (now) => {
+        const dt = now - last;
+        last = now;
+        const elapsed = now - start;
+        setTime(LEN - elapsed);
+        if (elapsed >= LEN) { cleanup(); finish(score); return; }
+        const h = area.clientHeight;
+        const w = area.clientWidth;
+        if (now >= nextSpawn) {
+          const r = Math.random();
+          const kind = r < 0.7 ? ['🍉', 1] : r < 0.85 ? ['🍊', 2] : ['🌶️', -2];
+          const node = el('span', { class: 'g-item', text: kind[0] });
+          area.append(node);
+          items.push({ node, x: 0.05 + Math.random() * 0.9, y: -40, v: 0.16 + Math.random() * 0.1 + elapsed / 140000, points: kind[1] });
+          nextSpawn = now + 520 - Math.min(220, elapsed / 120);
+        }
+        player.style.left = `${x * 100}%`;
+        items = items.filter((it) => {
+          it.y += it.v * dt;
+          it.node.style.left = `${it.x * 100}%`;
+          it.node.style.top = `${it.y}px`;
+          if (it.y > h - 75 && it.y < h - 20 && Math.abs(it.x - x) * w < 38) {
+            score = Math.max(0, score + it.points);
+            setScore(score);
+            pop(area, `${it.x * 100}%`, `${h - 80}px`, it.points > 0 ? `+${it.points}` : `${it.points}`);
+            it.node.remove();
+            return false;
+          }
+          if (it.y > h) { it.node.remove(); return false; }
+          return true;
+        });
+        raf = requestAnimationFrame(tick);
+      };
+      raf = requestAnimationFrame(tick);
+      const cleanup = () => { cancelAnimationFrame(raf); window.removeEventListener('keydown', onKey); };
+      return cleanup;
+    },
+    bubbles(area, setScore, setTime, finish) {
+      const LEN = 20_000;
+      let score = 0;
+      const start = performance.now();
+      const spawn = () => {
+        const star = Math.random() < 0.12;
+        const size = star ? 38 : 40 + Math.random() * 22;
+        const b = el('button', { type: 'button', class: 'g-bubble', style: `left:${8 + Math.random() * 84}%;top:${12 + Math.random() * 76}%;font-size:${size}px`, text: star ? '⭐' : '🫧', 'aria-label': 'בועה' });
+        b.addEventListener('pointerdown', (e) => {
+          e.preventDefault();
+          const pts = star ? 3 : 1;
+          score += pts;
+          setScore(score);
+          pop(area, b.style.left, b.style.top, `+${pts}`);
+          b.remove();
+        });
+        area.append(b);
+        setTimeout(() => b.remove(), star ? 900 : 1300);
+      };
+      const spawner = setInterval(spawn, 380);
+      const clock = setInterval(() => {
+        const left = LEN - (performance.now() - start);
+        setTime(left);
+        if (left <= 0) { cleanup(); finish(score); }
+      }, 100);
+      spawn();
+      const cleanup = () => { clearInterval(spawner); clearInterval(clock); area.querySelectorAll('.g-bubble').forEach((b) => b.remove()); };
+      return cleanup;
+    },
+    memory(area, setScore, setTime, finish) {
+      const LEN = 120_000;
+      const faces = ['🍉', '🍊', '🦫', '🎾', '🛁', '🌸', '👑', '🧸'];
+      const deck = [...faces, ...faces].sort(() => Math.random() - 0.5);
+      let open = [];
+      let moves = 0;
+      let pairs = 0;
+      let lock = false;
+      const grid = el('div', { class: 'mem-grid' });
+      const scoreNow = () => Math.max(10, 100 - Math.max(0, moves - 8) * 5);
+      deck.forEach((face) => {
+        const card = el('button', { type: 'button', class: 'mem-card', text: face, 'aria-label': 'קלף' });
+        card.addEventListener('click', () => {
+          if (lock || card.classList.contains('open') || card.classList.contains('done')) return;
+          card.classList.add('open');
+          open.push(card);
+          if (open.length < 2) return;
+          moves += 1;
+          const [a, b] = open;
+          open = [];
+          if (a.textContent === b.textContent) {
+            a.classList.replace('open', 'done');
+            b.classList.replace('open', 'done');
+            pairs += 1;
+            setScore(scoreNow());
+            if (pairs === faces.length) { cleanup(); setTimeout(() => finish(scoreNow()), 500); }
+          } else {
+            lock = true;
+            setTimeout(() => { a.classList.remove('open'); b.classList.remove('open'); lock = false; }, 700);
+          }
+        });
+        grid.append(card);
+      });
+      area.append(grid);
+      area.style.height = 'auto';
+      area.style.minHeight = '340px';
+      setScore(100);
+      const start = performance.now();
+      const clock = setInterval(() => {
+        const left = LEN - (performance.now() - start);
+        setTime(left);
+        if (left <= 0) { cleanup(); finish(pairs * 5); }
+      }, 250);
+      const cleanup = () => clearInterval(clock);
+      return cleanup;
+    },
+  };
+  function pop(area, left, top, text) {
+    const p = el('span', { class: 'g-pop', style: `left:${left};top:${top}`, text });
+    area.append(p);
+    setTimeout(() => p.remove(), 650);
   }
   function setupPet() {
     $('pet-actions').querySelectorAll('[data-act]').forEach((b) => b.addEventListener('click', () => petAction(b.dataset.act)));
@@ -3166,6 +3470,9 @@ function renderSite() {
         el('div', { style: 'color:var(--muted);margin:6px 0', text: p.mood.text }),
         el('div', { class: 'prizes', style: 'margin:0 0 10px' }, el('span', { class: 'pill', text: `💼 ${p.totalShifts} משמרות` }), el('span', { class: 'pill', text: `👒 ${p.items} פריטים` }), el('span', { class: 'pill', text: `🏅 ${p.badges} הישגים` }), el('span', { class: 'pill', text: `🍪 ${p.treatsToday} פינוקים היום` })),
         stats, el('div', { style: 'margin-top:12px' }, treat), msgBox)));
+    const hv = el('div');
+    renderHouse(hv, p);
+    out.append(el('h4', { style: 'margin:14px 0 8px', text: `🏠 הבית של ${p.name}` }), hv);
     out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
