@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796328805743,
+  "updatedAt": 1796329131212,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://industries-visited-rocks-marilyn.trycloudflare.com",
+  "apiUrl": "https://fighter-port-roughly-webpage.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -567,21 +567,9 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 6995122
+    "totalXp": 2864353
   },
   "leaderboard": [
-    {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 4130769,
-      "level": 1868,
-      "progress": 0.11955555555555555,
-      "toNext": 1981,
-      "levelRole": {
-        "name": "Lvl 100 | מלך הקפיברות",
-        "color": "#119cff"
-      }
-    },
     {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
