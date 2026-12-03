@@ -28,9 +28,9 @@ window.CAPY_DATA = {
       {
         "name": "SV | juice",
         "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-        "wins": 4,
-        "played": 5,
-        "rate": 0.8,
+        "wins": 11,
+        "played": 20,
+        "rate": 0.55,
         "fav": "עץ או פלי"
       }
     ],
@@ -56,7 +56,7 @@ window.CAPY_DATA = {
         "champion": {
           "name": "SV | juice",
           "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-          "wins": 4
+          "wins": 11
         }
       },
       {
@@ -144,7 +144,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796285745192,
+  "updatedAt": 1796286344865,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://potentially-messages-aqua-dependent.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -481,19 +481,43 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 25,
     "giveaways": 10,
-    "totalXp": 20816
+    "totalXp": 1246316
   },
   "leaderboard": [
     {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
-      "xp": 5713,
-      "level": 9,
-      "progress": 0.284,
-      "toNext": 537,
+      "xp": 1005713,
+      "level": 479,
+      "progress": 0.20577777777777778,
+      "toNext": 1787,
       "levelRole": {
-        "name": "Lvl 5 |  קפיברה מטימו",
-        "color": "#e56b14"
+        "name": "Lvl 100 | מלך הקפיברות",
+        "color": "#119cff"
+      }
+    },
+    {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "xp": 206140,
+      "level": 123,
+      "progress": 0.84,
+      "toNext": 360,
+      "levelRole": {
+        "name": "Lvl 100 | מלך הקפיברות",
+        "color": "#119cff"
+      }
+    },
+    {
+      "name": "SV | juice",
+      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
+      "xp": 25000,
+      "level": 27,
+      "progress": 0,
+      "toNext": 1250,
+      "levelRole": {
+        "name": "Lvl 20 | איש הקפיברות",
+        "color": "#fa070b"
       }
     },
     {
@@ -509,36 +533,12 @@ window.CAPY_DATA = {
       }
     },
     {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 3090,
-      "level": 5,
-      "progress": 0.7866666666666666,
-      "toNext": 160,
-      "levelRole": {
-        "name": "Lvl 5 |  קפיברה מטימו",
-        "color": "#e56b14"
-      }
-    },
-    {
       "name": "CA | Gevos",
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
       "xp": 3000,
       "level": 5,
       "progress": 0.6666666666666666,
       "toNext": 250,
-      "levelRole": {
-        "name": "Lvl 5 |  קפיברה מטימו",
-        "color": "#e56b14"
-      }
-    },
-    {
-      "name": "SV | juice",
-      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "xp": 2550,
-      "level": 5,
-      "progress": 0.06666666666666667,
-      "toNext": 700,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
