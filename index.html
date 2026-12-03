@@ -1184,7 +1184,6 @@
       <button type="button" data-at="polls">🗳️ סקרים</button>
       <button type="button" data-at="comp">🏆 תחרויות</button>
       <button type="button" data-at="sitechat">💭 צ'אט האתר</button>
-      <button type="button" data-at="staff">👔 ניהול צוות</button>
       <button type="button" data-at="team">👥 חובות הצוות</button>
       <button type="button" data-at="apps">📨 בקשות לצוות</button>
       <button type="button" data-at="breaks">🏖️ הפסקות</button>
@@ -2158,34 +2157,6 @@ function renderSite() {
         body.append(el('div', { class: 'srow' }, img(b.avatar), el('div', { class: 'grow' }, el('div', { class: 't1', text: b.name }),
           el('div', { class: 't2', text: `ע"י ${b.by} • ${ago2(b.at)}${b.reason ? ` • ${b.reason}` : ''}` })),
           button('✅ להסיר חסימה', 'ghost', async () => { const res = await asend('/social/chat/block', { userId: b.id, block: false }); alert(res?.message || 'השירות לא זמין.'); if (res?.ok) openAdminTab('sitechat'); })));
-      }
-    },
-    async staff(body) {
-      const r = await aget('/staff');
-      if (!r?.ok) throw new Error(r?.message);
-      body.append(el('h4', { text: `👔 ניהול צוות (${r.list.length})` }),
-        el('p', { style: 'margin:0 0 6px;color:var(--dim);font-size:14px', text: 'כמו לוח הדרגות בדיסקורד: רולי הבונוס מתעדכנים לבד ונשלחת הודעה לחדר הדיווחים.' }));
-      for (const s of r.list) {
-        const sel = el('select', { class: 'in', style: 'max-width:200px' });
-        for (const rank of r.ranks) sel.append(el('option', { value: rank.id, text: rank.name, selected: rank.id === s.rankId ? '' : null }));
-        if (!s.rankId) sel.prepend(el('option', { value: '', text: 'ללא דרגה', selected: '' }));
-        const msg = el('div', { class: 'msg' });
-        const go = async (action, roleId) => {
-          setMsg(msg, 'מעדכן...', true);
-          const res = await asend('/staff', { userId: s.id, action, roleId });
-          setMsg(msg, res?.message || 'השירות לא זמין.', res?.ok);
-          if (res?.ok) setTimeout(() => openAdminTab('staff'), 1800);
-        };
-        const update = button('💾 עדכון דרגה', 'orange', () => {
-          const rank = r.ranks.find((x) => x.id === sel.value);
-          if (!rank || rank.id === s.rankId) { setMsg(msg, 'בחרו דרגה אחרת.', false); return; }
-          const action = rank.position > s.position ? 'up' : 'down';
-          if (confirm(`${action === 'up' ? 'להעלות' : 'להוריד'} את ${s.name} לדרגה ${rank.name}?`)) go(action, rank.id);
-        });
-        const remove = button('🚪 הסרה מהצוות', 'red', () => { if (confirm(`להסיר את ${s.name} מהצוות? כל רולי הצוות יורדו.`)) go('remove'); });
-        body.append(el('div', { class: 'srow', style: 'flex-wrap:wrap' }, img(s.avatar),
-          el('div', { class: 'grow' }, el('div', { class: 't1', text: s.name }), el('div', { class: 't2', text: s.rankName })),
-          el('div', { style: 'display:flex;gap:6px;flex-wrap:wrap;align-items:center' }, sel, update, remove), el('div', { style: 'flex-basis:100%' }, msg)));
       }
     },
     async team(body) {
