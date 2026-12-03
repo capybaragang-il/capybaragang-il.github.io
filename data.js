@@ -53,8 +53,8 @@ window.CAPY_DATA = {
         "name": "VIP | ƳARIƝØS🔥",
         "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
         "wins": 1,
-        "played": 4,
-        "rate": 0.25,
+        "played": 6,
+        "rate": 0.16666666666666666,
         "fav": "עץ או פלי"
       }
     ],
@@ -172,7 +172,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796292346738,
+  "updatedAt": 1796292946806,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://potentially-messages-aqua-dependent.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -416,7 +416,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-03",
-      "messages": 18,
+      "messages": 19,
       "voice": 545,
       "joins": 1,
       "members": 15
@@ -509,16 +509,16 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 26,
     "giveaways": 10,
-    "totalXp": 9625444
+    "totalXp": 9625447
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 5761194,
-      "level": 2592,
-      "progress": 0.7528888888888889,
-      "toNext": 556,
+      "xp": 6761194,
+      "level": 3037,
+      "progress": 0.19733333333333333,
+      "toNext": 1806,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -531,18 +531,6 @@ window.CAPY_DATA = {
       "level": 1303,
       "progress": 0.20577777777777778,
       "toNext": 1787,
-      "levelRole": {
-        "name": "Lvl 100 | מלך הקפיברות",
-        "color": "#119cff"
-      }
-    },
-    {
-      "name": "VIP | ƳARIƝØS🔥",
-      "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
-      "xp": 1000586,
-      "level": 476,
-      "progress": 0.9271111111111111,
-      "toNext": 164,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -567,6 +555,15 @@ window.CAPY_DATA = {
       "level": 1,
       "progress": 0.298,
       "toNext": 351,
+      "levelRole": null
+    },
+    {
+      "name": "VIP | ƳARIƝØS🔥",
+      "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
+      "xp": 586,
+      "level": 1,
+      "progress": 0.172,
+      "toNext": 414,
       "levelRole": null
     },
     {
@@ -603,6 +600,15 @@ window.CAPY_DATA = {
       "level": 0,
       "progress": 0.024,
       "toNext": 488,
+      "levelRole": null
+    },
+    {
+      "name": "SV | juice",
+      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
+      "xp": 3,
+      "level": 0,
+      "progress": 0.006,
+      "toNext": 497,
       "levelRole": null
     }
   ],
