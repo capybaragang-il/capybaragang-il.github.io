@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796307545385,
+  "updatedAt": 1796308097495,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://mom-transmission-glow-streets.trycloudflare.com",
+  "apiUrl": "https://locations-fifty-interval-estimates.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
