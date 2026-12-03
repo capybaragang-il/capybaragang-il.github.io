@@ -29,8 +29,8 @@ window.CAPY_DATA = {
         "name": "SV | juice",
         "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
         "wins": 20,
-        "played": 43,
-        "rate": 0.46511627906976744,
+        "played": 44,
+        "rate": 0.45454545454545453,
         "fav": "עץ או פלי"
       },
       {
@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796330409291,
+  "updatedAt": 1796330597441,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://protective-weekend-subcommittee-rating.trycloudflare.com",
+  "apiUrl": "https://submitting-qui-cowboy-spirituality.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -474,7 +474,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-03",
-      "messages": 22,
+      "messages": 23,
       "voice": 573,
       "joins": 1,
       "members": 15
@@ -567,16 +567,28 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 13364357
+    "totalXp": 13864370
   },
   "leaderboard": [
     {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "xp": 8000003,
+      "xp": 8000006,
       "level": 3587,
-      "progress": 0.7791111111111111,
-      "toNext": 497,
+      "progress": 0.7804444444444445,
+      "toNext": 494,
+      "levelRole": {
+        "name": "Lvl 100 | מלך הקפיברות",
+        "color": "#119cff"
+      }
+    },
+    {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "xp": 3000014,
+      "level": 1365,
+      "progress": 0.5617777777777778,
+      "toNext": 986,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -589,18 +601,6 @@ window.CAPY_DATA = {
       "level": 1303,
       "progress": 0.25022222222222223,
       "toNext": 1687,
-      "levelRole": {
-        "name": "Lvl 100 | מלך הקפיברות",
-        "color": "#119cff"
-      }
-    },
-    {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 2500004,
-      "level": 1143,
-      "progress": 0.33511111111111114,
-      "toNext": 1496,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
