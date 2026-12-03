@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796326087240,
+  "updatedAt": 1796326642874,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://resolutions-steering-sufficiently-affected.trycloudflare.com",
+  "apiUrl": "https://com-capability-wrapped-equity.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -567,16 +567,16 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 11125897
+    "totalXp": 6995125
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 8261544,
-      "level": 3704,
-      "progress": 0.019555555555555555,
-      "toNext": 2206,
+      "xp": 4130772,
+      "level": 1868,
+      "progress": 0.12088888888888889,
+      "toNext": 1978,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
