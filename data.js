@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796309592310,
+  "updatedAt": 1796310346994,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://locations-fifty-interval-estimates.trycloudflare.com",
+  "apiUrl": "https://dozen-somewhere-aurora-means.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
