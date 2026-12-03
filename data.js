@@ -172,7 +172,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796294747152,
+  "updatedAt": 1796295347547,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://potentially-messages-aqua-dependent.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -192,6 +192,14 @@ window.CAPY_DATA = {
       "day": 13,
       "month": 6,
       "daysLeft": 192
+    },
+    {
+      "name": "STM | Dor The Boss",
+      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+      "text": "23 ביוני",
+      "day": 23,
+      "month": 6,
+      "daysLeft": 202
     },
     {
       "name": "OW | teom",
