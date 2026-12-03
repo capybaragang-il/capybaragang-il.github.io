@@ -176,7 +176,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796328519906,
+  "updatedAt": 1796328805743,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://industries-visited-rocks-marilyn.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -567,16 +567,16 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 6995124
+    "totalXp": 6995122
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 4130771,
+      "xp": 4130769,
       "level": 1868,
-      "progress": 0.12044444444444445,
-      "toNext": 1979,
+      "progress": 0.11955555555555555,
+      "toNext": 1981,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
