@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796325785215,
+  "updatedAt": 1796326079498,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://rss-sustainability-arise-societies.trycloudflare.com",
+  "apiUrl": "https://resolutions-steering-sufficiently-affected.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
