@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796312468788,
+  "updatedAt": 1796312699525,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://raising-homes-influence-task.trycloudflare.com",
+  "apiUrl": "https://nickel-cycle-critical-benefit.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -437,7 +437,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-03",
       "messages": 19,
-      "voice": 545,
+      "voice": 573,
       "joins": 1,
       "members": 15
     }
