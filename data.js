@@ -29,16 +29,16 @@ window.CAPY_DATA = {
         "name": "SV | juice",
         "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
         "wins": 17,
-        "played": 34,
-        "rate": 0.5,
+        "played": 35,
+        "rate": 0.4857142857142857,
         "fav": "עץ או פלי"
       },
       {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-        "wins": 3,
-        "played": 4,
-        "rate": 0.75,
+        "wins": 5,
+        "played": 6,
+        "rate": 0.8333333333333334,
         "fav": "עץ או פלי"
       },
       {
@@ -62,7 +62,11 @@ window.CAPY_DATA = {
       {
         "type": "ttt",
         "name": "איקס עיגול",
-        "champion": null
+        "champion": {
+          "name": "OW | teom",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "wins": 1
+        }
       },
       {
         "type": "rps",
@@ -172,7 +176,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796297148001,
+  "updatedAt": 1796297746865,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://potentially-messages-aqua-dependent.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -517,16 +521,16 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 26,
     "giveaways": 10,
-    "totalXp": 9625447
+    "totalXp": 10125447
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 6761194,
-      "level": 3037,
-      "progress": 0.19733333333333333,
-      "toNext": 1806,
+      "xp": 7261194,
+      "level": 3259,
+      "progress": 0.41955555555555557,
+      "toNext": 1306,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
