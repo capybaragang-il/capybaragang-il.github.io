@@ -176,7 +176,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796327777027,
+  "updatedAt": 1796327785220,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://stroke-scientific-rhode-favor.trycloudflare.com",
   "clientId": "1563896983662366722",
