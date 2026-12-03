@@ -28,17 +28,17 @@ window.CAPY_DATA = {
       {
         "name": "SV | juice",
         "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-        "wins": 17,
-        "played": 35,
-        "rate": 0.4857142857142857,
+        "wins": 18,
+        "played": 36,
+        "rate": 0.5,
         "fav": "עץ או פלי"
       },
       {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
         "wins": 5,
-        "played": 6,
-        "rate": 0.8333333333333334,
+        "played": 7,
+        "rate": 0.7142857142857143,
         "fav": "עץ או פלי"
       },
       {
@@ -74,7 +74,7 @@ window.CAPY_DATA = {
         "champion": {
           "name": "SV | juice",
           "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-          "wins": 1
+          "wins": 2
         }
       },
       {
@@ -176,7 +176,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796298947048,
+  "updatedAt": 1796299547212,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://potentially-messages-aqua-dependent.trycloudflare.com",
   "clientId": "1563896983662366722",
