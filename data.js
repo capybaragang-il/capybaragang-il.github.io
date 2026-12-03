@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796313838030,
+  "updatedAt": 1796313919171,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://computers-birthday-symptoms-democrat.trycloudflare.com",
+  "apiUrl": "https://gage-rescue-rubber-cutting.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -527,9 +527,9 @@ window.CAPY_DATA = {
     "staffCount": 8
   },
   "stats": {
-    "drops": 27,
+    "drops": 28,
     "giveaways": 10,
-    "totalXp": 11125797
+    "totalXp": 11125897
   },
   "leaderboard": [
     {
@@ -547,10 +547,10 @@ window.CAPY_DATA = {
     {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
-      "xp": 2859713,
+      "xp": 2859813,
       "level": 1303,
-      "progress": 0.20577777777777778,
-      "toNext": 1787,
+      "progress": 0.25022222222222223,
+      "toNext": 1687,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -738,6 +738,15 @@ window.CAPY_DATA = {
     {
       "kind": "drop",
       "title": "מירוץ קפיברות",
+      "prize": "100 XP",
+      "names": [
+        "OW | Amitos836"
+      ],
+      "at": 1796313862024
+    },
+    {
+      "kind": "drop",
+      "title": "מירוץ קפיברות",
       "prize": "300 XP",
       "names": [
         "OW | teom"
@@ -798,15 +807,6 @@ window.CAPY_DATA = {
         "OW | teom"
       ],
       "at": 1796206045969
-    },
-    {
-      "kind": "drop",
-      "title": "שאלה ותשובות",
-      "prize": "1,000 XP",
-      "names": [
-        "CA | Gevos"
-      ],
-      "at": 1796206041993
     }
   ]
 };
