@@ -176,9 +176,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796329425333,
+  "updatedAt": 1796330226095,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://fighter-port-roughly-webpage.trycloudflare.com",
+  "apiUrl": "https://fallen-coal-politics-medium.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -567,7 +567,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 12864359
+    "totalXp": 12864354
   },
   "leaderboard": [
     {
@@ -663,10 +663,10 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 6,
+      "xp": 1,
       "level": 0,
-      "progress": 0.012,
-      "toNext": 494,
+      "progress": 0.002,
+      "toNext": 499,
       "levelRole": null
     }
   ],
