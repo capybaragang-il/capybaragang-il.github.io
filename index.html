@@ -1965,7 +1965,7 @@ function renderSite() {
     },
     async user(body) {
       const out = el('div');
-      body.append(el('h4', { text: '👤 ניהול משתמש • טיימאאוט, קיק, באן, XP, רולים והיסטוריה' }),
+      body.append(el('h4', { text: '👤 ניהול משתמש • טיימאאוט, קיק, באן, רולים והיסטוריה' }),
         userPicker((u) => showAdminUser(out, u.id), 'שם, שם משתמש או ID (גם של מי שכבר לא בשרת)'), out);
     },
     async events(body) {
@@ -2315,23 +2315,6 @@ function renderSite() {
     }
     if (h.banned) acts.append(button('♻️ הסרת באן', 'green', () => mod('unban', `להסיר את הבאן של ${u.name}?`)));
     container.append(el('h4', { style: 'margin-top:18px', text: '👮 פעולות' }), reason, acts, msg);
-
-    // ⭐ XP
-    if (h.inServer) {
-      const amount = el('input', { class: 'in', type: 'number', min: '1', max: '1000000', placeholder: 'כמות', style: 'max-width:140px' });
-      const xpReason = el('input', { class: 'in', placeholder: 'סיבה (חובה)', maxlength: '400' });
-      const xpMsg = el('div', { class: 'msg' });
-      const xp = async (sign) => {
-        const n = Math.abs(Math.round(+amount.value));
-        if (!n) { setMsg(xpMsg, 'צריך כמות.', false); return; }
-        if (!confirm(`${sign > 0 ? 'להוסיף' : 'להוריד'} ${fmt(n)} XP ${sign > 0 ? 'ל' : 'מ'}${u.name}?`)) return;
-        const res = await asend('/xp', { userId: u.id, amount: sign * n, reason: xpReason.value });
-        setMsg(xpMsg, res?.message || 'השירות לא זמין.', res?.ok);
-        if (res?.ok) reload();
-      };
-      container.append(el('h4', { style: 'margin-top:18px', text: '⭐ XP' }), el('div', { class: 'acts', style: 'flex-wrap:wrap' }, amount, xpReason,
-        button('➕ הוספה', 'green', () => xp(1)), button('➖ הורדה', 'red', () => xp(-1))), xpMsg);
-    }
 
     // 🎭 רולים
     if (roles?.ok) {
