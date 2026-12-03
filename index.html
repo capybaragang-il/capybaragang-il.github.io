@@ -456,6 +456,7 @@
   .cal-d .n { font-size: 14px; font-weight: 700; }
   .cal-d .e { font-size: 12px; line-height: 1; min-height: 12px; }
   .cal-d.has { border-color: var(--orange); }
+  .cal-d.bday:not(.has) { border-color: #ff8fb8; }
   .cal-d.today { background: var(--orange); color: #241406; }
   .cal-d.sel { outline: 2px solid var(--text); outline-offset: 1px; }
   .ev-draft { opacity: .8; border-inline-start: 3px dashed var(--orange); padding-inline-start: 10px; }
@@ -3486,6 +3487,9 @@ function renderSite() {
     $('cal-title').textContent = `${MONTHS[m]} ${y}`;
     const byDay = {};
     for (const e of allEvents()) (byDay[e.date] ||= []).push(e);
+    // 🎂 ימי הולדת – חוזרים כל שנה באותו יום
+    const bdays = {};
+    for (const b of data?.calendarBirthdays || []) if (b.month === m + 1) (bdays[b.day] ||= []).push(b);
     const grid = $('cal');
     grid.replaceChildren(...HE_DAYS.map((d) => el('div', { class: 'cal-wd', text: d })));
     const first = new Date(y, m, 1).getDay();
@@ -3495,8 +3499,10 @@ function renderSite() {
     for (let d = 1; d <= days; d++) {
       const key = keyOf(y, m, d);
       const evs = byDay[key] || [];
-      const cell = el('button', { type: 'button', class: `cal-d${key === today ? ' today' : ''}${evs.length ? ' has' : ''}${key === calDay ? ' sel' : ''}`, 'aria-label': `${d} ${MONTHS[m]}${evs.length ? ` • ${evs.length} אירועים` : ''}` },
-        el('span', { class: 'n', text: String(d) }), el('span', { class: 'e', text: evs.slice(0, 3).map((e) => e.emoji).join('') }));
+      const bd = bdays[d] || [];
+      const marks = [...(bd.length ? ['🎂'] : []), ...evs.map((e) => e.emoji)].slice(0, 3).join('');
+      const cell = el('button', { type: 'button', class: `cal-d${key === today ? ' today' : ''}${evs.length ? ' has' : ''}${bd.length ? ' bday' : ''}${key === calDay ? ' sel' : ''}`, 'aria-label': `${d} ${MONTHS[m]}${evs.length ? ` • ${evs.length} אירועים` : ''}${bd.length ? ` • יום הולדת ל${bd.map((b) => b.name).join(', ')}` : ''}`, title: bd.length ? `🎂 ${bd.map((b) => b.name).join(', ')}` : null },
+        el('span', { class: 'n', text: String(d) }), el('span', { class: 'e', text: marks }));
       cell.addEventListener('click', () => { calDay = key; renderCalendar(); });
       grid.append(cell);
     }
@@ -3507,8 +3513,11 @@ function renderSite() {
     const refresh = () => { loadAdminEvents(); };
     if (calDay) {
       const evs = byDay[calDay] || [];
+      const [, cm, cd] = calDay.split('-').map(Number);
+      const bd = (data?.calendarBirthdays || []).filter((b) => b.month === cm && b.day === cd);
       dayBox.append(el('h4', { text: `📅 ${calDay.split('-').reverse().join('/')}` }));
-      if (!evs.length) dayBox.append(el('div', { class: 'empty', text: 'אין אירועים ביום הזה.' }));
+      for (const b of bd) dayBox.append(bdayRow(b));
+      if (!evs.length && !bd.length) dayBox.append(el('div', { class: 'empty', text: 'אין אירועים ביום הזה.' }));
       for (const e of evs) dayBox.append(eventRow(e, isAdmin ? refresh : null));
       if (isAdmin) dayBox.append(el('details', { class: 'ev-add' }, el('summary', { text: '➕ להוסיף אירוע ביום הזה (הנהלה)' }), eventForm(calDay, refresh)));
     } else if (isAdmin) {
@@ -3517,9 +3526,25 @@ function renderSite() {
     // הקרובים
     const up = $('events-upcoming');
     up.replaceChildren();
-    const next = allEvents().filter((e) => e.date >= today).slice(0, 6);
+    // אירועים + ימי הולדת של 14 הימים הקרובים, לפי הסדר
+    const soon = [];
+    const base = new Date(`${today}T12:00:00`);
+    for (let i = 0; i < 14; i++) {
+      const dt = new Date(base.getTime() + i * 86_400_000);
+      for (const b of data?.calendarBirthdays || []) if (b.month === dt.getMonth() + 1 && b.day === dt.getDate()) soon.push({ date: keyOf(dt.getFullYear(), dt.getMonth(), dt.getDate()), b });
+    }
+    const next = [...allEvents().filter((e) => e.date >= today).map((e) => ({ date: e.date, e })), ...soon]
+      .sort((a, b) => a.date.localeCompare(b.date)).slice(0, 8);
     if (!next.length) up.append(el('div', { class: 'empty', text: 'אין אירועים קרובים כרגע.' }));
-    for (const e of next) up.append(eventRow(e));
+    for (const x of next) up.append(x.e ? eventRow(x.e) : bdayRow(x.b, x.date === today));
+  }
+  // 🎂 שורת יום הולדת בלוח
+  function bdayRow(b, isToday = false) {
+    return el('div', { class: 'srow', style: 'align-items:center' },
+      el('div', { class: 'ev-date' }, el('b', { text: String(b.day) }), el('span', { text: MONTHS[b.month - 1] })),
+      img(b.avatar),
+      el('div', { class: 'grow' }, el('div', { class: 't1', text: `🎂 יום הולדת ל${b.name}` }),
+        el('div', { class: 't2', text: isToday ? '🎉 היום! לכו לאחל מזל טוב בשרת' : 'ביום הזה כל השרת מאחל מזל טוב' })));
   }
   // שורת אירוע. onChange = יש כפתורי ניהול (פרסום / ביטול / מחיקה) – רק להנהלה
   function eventRow(e, onChange) {
