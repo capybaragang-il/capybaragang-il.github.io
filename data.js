@@ -176,7 +176,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796329139456,
+  "updatedAt": 1796329425333,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://fighter-port-roughly-webpage.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -474,7 +474,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-03",
-      "messages": 19,
+      "messages": 21,
       "voice": 573,
       "joins": 1,
       "members": 15
@@ -567,9 +567,21 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 2864353
+    "totalXp": 12864359
   },
   "leaderboard": [
+    {
+      "name": "SV | juice",
+      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
+      "xp": 10000003,
+      "level": 4476,
+      "progress": 0.668,
+      "toNext": 747,
+      "levelRole": {
+        "name": "Lvl 100 | מלך הקפיברות",
+        "color": "#119cff"
+      }
+    },
     {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
@@ -649,12 +661,12 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "SV | juice",
-      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "xp": 3,
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "xp": 6,
       "level": 0,
-      "progress": 0.006,
-      "toNext": 497,
+      "progress": 0.012,
+      "toNext": 494,
       "levelRole": null
     }
   ],
