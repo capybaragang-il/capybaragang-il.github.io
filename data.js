@@ -29,8 +29,16 @@ window.CAPY_DATA = {
         "name": "SV | juice",
         "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
         "wins": 11,
-        "played": 20,
-        "rate": 0.55,
+        "played": 22,
+        "rate": 0.5,
+        "fav": "עץ או פלי"
+      },
+      {
+        "name": "OW | Amitos836",
+        "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
+        "wins": 2,
+        "played": 2,
+        "rate": 1,
         "fav": "עץ או פלי"
       }
     ],
@@ -144,7 +152,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796291144977,
+  "updatedAt": 1796291744881,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://potentially-messages-aqua-dependent.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -479,18 +487,18 @@ window.CAPY_DATA = {
     "staffCount": 8
   },
   "stats": {
-    "drops": 25,
+    "drops": 26,
     "giveaways": 10,
-    "totalXp": 1246370
+    "totalXp": 3746370
   },
   "leaderboard": [
     {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
-      "xp": 1005713,
-      "level": 479,
-      "progress": 0.20577777777777778,
-      "toNext": 1787,
+      "xp": 3005713,
+      "level": 1368,
+      "progress": 0.09466666666666666,
+      "toNext": 2037,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -499,25 +507,13 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 206194,
-      "level": 123,
-      "progress": 0.864,
-      "toNext": 306,
+      "xp": 731194,
+      "level": 357,
+      "progress": 0.19733333333333333,
+      "toNext": 1806,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
-      }
-    },
-    {
-      "name": "SV | juice",
-      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "xp": 25000,
-      "level": 27,
-      "progress": 0,
-      "toNext": 1250,
-      "levelRole": {
-        "name": "Lvl 20 | איש הקפיברות",
-        "color": "#fa070b"
       }
     },
     {
@@ -695,6 +691,15 @@ window.CAPY_DATA = {
   "winners": [
     {
       "kind": "drop",
+      "title": "לחיצה ראשונה",
+      "prize": "1,000,000 XP",
+      "names": [
+        "OW | Amitos836"
+      ],
+      "at": 1796291736759
+    },
+    {
+      "kind": "drop",
       "title": "הגרלה מהירה",
       "prize": "200 XP",
       "names": [
@@ -756,15 +761,6 @@ window.CAPY_DATA = {
         "OW | Amitos836"
       ],
       "at": 1796205984856
-    },
-    {
-      "kind": "drop",
-      "title": "הכפתור הנכון",
-      "prize": "500 XP",
-      "names": [
-        "OW | teom"
-      ],
-      "at": 1796205803552
     }
   ]
 };
