@@ -176,7 +176,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796377914859,
+  "updatedAt": 1796378515155,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://securities-says-notify-par.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -567,7 +567,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 103504549
+    "totalXp": 103504509
   },
   "leaderboard": [
     {
@@ -609,10 +609,10 @@ window.CAPY_DATA = {
     {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "xp": 649,
+      "xp": 609,
       "level": 1,
-      "progress": 0.298,
-      "toNext": 351,
+      "progress": 0.218,
+      "toNext": 391,
       "levelRole": null
     },
     {
