@@ -50,6 +50,14 @@ window.CAPY_DATA = {
         "fav": "עץ או פלי"
       },
       {
+        "name": "STM | Dor The Boss",
+        "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+        "wins": 2,
+        "played": 3,
+        "rate": 0.6666666666666666,
+        "fav": "איקס עיגול"
+      },
+      {
         "name": "VIP | ƳARIƝØS🔥",
         "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
         "wins": 1,
@@ -176,7 +184,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796378515155,
+  "updatedAt": 1796379114765,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://securities-says-notify-par.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -474,7 +482,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-04",
-      "messages": 13,
+      "messages": 16,
       "voice": 0,
       "joins": 0,
       "members": 15
@@ -567,7 +575,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 103504509
+    "totalXp": 103508927
   },
   "leaderboard": [
     {
@@ -595,6 +603,18 @@ window.CAPY_DATA = {
       }
     },
     {
+      "name": "STM | Dor The Boss",
+      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+      "xp": 5027,
+      "level": 8,
+      "progress": 0.36933333333333335,
+      "toNext": 473,
+      "levelRole": {
+        "name": "Lvl 5 |  קפיברה מטימו",
+        "color": "#e56b14"
+      }
+    },
+    {
       "name": "CA | Gevos",
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
       "xp": 3000,
@@ -605,15 +625,6 @@ window.CAPY_DATA = {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
       }
-    },
-    {
-      "name": "STM | Dor The Boss",
-      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "xp": 609,
-      "level": 1,
-      "progress": 0.218,
-      "toNext": 391,
-      "levelRole": null
     },
     {
       "name": "VIP | ƳARIƝØS🔥",
