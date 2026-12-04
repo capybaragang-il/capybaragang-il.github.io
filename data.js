@@ -34,6 +34,14 @@ window.CAPY_DATA = {
         "fav": "עץ או פלי"
       },
       {
+        "name": "STM | Dor The Boss",
+        "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+        "wins": 11,
+        "played": 18,
+        "rate": 0.6111111111111112,
+        "fav": "איקס עיגול"
+      },
+      {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
         "wins": 9,
@@ -50,14 +58,6 @@ window.CAPY_DATA = {
         "fav": "עץ או פלי"
       },
       {
-        "name": "STM | Dor The Boss",
-        "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-        "wins": 2,
-        "played": 3,
-        "rate": 0.6666666666666666,
-        "fav": "איקס עיגול"
-      },
-      {
         "name": "VIP | ƳARIƝØS🔥",
         "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
         "wins": 1,
@@ -71,9 +71,9 @@ window.CAPY_DATA = {
         "type": "ttt",
         "name": "איקס עיגול",
         "champion": {
-          "name": "SV | juice",
-          "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-          "wins": 2
+          "name": "STM | Dor The Boss",
+          "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+          "wins": 10
         }
       },
       {
@@ -184,7 +184,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796381514254,
+  "updatedAt": 1796382115070,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://securities-says-notify-par.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -483,7 +483,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-04",
       "messages": 32,
-      "voice": 649,
+      "voice": 1300,
       "joins": 0,
       "members": 15
     }
@@ -575,7 +575,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 103504068
+    "totalXp": 103504380
   },
   "leaderboard": [
     {
@@ -624,6 +624,15 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "xp": 296,
+      "level": 0,
+      "progress": 0.592,
+      "toNext": 204,
+      "levelRole": null
+    },
+    {
       "name": "STM | Nil",
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/eeea4d94c5cb06988bcfaca263cffa86.png?size=128",
       "xp": 248,
@@ -635,10 +644,10 @@ window.CAPY_DATA = {
     {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "xp": 129,
+      "xp": 172,
       "level": 0,
-      "progress": 0.258,
-      "toNext": 371,
+      "progress": 0.344,
+      "toNext": 328,
       "levelRole": null
     },
     {
@@ -648,15 +657,6 @@ window.CAPY_DATA = {
       "level": 0,
       "progress": 0.084,
       "toNext": 458,
-      "levelRole": null
-    },
-    {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 27,
-      "level": 0,
-      "progress": 0.054,
-      "toNext": 473,
       "levelRole": null
     },
     {
