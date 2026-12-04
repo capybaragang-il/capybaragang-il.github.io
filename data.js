@@ -184,7 +184,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796379114765,
+  "updatedAt": 1796379714211,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://securities-says-notify-par.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -482,7 +482,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-04",
-      "messages": 16,
+      "messages": 26,
       "voice": 0,
       "joins": 0,
       "members": 15
@@ -575,7 +575,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 103508927
+    "totalXp": 103504002
   },
   "leaderboard": [
     {
@@ -600,18 +600,6 @@ window.CAPY_DATA = {
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
-      }
-    },
-    {
-      "name": "STM | Dor The Boss",
-      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "xp": 5027,
-      "level": 8,
-      "progress": 0.36933333333333335,
-      "toNext": 473,
-      "levelRole": {
-        "name": "Lvl 5 |  קפיברה מטימו",
-        "color": "#e56b14"
       }
     },
     {
@@ -645,6 +633,15 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "STM | Dor The Boss",
+      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+      "xp": 96,
+      "level": 0,
+      "progress": 0.192,
+      "toNext": 404,
+      "levelRole": null
+    },
+    {
       "name": "tdiwayne",
       "avatar": "https://cdn.discordapp.com/avatars/1168896519114592307/7fbe33d3c9be3f5a54c4c61ad9a5b702.png?size=128",
       "xp": 42,
@@ -674,10 +671,10 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 3,
+      "xp": 6,
       "level": 0,
-      "progress": 0.006,
-      "toNext": 497,
+      "progress": 0.012,
+      "toNext": 494,
       "levelRole": null
     }
   ],
