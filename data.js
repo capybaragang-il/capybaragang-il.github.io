@@ -36,9 +36,9 @@ window.CAPY_DATA = {
       {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-        "wins": 7,
-        "played": 11,
-        "rate": 0.6363636363636364,
+        "wins": 9,
+        "played": 13,
+        "rate": 0.6923076923076923,
         "fav": "עץ או פלי"
       },
       {
@@ -176,7 +176,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796376715249,
+  "updatedAt": 1796377314936,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://securities-says-notify-par.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -567,9 +567,21 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 3504546
+    "totalXp": 103504546
   },
   "leaderboard": [
+    {
+      "name": "VIP | Bar YT",
+      "avatar": "https://cdn.discordapp.com/avatars/1514614305008652329/141b63defe6cb1d57b02661d27b138c5.png?size=128",
+      "xp": 100000000,
+      "level": 44476,
+      "progress": 0.6666666666666666,
+      "toNext": 750,
+      "levelRole": {
+        "name": "Lvl 100 | מלך הקפיברות",
+        "color": "#119cff"
+      }
+    },
     {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
