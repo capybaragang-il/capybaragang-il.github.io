@@ -176,7 +176,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796377314936,
+  "updatedAt": 1796377914859,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://securities-says-notify-par.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -474,7 +474,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-04",
-      "messages": 12,
+      "messages": 13,
       "voice": 0,
       "joins": 0,
       "members": 15
@@ -567,7 +567,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 103504546
+    "totalXp": 103504549
   },
   "leaderboard": [
     {
@@ -658,6 +658,15 @@ window.CAPY_DATA = {
       "level": 0,
       "progress": 0.024,
       "toNext": 488,
+      "levelRole": null
+    },
+    {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "xp": 3,
+      "level": 0,
+      "progress": 0.006,
+      "toNext": 497,
       "levelRole": null
     }
   ],
