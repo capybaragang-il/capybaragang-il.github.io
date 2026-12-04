@@ -184,7 +184,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796380915029,
+  "updatedAt": 1796381514254,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://securities-says-notify-par.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -483,7 +483,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-04",
       "messages": 32,
-      "voice": 397,
+      "voice": 649,
       "joins": 0,
       "members": 15
     }
@@ -575,7 +575,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 103504044
+    "totalXp": 103504068
   },
   "leaderboard": [
     {
@@ -626,19 +626,19 @@ window.CAPY_DATA = {
     {
       "name": "STM | Nil",
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/eeea4d94c5cb06988bcfaca263cffa86.png?size=128",
-      "xp": 242,
+      "xp": 248,
       "level": 0,
-      "progress": 0.484,
-      "toNext": 258,
+      "progress": 0.496,
+      "toNext": 252,
       "levelRole": null
     },
     {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "xp": 123,
+      "xp": 129,
       "level": 0,
-      "progress": 0.246,
-      "toNext": 377,
+      "progress": 0.258,
+      "toNext": 371,
       "levelRole": null
     },
     {
@@ -653,10 +653,10 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 15,
+      "xp": 27,
       "level": 0,
-      "progress": 0.03,
-      "toNext": 485,
+      "progress": 0.054,
+      "toNext": 473,
       "levelRole": null
     },
     {
