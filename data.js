@@ -184,7 +184,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796379714211,
+  "updatedAt": 1796380315064,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://securities-says-notify-par.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -482,7 +482,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-04",
-      "messages": 26,
+      "messages": 28,
       "voice": 0,
       "joins": 0,
       "members": 15
@@ -575,7 +575,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 103504002
+    "totalXp": 103504008
   },
   "leaderboard": [
     {
@@ -651,6 +651,15 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "xp": 12,
+      "level": 0,
+      "progress": 0.024,
+      "toNext": 488,
+      "levelRole": null
+    },
+    {
       "name": "MR | Noam_E",
       "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
       "xp": 12,
@@ -666,15 +675,6 @@ window.CAPY_DATA = {
       "level": 0,
       "progress": 0.024,
       "toNext": 488,
-      "levelRole": null
-    },
-    {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 6,
-      "level": 0,
-      "progress": 0.012,
-      "toNext": 494,
       "levelRole": null
     }
   ],
