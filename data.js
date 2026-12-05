@@ -184,9 +184,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796451772949,
+  "updatedAt": 1796451918575,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://fitness-vote-montana-implementation.trycloudflare.com",
+  "apiUrl": "https://flying-gathered-poll-some.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
