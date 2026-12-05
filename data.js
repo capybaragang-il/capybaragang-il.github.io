@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796504968093,
+  "updatedAt": 1796505568098,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://mine-dangerous-ventures-armstrong.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -583,34 +583,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 29,
     "giveaways": 10,
-    "totalXp": 159810023
+    "totalXp": 50255783
   },
   "leaderboard": [
-    {
-      "name": "VIP | Bar YT",
-      "avatar": "https://cdn.discordapp.com/avatars/1514614305008652329/141b63defe6cb1d57b02661d27b138c5.png?size=128",
-      "level": 44278,
-      "progress": 0.5511111111111111,
-      "levelRole": {
-        "name": "Lvl 100 | מלך הקפיברות",
-        "color": "#119cff"
-      }
-    },
     {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 22366,
       "progress": 0.0008888888888888889,
-      "levelRole": {
-        "name": "Lvl 100 | מלך הקפיברות",
-        "color": "#119cff"
-      }
-    },
-    {
-      "name": "Yali",
-      "avatar": "https://cdn.discordapp.com/avatars/1577987039285219449/5ab67838ad86f4ac1e252430a8d9f17b.png?size=128",
-      "level": 4476,
-      "progress": 0.6666666666666666,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -666,6 +646,20 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
       "level": 0,
       "progress": 0.024,
+      "levelRole": null
+    },
+    {
+      "name": "Co | 𝑅𝑜𝑒𝑒𝑚𝑎𝑛 龍",
+      "avatar": "https://cdn.discordapp.com/avatars/1171358160737542144/12c00731de3c5b276e52e3e5521e55ac.png?size=128",
+      "level": 0,
+      "progress": 0.024,
+      "levelRole": null
+    },
+    {
+      "name": "OW | Amitos836",
+      "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
+      "level": 0,
+      "progress": 0.006,
       "levelRole": null
     }
   ],
