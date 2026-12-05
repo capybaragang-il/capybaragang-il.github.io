@@ -903,7 +903,7 @@
     <div class="head reveal">
       <div class="kicker">האזור האישי</div>
       <h2>הקפיברה שלך 🦫</h2>
-      <p>מתחברים עם דיסקורד ורואים את ה־XP והרמה, שומרים יום הולדת ושולחים הצעות לשרת.</p>
+      <p>מתחברים עם דיסקורד ורואים כמה זמן אתם בשרת, שומרים יום הולדת ושולחים הצעות לשרת.</p>
     </div>
     <div class="offline" id="offline">⚠️ החלק האישי לא זמין כרגע. נסו שוב בעוד כמה דקות.</div>
     <div id="me-gate" class="panel gate reveal">
@@ -1426,8 +1426,8 @@ function renderSite() {
         el('div', { class: 'meta' },
           el('span', { class: 'lvl', text: `רמה ${user.level}` }),
           user.levelRole ? el('span', { style: `color:${user.levelRole.color || 'inherit'}`, text: user.levelRole.name.replace(/^Lvl \d+\s*\|\s*/, '') }) : null),
-        el('div', { class: 'bar', title: `עוד ${fmt(user.toNext)} XP לרמה הבאה` }, fill)),
-      el('div', { class: 'xp' }, el('b', { text: fmt(user.xp) }), el('span', { text: 'XP' }))));
+        el('div', { class: 'bar' }, fill)),
+      el('div', { class: 'xp' }, el('b', { text: String(user.level) }), el('span', { text: 'רמה' }))));
     requestAnimationFrame(() => setTimeout(() => { fill.style.width = `${Math.round(user.progress * 100)}%`; }, 300 + i * 80));
   });
 
