@@ -2587,8 +2587,10 @@ function renderSite() {
     const liveEnergy = pet.sleeping ? Math.min(100, Math.floor(pet.energy + passed / SLEEP_MS_PER_PCT)) : pet.energy;
     const sleepSec = Math.max(0, Math.ceil((100 - pet.energy) * SLEEP_MS_PER_PCT / 1000 - passed / 1000));
     const sleepClock = `${Math.floor(sleepSec / 60)}:${String(sleepSec % 60).padStart(2, '0')}`;
+    // הגיעה ל־100%? היא מתעוררת לבד: טוענים מהשרת (פעם אחת) כדי לראות אותה ערה
+    if (pet.sleeping && sleepSec <= 0 && !pet.wakeReload) { pet.wakeReload = true; setTimeout(loadPet, 1500); }
     $('pet-mood').textContent = pet.working ? `בעבודה 💼 עוד ${mmss(Math.max(0, pet.workLeft - passed))}`
-      : pet.sleeping ? (liveEnergy >= 100 ? 'ישנה ומלאת אנרגיה! אפשר להעיר אותה ☀️' : `ישנה בשקט... 💤 אנרגיה מלאה בעוד ${sleepClock}`)
+      : pet.sleeping ? (liveEnergy >= 100 ? 'מתעוררת רעננה... ☀️' : `ישנה בשקט... 💤 אנרגיה מלאה בעוד ${sleepClock}`)
       : pet.mood.text;
     const stats = $('pet-stats');
     stats.replaceChildren(...STATS.map(([key, label]) => {
