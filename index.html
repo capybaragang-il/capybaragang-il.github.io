@@ -637,6 +637,31 @@
   .hut .who { position: absolute; bottom: 2px; left: 6px; font-size: 22px; line-height: 1; }
   .hut .sign { background: rgba(0, 0, 0, .45); color: #fff; border-radius: 8px; padding: 3px 8px; font-size: 12.5px; max-width: 128px; text-align: center; line-height: 1.3; }
   .hut .sign b { display: block; font-size: 13.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  /* 🕎 מצב חג */
+  .holiday-bar { position: relative; z-index: 60; text-align: center; padding: 8px 14px; font-weight: 700; font-size: 15px; color: #fff; background: linear-gradient(90deg, #1d4ed8, #3b82f6, #1d4ed8); }
+  .holiday-purim .holiday-bar { background: linear-gradient(90deg, #db2777, #9333ea, #f59e0b); }
+  .holiday-pesach .holiday-bar, .holiday-tubishvat .holiday-bar, .holiday-shavuot .holiday-bar, .holiday-sukkot .holiday-bar { background: linear-gradient(90deg, #15803d, #22c55e, #15803d); }
+  .holiday-rosh .holiday-bar, .holiday-lagbaomer .holiday-bar { background: linear-gradient(90deg, #c2410c, #f59e0b, #c2410c); }
+  .holiday-fall { position: fixed; inset: 0; pointer-events: none; z-index: 1; overflow: hidden; }
+  .holiday-fall span { position: absolute; top: -40px; opacity: .55; animation: holFall linear infinite; }
+  @keyframes holFall { to { transform: translateY(110vh) rotate(360deg); } }
+  .house .h-holiday { bottom: 10%; left: 46%; font-size: 48px; z-index: 2; animation: breathe-it 3s ease-in-out infinite; }
+  /* 🏯 קומה שנייה (שלב 6) */
+  .house-2f { border-radius: 18px; overflow: hidden; box-shadow: 0 0 0 4px #e8b93a, 0 0 26px rgba(232, 185, 58, .5); }
+  .house-2f .house { border-radius: 0; box-shadow: none; }
+  .h-upper { position: relative; height: 150px; direction: ltr; background: repeating-linear-gradient(90deg, #e9dcc4 0 28px, #dccdb0 28px 30px); border-bottom: 12px solid #7a5030; }
+  .h-upper .u-floor { position: absolute; left: 0; right: 0; bottom: 0; height: 28%; background: repeating-linear-gradient(90deg, #9a6a40 0 58px, #8a5c36 58px 60px); }
+  .h-upper .u-it { position: absolute; line-height: 1; filter: drop-shadow(0 4px 4px rgba(0, 0, 0, .35)); }
+  .h-upper .u-room { bottom: 12%; left: 40%; font-size: 64px; }
+  .h-upper .u-deco { top: 6%; left: 18%; font-size: 40px; animation: sway 4.5s ease-in-out infinite; transform-origin: 50% 0; }
+  .h-upper .u-stairs { bottom: 4%; right: 4%; font-size: 56px; }
+  .h-upper .u-tag { position: absolute; top: 8px; right: 10px; background: rgba(0, 0, 0, .45); color: #fff; border-radius: 999px; padding: 3px 10px; font-size: 12.5px; direction: rtl; }
+  .h-upper .u-empty { position: absolute; inset: 0; display: grid; place-items: center; color: #6b5a45; font-size: 14px; direction: rtl; }
+  .house.lvl-6 { height: 380px; }
+  .hut.lvl-6 { --s: 1.3; }
+  .hut.lvl-6 .body { height: calc(92px * var(--s)); box-shadow: 0 0 14px rgba(255, 214, 90, .6), 0 6px 8px rgba(0, 0, 0, .3); }
+  .hut.lvl-6 .body::before { content: ''; position: absolute; left: 0; right: 0; top: 42%; height: 4px; background: rgba(0, 0, 0, .18); }
+  .hut.lvl-6 .body::after { content: ''; position: absolute; top: 10px; right: 12px; width: 20px; height: 18px; border-radius: 3px; background: #9fd2ef; border: 2px solid rgba(0, 0, 0, .25); }
   /* 🎉 מסיבה */
   .hut.party .body { box-shadow: 0 0 16px rgba(255, 77, 141, .75), 0 6px 8px rgba(0, 0, 0, .3); animation: partyGlow 1.2s ease-in-out infinite alternate; }
   .hut.party .lvl { color: #ffe066; font-weight: 700; opacity: 1; }
@@ -758,6 +783,45 @@
 </style>
 </head>
 <body>
+<!-- 🕎 מצב חג: מופיע לבד בזמן חג (מחושב לפי הלוח העברי) -->
+<div class="holiday-bar" id="holiday-bar" hidden></div>
+<div class="holiday-fall" id="holiday-fall" aria-hidden="true"></div>
+<script>
+  (function () {
+    const fmt = new Intl.DateTimeFormat('en-u-ca-hebrew', { timeZone: 'Asia/Jerusalem', day: 'numeric', month: 'long' });
+    const heb = (d) => { const p = Object.fromEntries(fmt.formatToParts(d).map((x) => [x.type, x.value])); return { day: +p.day, month: p.month }; };
+    // אותה רשימה כמו holidays.js בבוט
+    const LIST = [
+      { id: 'rosh', text: '🍎 שנה טובה ומתוקה!', fall: ['🍎', '🍯', '🍏'], m: (h) => h.month === 'Tishri' && h.day <= 2 },
+      { id: 'sukkot', text: '🌿 חג סוכות שמח!', fall: ['🌿', '🍋', '🍂'], m: (h) => h.month === 'Tishri' && h.day >= 15 && h.day <= 22 },
+      { id: 'tubishvat', text: '🌳 ט"ו בשבט שמח!', fall: ['🌸', '🌱', '🍃'], m: (h) => h.month === 'Shevat' && h.day === 15 },
+      { id: 'purim', text: '🎭 פורים שמח!', fall: ['🎭', '🎉', '🎊', '🤡'], m: (h) => (h.month === 'Adar' || h.month === 'Adar II') && h.day >= 13 && h.day <= 15 },
+      { id: 'pesach', text: '🍷 חג פסח שמח!', fall: ['🫓', '🍷', '🌸'], m: (h) => h.month === 'Nisan' && h.day >= 15 && h.day <= 21 },
+      { id: 'lagbaomer', text: '🔥 ל"ג בעומר שמח!', fall: ['🔥', '✨'], m: (h) => h.month === 'Iyar' && h.day === 18 },
+      { id: 'shavuot', text: '🌾 חג שבועות שמח!', fall: ['🌾', '🧀', '🌸'], m: (h) => h.month === 'Sivan' && h.day >= 6 && h.day <= 7 },
+    ];
+    const now = new Date();
+    let hol = null;
+    for (let b = 0; b < 8 && !hol; b++) { const d = heb(new Date(now - b * 864e5)); if (d.month === 'Kislev' && d.day === 25) hol = { id: 'hanukkah', text: `🕎 חג חנוכה שמח! נר ${b + 1}`, fall: ['🍩', '✨', '🕯️', '⭐'] }; }
+    if (!hol) { const h = heb(now); hol = LIST.find((x) => x.m(h)) || null; }
+    const force = new URLSearchParams(location.search).get('holiday'); // לבדיקה: ?holiday=purim
+    if (force) hol = LIST.find((x) => x.id === force) || (force === 'hanukkah' ? { id: 'hanukkah', text: '🕎 חג חנוכה שמח!', fall: ['🍩', '✨', '🕯️', '⭐'] } : hol);
+    if (!hol) return;
+    window.SITE_HOLIDAY = hol.id;
+    document.body.classList.add('holiday', `holiday-${hol.id}`);
+    const bar = document.getElementById('holiday-bar');
+    bar.textContent = `${hol.text} • באתר יש עכשיו פריטי חג בחנות של הבית 🏠`;
+    bar.hidden = false;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const fall = document.getElementById('holiday-fall');
+    for (let i = 0; i < 14; i++) {
+      const s = document.createElement('span');
+      s.textContent = hol.fall[i % hol.fall.length];
+      s.style.cssText = `left:${Math.random() * 100}%;animation-duration:${9 + Math.random() * 9}s;animation-delay:${-Math.random() * 18}s;font-size:${14 + Math.random() * 14}px`;
+      fall.append(s);
+    }
+  })();
+</script>
 
 <nav>
   <div class="wrap">
@@ -2716,7 +2780,7 @@ function renderSite() {
     };
     if (eq.view) place(el('div', { class: `h-view ${eq.view}` }), 'view');
     if (eq.rug) place(el('div', { class: `h-rug ${eq.rug}` }), 'rug');
-    for (const slot of ['deco', 'lamp', 'extra', 'plant', 'bed', 'yard', 'toy', 'friend']) {
+    for (const slot of ['deco', 'lamp', 'extra', 'plant', 'bed', 'yard', 'toy', 'friend', 'holiday']) {
       const it = shopItem(slot);
       if (it) place(el('span', { class: `h-it h-${slot}`, text: it.emoji }), slot);
     }
@@ -2751,7 +2815,7 @@ function renderSite() {
     if (p.working) {
       house.append(el('div', { class: 'h-note' }, el('b', { text: '💼 יצאתי לעבודה!' }), el('span', { text: 'אחזור עם XP ומטבעות' })));
     } else {
-      const items = ['bed', 'lamp', 'plant', 'deco', 'toy', 'friend', 'extra', 'yard', 'view'].map(shopItem).filter(Boolean);
+      const items = ['bed', 'lamp', 'plant', 'deco', 'toy', 'friend', 'extra', 'yard', 'view', 'holiday', 'up_room', 'up_deco'].map(shopItem).filter(Boolean);
       const capy = el('div', { class: 'h-capy pet-scene' });
       const svg = cloneCapySvg();
       svg.querySelector('ellipse')?.remove(); // בלי הצל של הרקע
@@ -2808,6 +2872,18 @@ function renderSite() {
       deco.append(el('div', { class: 'guests', text: `🎉 ${p.party.guests} אורחים במסיבה` }));
       house.append(deco);
     }
+    // 🏯 שלב 6: קומה שנייה מעל הבית, עם מדרגות
+    if (level >= 6) {
+      const room = shopItem('up_room');
+      const top = shopItem('up_deco');
+      const upper = el('div', { class: 'h-upper' }, el('div', { class: 'u-floor' }), el('span', { class: 'u-it u-stairs', text: '🪜' }), el('div', { class: 'u-tag', text: '🏯 קומה 2' }));
+      if (eq.wall) upper.dataset.wall = eq.wall;
+      if (room) upper.append(el('span', { class: 'u-it u-room', text: room.emoji, title: room.name }));
+      if (top) upper.append(el('span', { class: 'u-it u-deco', text: top.emoji, title: top.name }));
+      if (!room && !top) upper.append(el('div', { class: 'u-empty', text: 'הקומה השנייה עוד ריקה... קונים לה דברים בחנות 🏯' }));
+      container.replaceChildren(el('div', { class: 'house-2f' }, upper, house));
+      return;
+    }
     container.replaceChildren(house);
   }
   // 🏗️ שדרוג הבית + כפתורי סידור
@@ -2853,7 +2929,12 @@ function renderSite() {
     box.replaceChildren();
     const eq = pet.equipped || {};
     for (const [slot, slotName] of Object.entries(slots)) {
-      const items = pet.shop.filter((i) => i.slot === slot);
+      // 🕎 פריטי חג: רואים רק את של החג הנוכחי, ואת מה שכבר קנית
+      const items = pet.shop.filter((i) => i.slot === slot && (!i.holiday || i.holiday === pet.holiday?.id || pet.owned.includes(i.id)));
+      if (slot === 'holiday' && !items.length) {
+        box.append(el('div', { class: 'shop-slot' }, el('h4', { text: slotName }), el('div', { style: 'color:var(--dim);font-size:14px;padding:4px 2px', text: 'בכל חג מופיעים כאן פריטים מיוחדים שאפשר לקנות רק בזמן החג 🕎🎭🍷' })));
+        continue;
+      }
       const grid = el('div', { class: 'shop-items' });
       const need = house ? (pet.slotLevel || {})[slot] || 1 : 1;
       const locked = need > (pet.houseLevel || 1);
