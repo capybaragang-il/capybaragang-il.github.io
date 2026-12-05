@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796474941434,
+  "updatedAt": 1796475541478,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://mechanics-vocal-lan-float.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -491,7 +491,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-05",
       "messages": 6,
-      "voice": 9483,
+      "voice": 9829,
       "joins": 1,
       "members": 18
     }
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 29,
     "giveaways": 10,
-    "totalXp": 40177008234
+    "totalXp": 40177008307
   },
   "leaderboard": [
     {
@@ -647,7 +647,7 @@ window.CAPY_DATA = {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
       "level": 1,
-      "progress": 0,
+      "progress": 0.146,
       "levelRole": null
     },
     {
