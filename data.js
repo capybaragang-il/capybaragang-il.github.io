@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796472541387,
+  "updatedAt": 1796473141277,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://mechanics-vocal-lan-float.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 29,
     "giveaways": 10,
-    "totalXp": 40177007755
+    "totalXp": 40177008234
   },
   "leaderboard": [
     {
@@ -644,6 +644,13 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "STM | Dor The Boss",
+      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+      "level": 1,
+      "progress": 0,
+      "levelRole": null
+    },
+    {
       "name": "STM | Nil",
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/eeea4d94c5cb06988bcfaca263cffa86.png?size=128",
       "level": 0,
@@ -655,13 +662,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1168896519114592307/7fbe33d3c9be3f5a54c4c61ad9a5b702.png?size=128",
       "level": 0,
       "progress": 0.084,
-      "levelRole": null
-    },
-    {
-      "name": "STM | Dor The Boss",
-      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "level": 0,
-      "progress": 0.042,
       "levelRole": null
     },
     {
