@@ -192,9 +192,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796512176600,
+  "updatedAt": 1796512580366,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://laura-gen-cycles-depends.trycloudflare.com",
+  "apiUrl": "https://gauge-paint-describes-introduction.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
