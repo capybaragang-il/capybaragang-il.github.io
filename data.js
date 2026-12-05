@@ -184,9 +184,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796467155285,
+  "updatedAt": 1796468046196,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://accurate-disco-scheme-travis.trycloudflare.com",
+  "apiUrl": "https://mechanics-vocal-lan-float.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -482,7 +482,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-05",
-      "messages": 0,
+      "messages": 1,
       "voice": 1022,
       "joins": 1,
       "members": 18
@@ -575,7 +575,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 113504722
+    "totalXp": 113504725
   },
   "leaderboard": [
     {
