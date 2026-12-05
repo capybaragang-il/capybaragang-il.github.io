@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796507968167,
+  "updatedAt": 1796508568199,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://mine-dangerous-ventures-armstrong.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -203,7 +203,7 @@ window.CAPY_DATA = {
       "text": "30 בדצמבר",
       "day": 30,
       "month": 12,
-      "daysLeft": 25
+      "daysLeft": 24
     },
     {
       "name": "SV | juice",
@@ -211,7 +211,7 @@ window.CAPY_DATA = {
       "text": "1 ביוני",
       "day": 1,
       "month": 6,
-      "daysLeft": 178
+      "daysLeft": 177
     },
     {
       "name": "yanyan_2014",
@@ -219,7 +219,7 @@ window.CAPY_DATA = {
       "text": "13 ביוני",
       "day": 13,
       "month": 6,
-      "daysLeft": 190
+      "daysLeft": 189
     },
     {
       "name": "STM | Dor The Boss",
@@ -227,7 +227,7 @@ window.CAPY_DATA = {
       "text": "23 ביוני",
       "day": 23,
       "month": 6,
-      "daysLeft": 200
+      "daysLeft": 199
     },
     {
       "name": "OW | teom",
@@ -235,7 +235,7 @@ window.CAPY_DATA = {
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
-      "daysLeft": 286
+      "daysLeft": 285
     },
     {
       "name": "OW | Amitos836",
@@ -243,7 +243,7 @@ window.CAPY_DATA = {
       "text": "29 באוקטובר",
       "day": 29,
       "month": 10,
-      "daysLeft": 328
+      "daysLeft": 327
     }
   ],
   "calendarBirthdays": [
@@ -285,13 +285,6 @@ window.CAPY_DATA = {
     }
   ],
   "charts": [
-    {
-      "date": "2026-11-06",
-      "messages": 0,
-      "voice": 0,
-      "joins": 0,
-      "members": 3
-    },
     {
       "date": "2026-11-07",
       "messages": 0,
@@ -493,6 +486,13 @@ window.CAPY_DATA = {
       "messages": 18,
       "voice": 21865,
       "joins": 1,
+      "members": 18
+    },
+    {
+      "date": "2026-12-06",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
       "members": 18
     }
   ],
