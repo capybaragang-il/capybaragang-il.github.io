@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796484567758,
+  "updatedAt": 1796485167614,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://mine-dangerous-ventures-armstrong.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -491,7 +491,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-05",
       "messages": 6,
-      "voice": 11078,
+      "voice": 11959,
       "joins": 1,
       "members": 18
     }
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 29,
     "giveaways": 10,
-    "totalXp": 40177008427
+    "totalXp": 40177008531
   },
   "leaderboard": [
     {
@@ -610,7 +610,7 @@ window.CAPY_DATA = {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 22365,
-      "progress": 0.6182222222222222,
+      "progress": 0.6448888888888888,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -658,17 +658,17 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "גלקסי גיים",
+      "avatar": "https://cdn.discordapp.com/avatars/1329509296295247943/1dcf250dc7f159f86b0749bd90374f7c.png?size=128",
+      "level": 0,
+      "progress": 0.088,
+      "levelRole": null
+    },
+    {
       "name": "tdiwayne",
       "avatar": "https://cdn.discordapp.com/avatars/1168896519114592307/7fbe33d3c9be3f5a54c4c61ad9a5b702.png?size=128",
       "level": 0,
       "progress": 0.084,
-      "levelRole": null
-    },
-    {
-      "name": "MR | Noam_E",
-      "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
-      "level": 0,
-      "progress": 0.024,
       "levelRole": null
     }
   ],
