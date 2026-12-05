@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796487567730,
+  "updatedAt": 1796488167689,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://mine-dangerous-ventures-armstrong.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -491,7 +491,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-05",
       "messages": 9,
-      "voice": 16448,
+      "voice": 17048,
       "joins": 1,
       "members": 18
     }
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 29,
     "giveaways": 10,
-    "totalXp": 40177008990
+    "totalXp": 40177009050
   },
   "leaderboard": [
     {
@@ -610,7 +610,7 @@ window.CAPY_DATA = {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 22365,
-      "progress": 0.7542222222222222,
+      "progress": 0.7808888888888889,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
