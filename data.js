@@ -184,7 +184,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796465955289,
+  "updatedAt": 1796466555621,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://accurate-disco-scheme-travis.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -484,8 +484,8 @@ window.CAPY_DATA = {
       "date": "2026-12-05",
       "messages": 0,
       "voice": 1022,
-      "joins": 0,
-      "members": 17
+      "joins": 1,
+      "members": 18
     }
   ],
   "application": {
@@ -565,8 +565,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 19,
-    "humans": 17,
+    "members": 20,
+    "humans": 18,
     "boosts": 0,
     "boostTier": 0,
     "createdAt": 1792932931413,
