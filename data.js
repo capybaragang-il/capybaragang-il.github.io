@@ -184,7 +184,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796454523775,
+  "updatedAt": 1796455123590,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://structures-mel-calvin-factor.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -575,7 +575,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 113504428
+    "totalXp": 113504256
   },
   "leaderboard": [
     {
@@ -640,13 +640,6 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "STM | Dor The Boss",
-      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "level": 0,
-      "progress": 0.344,
-      "levelRole": null
-    },
-    {
       "name": "tdiwayne",
       "avatar": "https://cdn.discordapp.com/avatars/1168896519114592307/7fbe33d3c9be3f5a54c4c61ad9a5b702.png?size=128",
       "level": 0,
@@ -656,6 +649,13 @@ window.CAPY_DATA = {
     {
       "name": "MR | Noam_E",
       "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
+      "level": 0,
+      "progress": 0.024,
+      "levelRole": null
+    },
+    {
+      "name": "Co | 𝑅𝑜𝑒𝑒𝑚𝑎𝑛 龍",
+      "avatar": "https://cdn.discordapp.com/avatars/1171358160737542144/12c00731de3c5b276e52e3e5521e55ac.png?size=128",
       "level": 0,
       "progress": 0.024,
       "levelRole": null
