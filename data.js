@@ -184,9 +184,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796387514527,
+  "updatedAt": 1796450802840,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://securities-says-notify-par.trycloudflare.com",
+  "apiUrl": "https://cross-pvc-oakland-queen.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -195,7 +195,7 @@ window.CAPY_DATA = {
       "text": "30 בדצמבר",
       "day": 30,
       "month": 12,
-      "daysLeft": 26
+      "daysLeft": 25
     },
     {
       "name": "SV | juice",
@@ -203,7 +203,7 @@ window.CAPY_DATA = {
       "text": "1 ביוני",
       "day": 1,
       "month": 6,
-      "daysLeft": 179
+      "daysLeft": 178
     },
     {
       "name": "yanyan_2014",
@@ -211,7 +211,7 @@ window.CAPY_DATA = {
       "text": "13 ביוני",
       "day": 13,
       "month": 6,
-      "daysLeft": 191
+      "daysLeft": 190
     },
     {
       "name": "STM | Dor The Boss",
@@ -219,7 +219,7 @@ window.CAPY_DATA = {
       "text": "23 ביוני",
       "day": 23,
       "month": 6,
-      "daysLeft": 201
+      "daysLeft": 200
     },
     {
       "name": "OW | teom",
@@ -227,7 +227,7 @@ window.CAPY_DATA = {
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
-      "daysLeft": 287
+      "daysLeft": 286
     },
     {
       "name": "OW | Amitos836",
@@ -235,7 +235,7 @@ window.CAPY_DATA = {
       "text": "29 באוקטובר",
       "day": 29,
       "month": 10,
-      "daysLeft": 329
+      "daysLeft": 328
     }
   ],
   "calendarBirthdays": [
@@ -277,13 +277,6 @@ window.CAPY_DATA = {
     }
   ],
   "charts": [
-    {
-      "date": "2026-11-05",
-      "messages": 0,
-      "voice": 0,
-      "joins": 0,
-      "members": 3
-    },
     {
       "date": "2026-11-06",
       "messages": 0,
@@ -484,8 +477,15 @@ window.CAPY_DATA = {
       "date": "2026-12-04",
       "messages": 32,
       "voice": 1300,
+      "joins": 2,
+      "members": 17
+    },
+    {
+      "date": "2026-12-05",
+      "messages": 0,
+      "voice": 0,
       "joins": 0,
-      "members": 15
+      "members": 17
     }
   ],
   "application": {
@@ -565,8 +565,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 17,
-    "humans": 15,
+    "members": 19,
+    "humans": 17,
     "boosts": 0,
     "boostTier": 0,
     "createdAt": 1792932931413,
@@ -575,16 +575,24 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 103504380
+    "totalXp": 113504380
   },
   "leaderboard": [
     {
       "name": "VIP | Bar YT",
       "avatar": "https://cdn.discordapp.com/avatars/1514614305008652329/141b63defe6cb1d57b02661d27b138c5.png?size=128",
-      "xp": 100000000,
       "level": 44476,
       "progress": 0.6666666666666666,
-      "toNext": 750,
+      "levelRole": {
+        "name": "Lvl 100 | מלך הקפיברות",
+        "color": "#119cff"
+      }
+    },
+    {
+      "name": "Yali",
+      "avatar": "https://cdn.discordapp.com/avatars/1577987039285219449/5ab67838ad86f4ac1e252430a8d9f17b.png?size=128",
+      "level": 4476,
+      "progress": 0.6666666666666666,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -593,10 +601,8 @@ window.CAPY_DATA = {
     {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "xp": 3500009,
       "level": 1587,
       "progress": 0.7817777777777778,
-      "toNext": 491,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -605,10 +611,8 @@ window.CAPY_DATA = {
     {
       "name": "CA | Gevos",
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
-      "xp": 3000,
       "level": 5,
       "progress": 0.6666666666666666,
-      "toNext": 250,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -617,64 +621,43 @@ window.CAPY_DATA = {
     {
       "name": "VIP | ƳARIƝØS🔥",
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
-      "xp": 586,
       "level": 1,
       "progress": 0.172,
-      "toNext": 414,
       "levelRole": null
     },
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "xp": 296,
       "level": 0,
       "progress": 0.592,
-      "toNext": 204,
       "levelRole": null
     },
     {
       "name": "STM | Nil",
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/eeea4d94c5cb06988bcfaca263cffa86.png?size=128",
-      "xp": 248,
       "level": 0,
       "progress": 0.496,
-      "toNext": 252,
       "levelRole": null
     },
     {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "xp": 172,
       "level": 0,
       "progress": 0.344,
-      "toNext": 328,
       "levelRole": null
     },
     {
       "name": "tdiwayne",
       "avatar": "https://cdn.discordapp.com/avatars/1168896519114592307/7fbe33d3c9be3f5a54c4c61ad9a5b702.png?size=128",
-      "xp": 42,
       "level": 0,
       "progress": 0.084,
-      "toNext": 458,
       "levelRole": null
     },
     {
       "name": "MR | Noam_E",
       "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
-      "xp": 12,
       "level": 0,
       "progress": 0.024,
-      "toNext": 488,
-      "levelRole": null
-    },
-    {
-      "name": "Co | 𝑅𝑜𝑒𝑒𝑚𝑎𝑛 龍",
-      "avatar": "https://cdn.discordapp.com/avatars/1171358160737542144/12c00731de3c5b276e52e3e5521e55ac.png?size=128",
-      "xp": 12,
-      "level": 0,
-      "progress": 0.024,
-      "toNext": 488,
       "levelRole": null
     }
   ],
