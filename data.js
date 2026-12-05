@@ -192,9 +192,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796513046089,
+  "updatedAt": 1796513522869,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://looked-medical-sheer-milk.trycloudflare.com",
+  "apiUrl": "https://galleries-frequently-first-arrangement.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 29,
     "giveaways": 10,
-    "totalXp": 50255783
+    "totalXp": 50255883
   },
   "leaderboard": [
     {
@@ -635,6 +635,13 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "level": 0,
+      "progress": 0.2,
+      "levelRole": null
+    },
+    {
       "name": "tdiwayne",
       "avatar": "https://cdn.discordapp.com/avatars/1168896519114592307/7fbe33d3c9be3f5a54c4c61ad9a5b702.png?size=128",
       "level": 0,
@@ -653,13 +660,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1171358160737542144/12c00731de3c5b276e52e3e5521e55ac.png?size=128",
       "level": 0,
       "progress": 0.024,
-      "levelRole": null
-    },
-    {
-      "name": "OW | Amitos836",
-      "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
-      "level": 0,
-      "progress": 0.006,
       "levelRole": null
     }
   ],
