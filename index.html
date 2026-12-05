@@ -2582,10 +2582,17 @@ function renderSite() {
     if (eq.bg) scene.dataset.bg = eq.bg; else delete scene.dataset.bg;
     scene.querySelectorAll('.item').forEach((g) => g.classList.toggle('on', Object.values(eq).includes(g.dataset.item)));
     $('pet-coins').textContent = `🪙 ${fmt(pet.coins || 0)}`;
-    $('pet-mood').textContent = pet.working ? `בעבודה 💼 עוד ${mmss(Math.max(0, pet.workLeft - passed))}` : pet.mood.text;
+    // 😴 שינה: 0%→100% אנרגיה ב־5 דקות (1% כל 3 שניות). הזמן שנשאר = (100 − אנרגיה) × 3 שניות.
+    const SLEEP_MS_PER_PCT = (5 * 60 * 1000) / 100;
+    const liveEnergy = pet.sleeping ? Math.min(100, Math.floor(pet.energy + passed / SLEEP_MS_PER_PCT)) : pet.energy;
+    const sleepSec = Math.max(0, Math.ceil((100 - pet.energy) * SLEEP_MS_PER_PCT / 1000 - passed / 1000));
+    const sleepClock = `${Math.floor(sleepSec / 60)}:${String(sleepSec % 60).padStart(2, '0')}`;
+    $('pet-mood').textContent = pet.working ? `בעבודה 💼 עוד ${mmss(Math.max(0, pet.workLeft - passed))}`
+      : pet.sleeping ? (liveEnergy >= 100 ? 'ישנה ומלאת אנרגיה! אפשר להעיר אותה ☀️' : `ישנה בשקט... 💤 אנרגיה מלאה בעוד ${sleepClock}`)
+      : pet.mood.text;
     const stats = $('pet-stats');
     stats.replaceChildren(...STATS.map(([key, label]) => {
-      const v = pet[key];
+      const v = key === 'energy' ? liveEnergy : pet[key];
       const color = v >= 50 ? 'var(--green)' : v >= 20 ? 'var(--orange)' : '#ff6b5b';
       return el('div', { class: 'stat' }, el('span', { text: label }),
         el('div', { class: 'track' }, el('i', { style: `width:${v}%;background:${color}` })), el('b', { text: `${v}%` }));
@@ -2598,7 +2605,7 @@ function renderSite() {
         btn.querySelector('b').textContent = pet.sleeping ? 'להעיר' : 'לישון';
         btn.querySelector('span').textContent = pet.sleeping ? '☀️' : '😴';
         btn.disabled = busy;
-        small.textContent = '';
+        small.textContent = pet.sleeping ? (liveEnergy >= 100 ? 'מלאה ⚡' : `עוד ${sleepClock}`) : '';
         continue;
       }
       if (act === 'play') {
