@@ -45,8 +45,8 @@ window.CAPY_DATA = {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
         "wins": 10,
-        "played": 14,
-        "rate": 0.7142857142857143,
+        "played": 15,
+        "rate": 0.6666666666666666,
         "fav": "עץ או פלי"
       },
       {
@@ -184,7 +184,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796470741534,
+  "updatedAt": 1796471341362,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://mechanics-vocal-lan-float.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -483,7 +483,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-05",
       "messages": 4,
-      "voice": 6180,
+      "voice": 7380,
       "joins": 1,
       "members": 18
     }
@@ -575,7 +575,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 110005746
+    "totalXp": 110005866
   },
   "leaderboard": [
     {
@@ -612,7 +612,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 3,
-      "progress": 0.018,
+      "progress": 0.138,
       "levelRole": null
     },
     {
@@ -626,7 +626,7 @@ window.CAPY_DATA = {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 0,
-      "progress": 0.626,
+      "progress": 0.746,
       "levelRole": null
     },
     {
