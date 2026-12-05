@@ -28,9 +28,9 @@ window.CAPY_DATA = {
       {
         "name": "SV | juice",
         "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-        "wins": 22,
-        "played": 46,
-        "rate": 0.4782608695652174,
+        "wins": 24,
+        "played": 51,
+        "rate": 0.47058823529411764,
         "fav": "עץ או פלי"
       },
       {
@@ -44,9 +44,9 @@ window.CAPY_DATA = {
       {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-        "wins": 10,
-        "played": 15,
-        "rate": 0.6666666666666666,
+        "wins": 11,
+        "played": 16,
+        "rate": 0.6875,
         "fav": "עץ או פלי"
       },
       {
@@ -88,7 +88,11 @@ window.CAPY_DATA = {
       {
         "type": "mem",
         "name": "משחק זיכרון",
-        "champion": null
+        "champion": {
+          "name": "OW | teom",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "wins": 1
+        }
       },
       {
         "type": "coin",
@@ -184,7 +188,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796471341362,
+  "updatedAt": 1796471941581,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://mechanics-vocal-lan-float.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -483,7 +487,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-05",
       "messages": 4,
-      "voice": 7380,
+      "voice": 8580,
       "joins": 1,
       "members": 18
     }
@@ -575,14 +579,34 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 110005866
+    "totalXp": 40177007165
   },
   "leaderboard": [
+    {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "level": 17785255,
+      "progress": 0.8702222222222222,
+      "levelRole": {
+        "name": "Lvl 100 | מלך הקפיברות",
+        "color": "#119cff"
+      }
+    },
     {
       "name": "VIP | Bar YT",
       "avatar": "https://cdn.discordapp.com/avatars/1514614305008652329/141b63defe6cb1d57b02661d27b138c5.png?size=128",
       "level": 44476,
       "progress": 0.6666666666666666,
+      "levelRole": {
+        "name": "Lvl 100 | מלך הקפיברות",
+        "color": "#119cff"
+      }
+    },
+    {
+      "name": "SV | juice",
+      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
+      "level": 22365,
+      "progress": 0.5702222222222222,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -609,24 +633,10 @@ window.CAPY_DATA = {
       }
     },
     {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 3,
-      "progress": 0.138,
-      "levelRole": null
-    },
-    {
       "name": "VIP | ƳARIƝØS🔥",
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
       "level": 1,
       "progress": 0.172,
-      "levelRole": null
-    },
-    {
-      "name": "SV | juice",
-      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "level": 0,
-      "progress": 0.746,
       "levelRole": null
     },
     {
