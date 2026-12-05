@@ -36,9 +36,9 @@ window.CAPY_DATA = {
       {
         "name": "STM | Dor The Boss",
         "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-        "wins": 12,
-        "played": 19,
-        "rate": 0.631578947368421,
+        "wins": 13,
+        "played": 21,
+        "rate": 0.6190476190476191,
         "fav": "איקס עיגול"
       },
       {
@@ -73,7 +73,7 @@ window.CAPY_DATA = {
         "champion": {
           "name": "STM | Dor The Boss",
           "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-          "wins": 11
+          "wins": 12
         }
       },
       {
@@ -184,9 +184,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796460326313,
+  "updatedAt": 1796460860099,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://wider-ground-loud-nominations.trycloudflare.com",
+  "apiUrl": "https://accurate-disco-scheme-travis.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -483,7 +483,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-05",
       "messages": 0,
-      "voice": 768,
+      "voice": 1022,
       "joins": 0,
       "members": 17
     }
@@ -575,7 +575,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 113504486
+    "totalXp": 113504722
   },
   "leaderboard": [
     {
@@ -619,6 +619,13 @@ window.CAPY_DATA = {
       }
     },
     {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "level": 1,
+      "progress": 0.608,
+      "levelRole": null
+    },
+    {
       "name": "VIP | ƳARIƝØS🔥",
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
       "level": 1,
@@ -626,24 +633,10 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 0,
-      "progress": 0.736,
-      "levelRole": null
-    },
-    {
       "name": "STM | Nil",
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/eeea4d94c5cb06988bcfaca263cffa86.png?size=128",
       "level": 0,
       "progress": 0.496,
-      "levelRole": null
-    },
-    {
-      "name": "STM | Dor The Boss",
-      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "level": 0,
-      "progress": 0.412,
       "levelRole": null
     },
     {
@@ -656,6 +649,13 @@ window.CAPY_DATA = {
     {
       "name": "MR | Noam_E",
       "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
+      "level": 0,
+      "progress": 0.024,
+      "levelRole": null
+    },
+    {
+      "name": "Co | 𝑅𝑜𝑒𝑒𝑚𝑎𝑛 龍",
+      "avatar": "https://cdn.discordapp.com/avatars/1171358160737542144/12c00731de3c5b276e52e3e5521e55ac.png?size=128",
       "level": 0,
       "progress": 0.024,
       "levelRole": null
@@ -703,14 +703,14 @@ window.CAPY_DATA = {
       "name": "הנהלה",
       "members": [
         {
-          "name": "OW | teom",
-          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "name": "OW | Amitos836",
+          "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
           "role": "Owners",
           "color": "#5998c1"
         },
         {
-          "name": "OW | Amitos836",
-          "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
+          "name": "OW | teom",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
           "role": "Owners",
           "color": "#5998c1"
         },
