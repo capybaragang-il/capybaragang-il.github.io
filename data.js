@@ -192,9 +192,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796511506833,
+  "updatedAt": 1796511638727,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://leaders-antonio-resources-cigarettes.trycloudflare.com",
+  "apiUrl": "https://automatically-visibility-christina-enemies.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
