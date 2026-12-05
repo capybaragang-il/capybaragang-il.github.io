@@ -184,7 +184,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796468341464,
+  "updatedAt": 1796468941787,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://mechanics-vocal-lan-float.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -483,7 +483,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-05",
       "messages": 3,
-      "voice": 1228,
+      "voice": 2685,
       "joins": 1,
       "members": 18
     }
@@ -575,7 +575,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 111505149
+    "totalXp": 110005283
   },
   "leaderboard": [
     {
@@ -599,16 +599,6 @@ window.CAPY_DATA = {
       }
     },
     {
-      "name": "SV | juice",
-      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "level": 698,
-      "progress": 0.8968888888888888,
-      "levelRole": {
-        "name": "Lvl 100 | מלך הקפיברות",
-        "color": "#119cff"
-      }
-    },
-    {
       "name": "CA | Gevos",
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
       "level": 5,
@@ -622,7 +612,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 2,
-      "progress": 0.438,
+      "progress": 0.658,
       "levelRole": null
     },
     {
@@ -647,15 +637,22 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "MR | Noam_E",
-      "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
+      "name": "SV | juice",
+      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 0,
-      "progress": 0.024,
+      "progress": 0.06,
       "levelRole": null
     },
     {
-      "name": "Co | 𝑅𝑜𝑒𝑒𝑚𝑎𝑛 龍",
-      "avatar": "https://cdn.discordapp.com/avatars/1171358160737542144/12c00731de3c5b276e52e3e5521e55ac.png?size=128",
+      "name": "STM | Dor The Boss",
+      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+      "level": 0,
+      "progress": 0.042,
+      "levelRole": null
+    },
+    {
+      "name": "MR | Noam_E",
+      "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
       "level": 0,
       "progress": 0.024,
       "levelRole": null
