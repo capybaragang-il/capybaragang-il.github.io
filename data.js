@@ -44,9 +44,9 @@ window.CAPY_DATA = {
       {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-        "wins": 9,
-        "played": 13,
-        "rate": 0.6923076923076923,
+        "wins": 10,
+        "played": 14,
+        "rate": 0.7142857142857143,
         "fav": "עץ או פלי"
       },
       {
@@ -184,7 +184,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796451928498,
+  "updatedAt": 1796452214332,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://flying-gathered-poll-some.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -575,7 +575,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 28,
     "giveaways": 10,
-    "totalXp": 113504380
+    "totalXp": 113504428
   },
   "leaderboard": [
     {
@@ -629,7 +629,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 0,
-      "progress": 0.592,
+      "progress": 0.688,
       "levelRole": null
     },
     {
