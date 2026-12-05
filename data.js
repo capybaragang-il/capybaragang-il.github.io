@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796489367053,
+  "updatedAt": 1796489968081,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://mine-dangerous-ventures-armstrong.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -491,7 +491,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-05",
       "messages": 9,
-      "voice": 18302,
+      "voice": 18848,
       "joins": 1,
       "members": 18
     }
@@ -583,19 +583,9 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 29,
     "giveaways": 10,
-    "totalXp": 40177009170
+    "totalXp": 160255474
   },
   "leaderboard": [
-    {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 17785256,
-      "progress": 0.11644444444444445,
-      "levelRole": {
-        "name": "Lvl 100 | מלך הקפיברות",
-        "color": "#119cff"
-      }
-    },
     {
       "name": "VIP | Bar YT",
       "avatar": "https://cdn.discordapp.com/avatars/1514614305008652329/141b63defe6cb1d57b02661d27b138c5.png?size=128",
@@ -610,7 +600,7 @@ window.CAPY_DATA = {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 22365,
-      "progress": 0.8342222222222222,
+      "progress": 0.8635555555555555,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -669,6 +659,13 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1168896519114592307/7fbe33d3c9be3f5a54c4c61ad9a5b702.png?size=128",
       "level": 0,
       "progress": 0.084,
+      "levelRole": null
+    },
+    {
+      "name": "MR | Noam_E",
+      "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
+      "level": 0,
+      "progress": 0.024,
       "levelRole": null
     }
   ],
