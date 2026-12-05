@@ -184,7 +184,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796459202778,
+  "updatedAt": 1796459211548,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://dairy-thumbnails-photographers-prepaid.trycloudflare.com",
   "clientId": "1563896983662366722",
