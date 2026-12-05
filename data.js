@@ -184,9 +184,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796452814482,
+  "updatedAt": 1796453628209,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://flying-gathered-poll-some.trycloudflare.com",
+  "apiUrl": "https://structures-mel-calvin-factor.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
