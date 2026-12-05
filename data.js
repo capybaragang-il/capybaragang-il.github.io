@@ -29,8 +29,8 @@ window.CAPY_DATA = {
         "name": "SV | juice",
         "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
         "wins": 24,
-        "played": 51,
-        "rate": 0.47058823529411764,
+        "played": 52,
+        "rate": 0.46153846153846156,
         "fav": "עץ או פלי"
       },
       {
@@ -44,9 +44,9 @@ window.CAPY_DATA = {
       {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-        "wins": 11,
-        "played": 16,
-        "rate": 0.6875,
+        "wins": 12,
+        "played": 17,
+        "rate": 0.7058823529411765,
         "fav": "עץ או פלי"
       },
       {
@@ -106,7 +106,11 @@ window.CAPY_DATA = {
       {
         "type": "vault",
         "name": "כספת",
-        "champion": null
+        "champion": {
+          "name": "OW | teom",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "wins": 1
+        }
       },
       {
         "type": "imp",
@@ -188,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796471941581,
+  "updatedAt": 1796472541387,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://mechanics-vocal-lan-float.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -486,8 +490,8 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-05",
-      "messages": 4,
-      "voice": 8580,
+      "messages": 6,
+      "voice": 9483,
       "joins": 1,
       "members": 18
     }
@@ -577,16 +581,16 @@ window.CAPY_DATA = {
     "staffCount": 8
   },
   "stats": {
-    "drops": 28,
+    "drops": 29,
     "giveaways": 10,
-    "totalXp": 40177007165
+    "totalXp": 40177007755
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 17785255,
-      "progress": 0.8702222222222222,
+      "level": 17785256,
+      "progress": 0.11377777777777778,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -606,7 +610,7 @@ window.CAPY_DATA = {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 22365,
-      "progress": 0.5702222222222222,
+      "progress": 0.5888888888888889,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -773,6 +777,15 @@ window.CAPY_DATA = {
   "winners": [
     {
       "kind": "drop",
+      "title": "הכפתור הנכון",
+      "prize": "500 XP",
+      "names": [
+        "OW | teom"
+      ],
+      "at": 1796472225274
+    },
+    {
+      "kind": "drop",
       "title": "מירוץ קפיברות",
       "prize": "100 XP",
       "names": [
@@ -834,15 +847,6 @@ window.CAPY_DATA = {
         "CA | Gevos"
       ],
       "at": 1796206112600
-    },
-    {
-      "kind": "drop",
-      "title": "הכפתור הנכון",
-      "prize": "1,000 XP",
-      "names": [
-        "OW | teom"
-      ],
-      "at": 1796206045969
     }
   ]
 };
