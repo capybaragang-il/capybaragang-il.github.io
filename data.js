@@ -192,9 +192,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796512911281,
+  "updatedAt": 1796513037133,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://throw-proper-reel-deleted.trycloudflare.com",
+  "apiUrl": "https://looked-medical-sheer-milk.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
