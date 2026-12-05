@@ -2697,6 +2697,17 @@ function renderSite() {
       btn.disabled = busy || pet.sleeping || wait > 0;
       small.textContent = wait > 0 ? `בעוד ${mmss(wait)}` : '';
     }
+    // 🎁 אירוע חג: מתנה יומית לקפיברה בזמן החג
+    let hol = $('pet-holiday');
+    if (!hol) { hol = el('div', { id: 'pet-holiday', style: 'margin:10px 0' }); $('pet-work').before(hol); }
+    const holKey = pet.holiday ? `${pet.holiday.key}:${pet.holidayGiftToday}` : '';
+    if (hol.dataset.key === holKey) { /* בלי לבנות מחדש כל שנייה, כדי שהלחיצה לא תלך לאיבוד */ }
+    else if ((hol.dataset.key = holKey) && pet.holiday) {
+      const gift = button(pet.holidayGiftToday ? `✔️ קיבלתם מתנת ${pet.holiday.name} היום. מחר עוד אחת!` : `🎁 מתנת ${pet.holiday.name}: לקבל ${pet.holidayGiftCoins} 🪙`, 'green', () => petAction('holidayGift'));
+      gift.disabled = pet.holidayGiftToday;
+      gift.style.width = '100%';
+      hol.replaceChildren(gift);
+    } else hol.replaceChildren();
     const work = $('pet-work');
     if (pet.canCollect || (pet.working && pet.workLeft - passed <= 0)) {
       work.textContent = '💰 לאסוף את ה־XP מהמשמרת';
