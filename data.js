@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796593969075,
+  "updatedAt": 1796594569455,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://province-players-dock-democracy.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -203,7 +203,7 @@ window.CAPY_DATA = {
       "text": "30 בדצמבר",
       "day": 30,
       "month": 12,
-      "daysLeft": 24
+      "daysLeft": 23
     },
     {
       "name": "SV | juice",
@@ -211,7 +211,7 @@ window.CAPY_DATA = {
       "text": "1 ביוני",
       "day": 1,
       "month": 6,
-      "daysLeft": 177
+      "daysLeft": 176
     },
     {
       "name": "yanyan_2014",
@@ -219,7 +219,7 @@ window.CAPY_DATA = {
       "text": "13 ביוני",
       "day": 13,
       "month": 6,
-      "daysLeft": 189
+      "daysLeft": 188
     },
     {
       "name": "STM | Dor The Boss",
@@ -227,7 +227,7 @@ window.CAPY_DATA = {
       "text": "23 ביוני",
       "day": 23,
       "month": 6,
-      "daysLeft": 199
+      "daysLeft": 198
     },
     {
       "name": "OW | teom",
@@ -235,7 +235,7 @@ window.CAPY_DATA = {
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
-      "daysLeft": 285
+      "daysLeft": 284
     },
     {
       "name": "OW | Amitos836",
@@ -243,7 +243,7 @@ window.CAPY_DATA = {
       "text": "29 באוקטובר",
       "day": 29,
       "month": 10,
-      "daysLeft": 327
+      "daysLeft": 326
     }
   ],
   "calendarBirthdays": [
@@ -285,13 +285,6 @@ window.CAPY_DATA = {
     }
   ],
   "charts": [
-    {
-      "date": "2026-11-07",
-      "messages": 0,
-      "voice": 0,
-      "joins": 1,
-      "members": 4
-    },
     {
       "date": "2026-11-08",
       "messages": 0,
@@ -492,6 +485,13 @@ window.CAPY_DATA = {
       "date": "2026-12-06",
       "messages": 3,
       "voice": 46,
+      "joins": 0,
+      "members": 18
+    },
+    {
+      "date": "2026-12-07",
+      "messages": 0,
+      "voice": 0,
       "joins": 0,
       "members": 18
     }
