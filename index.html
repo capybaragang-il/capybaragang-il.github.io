@@ -1371,6 +1371,7 @@
       <button type="button" data-at="breaks">🏖️ הפסקות</button>
       <button type="button" data-at="blocks">🚫 חסימות ובאנים</button>
       <button type="button" data-at="say">📢 הודעה בשם הבוט</button>
+      <button type="button" data-at="editmsg">✏️ עריכת הודעות הבוט</button>
       <button type="button" data-at="settings">⚙️ הגדרות</button>
       <button type="button" data-at="log">📜 לוג פעולות</button>
     </div>
@@ -2450,6 +2451,86 @@ function renderSite() {
         if (res?.ok) text.value = '';
       });
       body.append(form);
+    },
+    async editmsg(body) {
+      const r = await aget('/channels');
+      if (!r?.ok) throw new Error(r?.message);
+      const sel = el('select', { class: 'in' }, el('option', { value: '', text: 'בחרו חדר...' }));
+      let lastCat = null;
+      let group = sel;
+      for (const c of r.list) {
+        if (c.category !== lastCat) { group = el('optgroup', { label: c.category || 'בלי קטגוריה' }); sel.append(group); lastCat = c.category; }
+        group.append(el('option', { value: c.id, text: `#${c.name}` }));
+      }
+      const listBox = el('div', { style: 'margin-top:12px;display:grid;gap:10px' });
+      const msg = el('div', { class: 'msg' });
+      const box = 'border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px;background:rgba(255,255,255,.03)';
+      const small = 'margin:0;color:var(--dim);font-size:13px';
+      const area = (value, max, rows) => { const t = el('textarea', { class: 'in', maxlength: String(max), style: `min-height:${rows * 22}px` }); t.value = value; return t; };
+      const input = (value, max, ph) => { const t = el('input', { class: 'in', maxlength: String(max), placeholder: ph }); t.value = value; return t; };
+      const preview = (m) => {
+        const text = m.content || m.embeds.map((e) => e.title || e.description || e.fields[0]?.name || '').find(Boolean) || (m.attachments ? '🖼️ תמונה' : '');
+        return text.replace(/\s+/g, ' ').slice(0, 140) || '(בלי טקסט)';
+      };
+      const when = (ts) => new Date(ts).toLocaleString('he-IL', { timeZone: 'Asia/Jerusalem', day: 'numeric', month: 'numeric', year: '2-digit', hour: '2-digit', minute: '2-digit' });
+
+      const card = (m) => {
+        const node = el('div', { style: box });
+        const head = () => {
+          const tags = [m.embeds.length ? `🗂️ ${m.embeds.length} כרטיסים` : '', m.buttons ? '🔘 כפתורים' : '', m.attachments ? '🖼️ קבצים' : '', m.editedAt ? '✏️ נערכה' : ''].filter(Boolean).join(' • ');
+          const btn = m.editable ? el('button', { class: 'btn small orange', type: 'button', text: '✏️ עריכה' }) : el('span', { style: small, text: 'אי אפשר לערוך מהאתר' });
+          if (m.editable) btn.addEventListener('click', () => open());
+          node.replaceChildren(
+            el('div', { style: 'display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap' },
+              el('div', { style: 'flex:1;min-width:200px' }, el('div', { style: 'font-weight:700', text: preview(m) }), el('p', { style: small, text: `${when(m.at)}${tags ? ` • ${tags}` : ''}` })),
+              el('div', { style: 'display:flex;gap:6px' }, el('a', { class: 'btn small ghost', href: m.url, target: '_blank', rel: 'noopener', text: '↗️ לדיסקורד' }), btn)));
+        };
+        const open = () => {
+          const content = area(m.content, 2000, 4);
+          const parts = m.embeds.map((e, i) => {
+            const title = input(e.title, 256, 'כותרת');
+            const desc = area(e.description, 4096, 5);
+            const fields = e.fields.map((f) => ({ name: input(f.name, 256, 'שם השדה'), value: area(f.value, 1024, 2) }));
+            const wrap = el('div', { style: `${box};border-inline-start:4px solid ${e.color || '#c9932a'}` },
+              el('p', { style: `${small};margin-bottom:6px`, text: `🗂️ כרטיס ${i + 1}${e.image ? ' (יש בו תמונה, היא נשארת)' : ''}` }),
+              title, el('div', { style: 'height:6px' }), desc);
+            fields.forEach((f, k) => wrap.append(el('p', { style: `${small};margin-top:8px`, text: `שדה ${k + 1}` }), f.name, el('div', { style: 'height:4px' }), f.value));
+            return { get: () => ({ title: title.value, description: desc.value, fields: fields.map((f) => ({ name: f.name.value, value: f.value.value })) }), wrap };
+          });
+          const out = el('div', { class: 'msg' });
+          const save = el('button', { class: 'btn small orange', type: 'button', text: '💾 שמירה' });
+          const cancel = el('button', { class: 'btn small ghost', type: 'button', text: 'ביטול' });
+          cancel.addEventListener('click', head);
+          save.addEventListener('click', async () => {
+            if (!confirm('לערוך את ההודעה בדיסקורד?')) return;
+            save.disabled = true;
+            const res = await asend('/botmessages/edit', { channelId: sel.value, messageId: m.id, content: content.value, embeds: parts.map((p) => p.get()) });
+            save.disabled = false;
+            setMsg(out, res?.message || 'השירות לא זמין.', res?.ok);
+            if (res?.ok && res.item) { Object.assign(m, res.item); setTimeout(head, 1200); }
+          });
+          node.replaceChildren(
+            el('p', { style: `${small};margin-bottom:6px`, text: 'טקסט ההודעה (אפשר להשאיר ריק אם יש כרטיס)' }), content,
+            ...parts.map((p) => el('div', { style: 'margin-top:10px' }, p.wrap)),
+            m.buttons || m.attachments ? el('p', { style: `${small};margin-top:8px`, text: 'הכפתורים והקבצים של ההודעה נשארים כמו שהם.' }) : null,
+            el('div', { style: 'display:flex;gap:8px;margin-top:10px' }, save, cancel), out);
+        };
+        head();
+        return node;
+      };
+
+      const load = async () => {
+        msg.textContent = '';
+        if (!sel.value) { listBox.replaceChildren(); return; }
+        listBox.replaceChildren(el('div', { class: 'empty', text: 'טוען...' }));
+        const res = await aget(`/botmessages?channelId=${encodeURIComponent(sel.value)}`);
+        if (!res?.ok) { listBox.replaceChildren(el('div', { class: 'empty', text: res?.message || 'השירות לא זמין.' })); return; }
+        listBox.replaceChildren(...(res.list.length ? res.list.map(card) : [el('div', { class: 'empty', text: 'אין בחדר הזה הודעות של הבוט (מתוך 100 ההודעות האחרונות).' })]));
+      };
+      sel.addEventListener('change', load);
+      body.append(el('h4', { text: '✏️ עריכת הודעות של הבוט' }),
+        el('p', { style: 'margin:0 0 10px;color:var(--dim);font-size:14px', text: 'רק עריכה של הודעות שהבוט כבר שלח, אי אפשר לשלוח מכאן הודעה חדשה. העריכה נשלחת בלי תיוגים ונרשמת ב־message-log ובלוג הפעולות. שימו לב: הודעות קבועות של מערכות (כמו פאנלים) יכולות לחזור לטקסט המקורי כשהבוט מרענן אותן.' }),
+        sel, msg, listBox);
     },
     async settings(body) {
       const r = await aget('/settings');
