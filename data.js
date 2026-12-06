@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796584988165,
+  "updatedAt": 1796585712167,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://new-graduation-doc-annually.trycloudflare.com",
   "clientId": "1563896983662366722",
