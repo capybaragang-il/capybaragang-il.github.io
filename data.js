@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796538047952,
+  "updatedAt": 1796538647864,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://quotes-strip-profits-href.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -583,14 +583,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 29,
     "giveaways": 10,
-    "totalXp": 50255883
+    "totalXp": 50256408
   },
   "leaderboard": [
     {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 22366,
-      "progress": 0.0008888888888888889,
+      "progress": 0.13422222222222221,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -621,24 +621,24 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "STM | Nil",
-      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/eeea4d94c5cb06988bcfaca263cffa86.png?size=128",
-      "level": 0,
-      "progress": 0.496,
-      "levelRole": null
-    },
-    {
       "name": "גלקסי גיים",
       "avatar": "https://cdn.discordapp.com/avatars/1329509296295247943/1dcf250dc7f159f86b0749bd90374f7c.png?size=128",
       "level": 0,
-      "progress": 0.496,
+      "progress": 0.646,
       "levelRole": null
     },
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 0,
-      "progress": 0.2,
+      "progress": 0.5,
+      "levelRole": null
+    },
+    {
+      "name": "STM | Nil",
+      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/eeea4d94c5cb06988bcfaca263cffa86.png?size=128",
+      "level": 0,
+      "progress": 0.496,
       "levelRole": null
     },
     {
