@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796583437931,
+  "updatedAt": 1796584037086,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://fully-franchise-airlines-responded.trycloudflare.com",
   "clientId": "1563896983662366722",
