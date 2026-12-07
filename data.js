@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796645575214,
+  "updatedAt": 1796646175289,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://province-players-dock-democracy.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -581,9 +581,9 @@ window.CAPY_DATA = {
     "staffCount": 8
   },
   "stats": {
-    "drops": 29,
+    "drops": 30,
     "giveaways": 10,
-    "totalXp": 100508172
+    "totalXp": 100508672
   },
   "leaderboard": [
     {
@@ -621,6 +621,13 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "SV | juice",
+      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
+      "level": 1,
+      "progress": 0,
+      "levelRole": null
+    },
+    {
       "name": "גלקסי גיים",
       "avatar": "https://cdn.discordapp.com/avatars/1329509296295247943/1dcf250dc7f159f86b0749bd90374f7c.png?size=128",
       "level": 0,
@@ -651,13 +658,6 @@ window.CAPY_DATA = {
     {
       "name": "MR | Noam_E",
       "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
-      "level": 0,
-      "progress": 0.024,
-      "levelRole": null
-    },
-    {
-      "name": "Co | 𝑅𝑜𝑒𝑒𝑚𝑎𝑛 龍",
-      "avatar": "https://cdn.discordapp.com/avatars/1171358160737542144/12c00731de3c5b276e52e3e5521e55ac.png?size=128",
       "level": 0,
       "progress": 0.024,
       "levelRole": null
@@ -768,6 +768,15 @@ window.CAPY_DATA = {
   "winners": [
     {
       "kind": "drop",
+      "title": "מירוץ קפיברות",
+      "prize": "500 XP",
+      "names": [
+        "SV | juice"
+      ],
+      "at": 1796646131567
+    },
+    {
+      "kind": "drop",
       "title": "הכפתור הנכון",
       "prize": "500 XP",
       "names": [
@@ -829,15 +838,6 @@ window.CAPY_DATA = {
         "VIP | ƳARIƝØS🔥"
       ],
       "at": 1796206173115
-    },
-    {
-      "kind": "drop",
-      "title": "מירוץ קפיברות",
-      "prize": "2,000 XP",
-      "names": [
-        "CA | Gevos"
-      ],
-      "at": 1796206112600
     }
   ]
 };
