@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796641376045,
+  "updatedAt": 1796641975186,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://province-players-dock-democracy.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -490,10 +490,10 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-07",
-      "messages": 0,
+      "messages": 1,
       "voice": 0,
-      "joins": 0,
-      "members": 18
+      "joins": 1,
+      "members": 19
     }
   ],
   "application": {
@@ -573,8 +573,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 20,
-    "humans": 18,
+    "members": 21,
+    "humans": 19,
     "boosts": 0,
     "boostTier": 0,
     "createdAt": 1792932931413,
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 29,
     "giveaways": 10,
-    "totalXp": 50256867
+    "totalXp": 50256870
   },
   "leaderboard": [
     {
@@ -624,7 +624,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 1,
-      "progress": 0.112,
+      "progress": 0.118,
       "levelRole": null
     },
     {
