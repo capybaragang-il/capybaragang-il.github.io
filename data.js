@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796651575266,
+  "updatedAt": 1796652175782,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://province-players-dock-democracy.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -491,7 +491,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-07",
       "messages": 4,
-      "voice": 4601,
+      "voice": 5201,
       "joins": 1,
       "members": 19
     }
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100513558
+    "totalXp": 100513618
   },
   "leaderboard": [
     {
@@ -610,7 +610,7 @@ window.CAPY_DATA = {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 2,
-      "progress": 0.024,
+      "progress": 0.144,
       "levelRole": null
     },
     {
