@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796647375267,
+  "updatedAt": 1796647975285,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://province-players-dock-democracy.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -491,7 +491,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-07",
       "messages": 4,
-      "voice": 386,
+      "voice": 1001,
       "joins": 1,
       "members": 19
     }
@@ -583,14 +583,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100508088
+    "totalXp": 100513198
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 44700,
-      "progress": 0.296,
+      "level": 44702,
+      "progress": 0.5182222222222223,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -607,17 +607,17 @@ window.CAPY_DATA = {
       }
     },
     {
+      "name": "SV | juice",
+      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
+      "level": 1,
+      "progress": 0.304,
+      "levelRole": null
+    },
+    {
       "name": "VIP | ƳARIƝØS🔥",
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
       "level": 1,
       "progress": 0.172,
-      "levelRole": null
-    },
-    {
-      "name": "SV | juice",
-      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "level": 1,
-      "progress": 0.084,
       "levelRole": null
     },
     {
