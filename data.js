@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796624570199,
+  "updatedAt": 1796625170395,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://province-players-dock-democracy.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 29,
     "giveaways": 10,
-    "totalXp": 50256417
+    "totalXp": 50256867
   },
   "leaderboard": [
     {
@@ -621,6 +621,13 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "level": 1,
+      "progress": 0.112,
+      "levelRole": null
+    },
+    {
       "name": "גלקסי גיים",
       "avatar": "https://cdn.discordapp.com/avatars/1329509296295247943/1dcf250dc7f159f86b0749bd90374f7c.png?size=128",
       "level": 0,
@@ -628,17 +635,17 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 0,
-      "progress": 0.512,
-      "levelRole": null
-    },
-    {
       "name": "STM | Nil",
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/eeea4d94c5cb06988bcfaca263cffa86.png?size=128",
       "level": 0,
       "progress": 0.496,
+      "levelRole": null
+    },
+    {
+      "name": "OW | Amitos836",
+      "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
+      "level": 0,
+      "progress": 0.312,
       "levelRole": null
     },
     {
@@ -651,13 +658,6 @@ window.CAPY_DATA = {
     {
       "name": "MR | Noam_E",
       "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
-      "level": 0,
-      "progress": 0.024,
-      "levelRole": null
-    },
-    {
-      "name": "Co | 𝑅𝑜𝑒𝑒𝑚𝑎𝑛 龍",
-      "avatar": "https://cdn.discordapp.com/avatars/1171358160737542144/12c00731de3c5b276e52e3e5521e55ac.png?size=128",
       "level": 0,
       "progress": 0.024,
       "levelRole": null
