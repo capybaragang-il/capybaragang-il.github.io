@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796652775342,
+  "updatedAt": 1796653375461,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://province-players-dock-democracy.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -204,14 +204,6 @@ window.CAPY_DATA = {
       "day": 30,
       "month": 12,
       "daysLeft": 23
-    },
-    {
-      "name": "SV | juice",
-      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "text": "1 ביוני",
-      "day": 1,
-      "month": 6,
-      "daysLeft": 176
     },
     {
       "name": "yanyan_2014",
@@ -252,12 +244,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=64",
       "day": 30,
       "month": 12
-    },
-    {
-      "name": "SV | juice",
-      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=64",
-      "day": 1,
-      "month": 6
     },
     {
       "name": "yanyan_2014",
@@ -490,8 +476,8 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-07",
-      "messages": 21,
-      "voice": 5801,
+      "messages": 27,
+      "voice": 6401,
       "joins": 1,
       "members": 19
     }
@@ -583,7 +569,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100513732
+    "totalXp": 100513807
   },
   "leaderboard": [
     {
@@ -610,7 +596,7 @@ window.CAPY_DATA = {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 2,
-      "progress": 0.372,
+      "progress": 0.522,
       "levelRole": null
     },
     {
