@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796727499318,
+  "updatedAt": 1796728099450,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://iowa-advance-spanking-rrp.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -477,7 +477,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-08",
       "messages": 3,
-      "voice": 60,
+      "voice": 325,
       "joins": 0,
       "members": 19
     }
@@ -569,7 +569,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100515785
+    "totalXp": 100515829
   },
   "leaderboard": [
     {
@@ -585,8 +585,8 @@ window.CAPY_DATA = {
     {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "level": 5,
-      "progress": 0.9853333333333333,
+      "level": 6,
+      "progress": 0.044,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
