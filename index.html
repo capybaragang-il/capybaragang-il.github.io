@@ -1913,7 +1913,7 @@ function renderSite() {
       const a = r.activity;
       body.append(el('h4', { text: '📊 הפעילות שלי בשבועיים האלה' }),
         el('p', { style: 'margin:0;color:var(--dim);font-size:14px', text: `מ־${dateIL(a.start)} • הדוח נשלח ב־${dateIL(a.end)}` }));
-      if (a.exempt) { body.append(el('p', { class: 'note', text: '👑 אתה בהנהלה, ולכן פטור מחובות הפעילות.' })); return; }
+      if (a.exempt) { body.append(el('p', { class: 'note', text: '✅ אתה פטור מחובות הפעילות.' })); return; }
       body.append(el('p', { style: 'margin:10px 0 0', text: `הדרגה שלך: ${a.rank}` }), meter('💬 הודעות', a.messages, a.needMessages), meter('🎙️ דקות בקול', a.voice, a.needVoice));
       const ok = a.messages >= a.needMessages && a.voice >= a.needVoice;
       body.append(el('span', { class: `pill ${ok ? 'ok' : 'warn'}`, text: ok ? '✅ עומד בחובות' : `⏳ חסר עוד ${fmt(Math.max(0, a.needMessages - a.messages))} הודעות ו־${fmt(Math.max(0, a.needVoice - a.voice))} דקות` }));
