@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796759908279,
+  "updatedAt": 1796760195499,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://mode-discounted-compared-pricing.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -478,8 +478,8 @@ window.CAPY_DATA = {
       "date": "2026-12-08",
       "messages": 8,
       "voice": 325,
-      "joins": 0,
-      "members": 19
+      "joins": 1,
+      "members": 20
     }
   ],
   "application": {
@@ -559,8 +559,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 21,
-    "humans": 19,
+    "members": 22,
+    "humans": 20,
     "boosts": 0,
     "boostTier": 0,
     "createdAt": 1792932931413,
