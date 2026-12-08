@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796766790768,
+  "updatedAt": 1796767390689,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://through-helmet-offer-matches.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -203,7 +203,7 @@ window.CAPY_DATA = {
       "text": "30 בדצמבר",
       "day": 30,
       "month": 12,
-      "daysLeft": 22
+      "daysLeft": 21
     },
     {
       "name": "yanyan_2014",
@@ -211,7 +211,7 @@ window.CAPY_DATA = {
       "text": "13 ביוני",
       "day": 13,
       "month": 6,
-      "daysLeft": 187
+      "daysLeft": 186
     },
     {
       "name": "STM | Dor The Boss",
@@ -219,7 +219,7 @@ window.CAPY_DATA = {
       "text": "23 ביוני",
       "day": 23,
       "month": 6,
-      "daysLeft": 197
+      "daysLeft": 196
     },
     {
       "name": "OW | teom",
@@ -227,7 +227,7 @@ window.CAPY_DATA = {
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
-      "daysLeft": 283
+      "daysLeft": 282
     },
     {
       "name": "OW | Amitos836",
@@ -235,7 +235,7 @@ window.CAPY_DATA = {
       "text": "29 באוקטובר",
       "day": 29,
       "month": 10,
-      "daysLeft": 325
+      "daysLeft": 324
     }
   ],
   "calendarBirthdays": [
@@ -271,13 +271,6 @@ window.CAPY_DATA = {
     }
   ],
   "charts": [
-    {
-      "date": "2026-11-09",
-      "messages": 0,
-      "voice": 0,
-      "joins": 0,
-      "members": 6
-    },
     {
       "date": "2026-11-10",
       "messages": 0,
@@ -479,6 +472,13 @@ window.CAPY_DATA = {
       "messages": 8,
       "voice": 325,
       "joins": 1,
+      "members": 20
+    },
+    {
+      "date": "2026-12-09",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
       "members": 20
     }
   ],
