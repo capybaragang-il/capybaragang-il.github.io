@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796733499653,
+  "updatedAt": 1796734101059,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://iowa-advance-spanking-rrp.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -476,7 +476,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-08",
-      "messages": 3,
+      "messages": 5,
       "voice": 325,
       "joins": 0,
       "members": 19
@@ -569,14 +569,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100515829
+    "totalXp": 100515835
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 44702,
-      "progress": 0.5182222222222223,
+      "progress": 0.5208888888888888,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
