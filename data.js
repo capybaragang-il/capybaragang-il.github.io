@@ -192,9 +192,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796756689080,
+  "updatedAt": 1796756941404,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://receives-unsubscribe-nights-wondering.trycloudflare.com",
+  "apiUrl": "https://holders-revision-determined-stuart.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -476,7 +476,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-08",
-      "messages": 5,
+      "messages": 8,
       "voice": 325,
       "joins": 0,
       "members": 19
@@ -569,14 +569,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100515835
+    "totalXp": 100515844
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 44702,
-      "progress": 0.5208888888888888,
+      "progress": 0.5222222222222223,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
