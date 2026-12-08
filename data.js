@@ -192,9 +192,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796655176121,
+  "updatedAt": 1796725347989,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://province-players-dock-democracy.trycloudflare.com",
+  "apiUrl": "https://cause-metres-frost-usually.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -203,7 +203,7 @@ window.CAPY_DATA = {
       "text": "30 בדצמבר",
       "day": 30,
       "month": 12,
-      "daysLeft": 23
+      "daysLeft": 22
     },
     {
       "name": "yanyan_2014",
@@ -211,7 +211,7 @@ window.CAPY_DATA = {
       "text": "13 ביוני",
       "day": 13,
       "month": 6,
-      "daysLeft": 188
+      "daysLeft": 187
     },
     {
       "name": "STM | Dor The Boss",
@@ -219,7 +219,7 @@ window.CAPY_DATA = {
       "text": "23 ביוני",
       "day": 23,
       "month": 6,
-      "daysLeft": 198
+      "daysLeft": 197
     },
     {
       "name": "OW | teom",
@@ -227,7 +227,7 @@ window.CAPY_DATA = {
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
-      "daysLeft": 284
+      "daysLeft": 283
     },
     {
       "name": "OW | Amitos836",
@@ -235,7 +235,7 @@ window.CAPY_DATA = {
       "text": "29 באוקטובר",
       "day": 29,
       "month": 10,
-      "daysLeft": 326
+      "daysLeft": 325
     }
   ],
   "calendarBirthdays": [
@@ -271,13 +271,6 @@ window.CAPY_DATA = {
     }
   ],
   "charts": [
-    {
-      "date": "2026-11-08",
-      "messages": 0,
-      "voice": 0,
-      "joins": 2,
-      "members": 6
-    },
     {
       "date": "2026-11-09",
       "messages": 0,
@@ -477,8 +470,15 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-07",
       "messages": 27,
-      "voice": 8202,
+      "voice": 9882,
       "joins": 1,
+      "members": 19
+    },
+    {
+      "date": "2026-12-08",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
       "members": 19
     }
   ],
@@ -569,7 +569,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100513987
+    "totalXp": 100514155
   },
   "leaderboard": [
     {
@@ -595,8 +595,8 @@ window.CAPY_DATA = {
     {
       "name": "SV | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "level": 2,
-      "progress": 0.882,
+      "level": 3,
+      "progress": 0.218,
       "levelRole": null
     },
     {
