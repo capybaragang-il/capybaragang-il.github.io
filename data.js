@@ -45,8 +45,8 @@ window.CAPY_DATA = {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
         "wins": 12,
-        "played": 17,
-        "rate": 0.7058823529411765,
+        "played": 18,
+        "rate": 0.6666666666666666,
         "fav": "עץ או פלי"
       },
       {
@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796732900088,
+  "updatedAt": 1796733499653,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://iowa-advance-spanking-rrp.trycloudflare.com",
   "clientId": "1563896983662366722",
