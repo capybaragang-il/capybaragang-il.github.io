@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796812689144,
+  "updatedAt": 1796813289574,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://bearing-singer-addressing-asus.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -476,7 +476,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-09",
-      "messages": 10,
+      "messages": 11,
       "voice": 0,
       "joins": 1,
       "members": 20
@@ -569,7 +569,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100519149
+    "totalXp": 100519152
   },
   "leaderboard": [
     {
@@ -606,7 +606,7 @@ window.CAPY_DATA = {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
       "level": 5,
-      "progress": 0.43333333333333335,
+      "progress": 0.43733333333333335,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
