@@ -1,27 +1,6 @@
 // נוצר אוטומטית ע"י הבוט (website-export.js) – לא לערוך ידנית
 window.CAPY_DATA = {
-  "updates": [
-    {
-      "id": "1577684910951370782",
-      "channel": "server-updates",
-      "author": "קפיברה מגניבה",
-      "avatar": "https://cdn.discordapp.com/avatars/1563896983662366722/7103cd809c7b9c104e928eb6e60db060.png?size=64",
-      "text": "# 🌐 לשרת יש אתר!\nפתחנו אתר רשמי ל־**Capybara Gang** 🦫\n\n🏆 טבלת ה־XP של השרת, מתעדכנת לבד\n🎁 הזוכים האחרונים בדרופים ובהגרלות\n🎓 כל הצוות של השרת\n🎮 כל מה שיש אצלנו: דרופים, הגרלות, ארקייד, רמות ועוד\n\n## 👉 [כנסו לאתר](https://capybaragang-il.github.io)\n\n-# הקישור תמיד נמצא גם ב־#（📖）server-info",
-      "image": null,
-      "at": 1796219794739,
-      "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577684910951370782"
-    },
-    {
-      "id": "1577309631779176599",
-      "channel": "server-updates",
-      "author": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
-      "text": "# 🎉 השרת נפתח רשמית!\n\nהיי לכולם 👋\nאחרי הרבה עבודה **Capybara Gang** סוף סוף פתוח, ואנחנו ממש שמחים שאתם פה 🦫\n\n\n## __**הגרלות בדרך 👀**__\nאנחנו כבר מתכננים לכם **הגרלות על המון דברים שווים** 🔥\nאז תישארו מעודכנים, יהיה שווה את זה\n\n## __**מחפשים צוות! 🛡️**__\nהשרת רק התחיל ואנחנו **צריכים אנשים שיעזרו לנו** \nאם אתם פעילים, אחראים ובא לכם להיות חלק מזה, תגישו בקשה ב־#（📝）staff-application ✍️\n\n## __**תזמינו חברים!**__\nכמה שיותר אנשים, ככה יותר כיף 😎\n**נשמח מאוד שתזמינו חברים** ותעזרו לנו לגדול 💪\n\n-# יש לכם רעיון לשרת? תכתבו לנו ב #（💡）server-ideas  אנחנו קוראים הכל ❤️\n||  & @server updates  ||",
-      "image": null,
-      "at": 1796130321212,
-      "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
-    }
-  ],
+  "updates": [],
   "events": [],
   "arcade": {
     "top": [
@@ -204,9 +183,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796827382014,
+  "updatedAt": 1796829753791,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://right-valves-blessed-speech.trycloudflare.com",
+  "apiUrl": "https://ronald-building-occupation-landscapes.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
