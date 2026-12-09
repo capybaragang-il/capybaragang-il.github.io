@@ -26,7 +26,7 @@ window.CAPY_DATA = {
     {
       "id": "giveaway:1580273276519841864",
       "date": "2026-12-10",
-      "time": "19:21",
+      "time": "19:22",
       "title": "הגרלה: הגרלה חדשה על  10 אלף XP🎉",
       "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
       "emoji": "🎉",
@@ -215,7 +215,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796845878120,
+  "updatedAt": 1796846478093,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://affiliate-fossil-horizon-reasoning.trycloudflare.com",
   "clientId": "1563896983662366722",
