@@ -192,9 +192,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796781190968,
+  "updatedAt": 1796803010206,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://through-helmet-offer-matches.trycloudflare.com",
+  "apiUrl": "https://treo-rica-inspiration-glance.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -471,15 +471,15 @@ window.CAPY_DATA = {
       "date": "2026-12-08",
       "messages": 8,
       "voice": 325,
-      "joins": 1,
-      "members": 20
+      "joins": 0,
+      "members": 19
     },
     {
       "date": "2026-12-09",
       "messages": 0,
       "voice": 0,
       "joins": 0,
-      "members": 20
+      "members": 19
     }
   ],
   "application": {
@@ -559,9 +559,9 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 22,
-    "humans": 20,
-    "boosts": 0,
+    "members": 21,
+    "humans": 19,
+    "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
     "staffCount": 8
@@ -569,7 +569,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100515844
+    "totalXp": 100518344
   },
   "leaderboard": [
     {
@@ -597,6 +597,16 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
       "level": 5,
       "progress": 0.6666666666666666,
+      "levelRole": {
+        "name": "Lvl 5 |  קפיברה מטימו",
+        "color": "#e56b14"
+      }
+    },
+    {
+      "name": "STM | Dor The Boss",
+      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+      "level": 5,
+      "progress": 0.009333333333333334,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -640,13 +650,6 @@ window.CAPY_DATA = {
     {
       "name": "MR | Noam_E",
       "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
-      "level": 0,
-      "progress": 0.024,
-      "levelRole": null
-    },
-    {
-      "name": "Co | 𝑅𝑜𝑒𝑒𝑚𝑎𝑛 龍",
-      "avatar": "https://cdn.discordapp.com/avatars/1171358160737542144/12c00731de3c5b276e52e3e5521e55ac.png?size=128",
       "level": 0,
       "progress": 0.024,
       "levelRole": null
