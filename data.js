@@ -204,14 +204,14 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796830877469,
+  "updatedAt": 1796831477457,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://affiliate-fossil-horizon-reasoning.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
       "name": "Mr. Bean",
-      "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/665a702979e99ea443f752c7eded4867.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/6c6a4d789eaff3814a3f6783b2c546b6.png?size=128",
       "text": "10 בדצמבר",
       "day": 10,
       "month": 12,
@@ -261,7 +261,7 @@ window.CAPY_DATA = {
   "calendarBirthdays": [
     {
       "name": "Mr. Bean",
-      "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/665a702979e99ea443f752c7eded4867.png?size=64",
+      "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/6c6a4d789eaff3814a3f6783b2c546b6.png?size=64",
       "day": 10,
       "month": 12
     },
