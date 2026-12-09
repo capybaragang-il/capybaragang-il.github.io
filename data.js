@@ -215,9 +215,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796849478208,
+  "updatedAt": 1796850282241,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://affiliate-fossil-horizon-reasoning.trycloudflare.com",
+  "apiUrl": "https://hunter-finished-perth-appeals.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -513,7 +513,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-09",
-      "messages": 17,
+      "messages": 18,
       "voice": 0,
       "joins": 2,
       "members": 21
@@ -606,14 +606,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100519414
+    "totalXp": 100519417
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 44702,
-      "progress": 0.708,
+      "progress": 0.7093333333333334,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
