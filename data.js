@@ -192,7 +192,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796803689060,
+  "updatedAt": 1796804288984,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://bearing-singer-addressing-asus.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -476,10 +476,10 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-09",
-      "messages": 8,
+      "messages": 9,
       "voice": 0,
-      "joins": 0,
-      "members": 19
+      "joins": 1,
+      "members": 20
     }
   ],
   "application": {
@@ -559,8 +559,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 21,
-    "humans": 19,
+    "members": 22,
+    "humans": 20,
     "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
@@ -569,7 +569,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100518368
+    "totalXp": 100518371
   },
   "leaderboard": [
     {
@@ -606,7 +606,7 @@ window.CAPY_DATA = {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
       "level": 5,
-      "progress": 0.029333333333333333,
+      "progress": 0.03333333333333333,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
