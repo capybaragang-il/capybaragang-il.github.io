@@ -37,16 +37,16 @@ window.CAPY_DATA = {
         "name": "STM | Dor The Boss",
         "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
         "wins": 13,
-        "played": 21,
-        "rate": 0.6190476190476191,
+        "played": 22,
+        "rate": 0.5909090909090909,
         "fav": "איקס עיגול"
       },
       {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
         "wins": 12,
-        "played": 18,
-        "rate": 0.6666666666666666,
+        "played": 19,
+        "rate": 0.631578947368421,
         "fav": "עץ או פלי"
       },
       {
@@ -56,6 +56,14 @@ window.CAPY_DATA = {
         "played": 3,
         "rate": 0.6666666666666666,
         "fav": "עץ או פלי"
+      },
+      {
+        "name": "THErealmor",
+        "avatar": "https://cdn.discordapp.com/avatars/1561061918116937744/c82b3fa769ed6e6ffdea579381ed5f5c.png?size=128",
+        "wins": 1,
+        "played": 1,
+        "rate": 1,
+        "fav": "מי האימפוסטר"
       },
       {
         "name": "VIP | ƳARIƝØS🔥",
@@ -115,7 +123,11 @@ window.CAPY_DATA = {
       {
         "type": "imp",
         "name": "מי האימפוסטר",
-        "champion": null
+        "champion": {
+          "name": "THErealmor",
+          "avatar": "https://cdn.discordapp.com/avatars/1561061918116937744/c82b3fa769ed6e6ffdea579381ed5f5c.png?size=128",
+          "wins": 1
+        }
       }
     ]
   },
@@ -192,7 +204,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796816889221,
+  "updatedAt": 1796817489808,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://bearing-singer-addressing-asus.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -476,7 +488,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-09",
-      "messages": 12,
+      "messages": 13,
       "voice": 0,
       "joins": 1,
       "members": 20
@@ -569,14 +581,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100519155
+    "totalXp": 100519408
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 44702,
-      "progress": 0.7053333333333334,
+      "progress": 0.7066666666666667,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -627,6 +639,13 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "THErealmor",
+      "avatar": "https://cdn.discordapp.com/avatars/1561061918116937744/c82b3fa769ed6e6ffdea579381ed5f5c.png?size=128",
+      "level": 0,
+      "progress": 0.5,
+      "levelRole": null
+    },
+    {
       "name": "STM | Nil",
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/eeea4d94c5cb06988bcfaca263cffa86.png?size=128",
       "level": 0,
@@ -645,13 +664,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1168896519114592307/7fbe33d3c9be3f5a54c4c61ad9a5b702.png?size=128",
       "level": 0,
       "progress": 0.084,
-      "levelRole": null
-    },
-    {
-      "name": "MR | Noam_E",
-      "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
-      "level": 0,
-      "progress": 0.024,
       "levelRole": null
     }
   ],
