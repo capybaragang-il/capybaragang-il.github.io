@@ -204,9 +204,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796821689754,
+  "updatedAt": 1796822497714,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://bearing-singer-addressing-asus.trycloudflare.com",
+  "apiUrl": "https://there-disciplinary-gen-euro.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
