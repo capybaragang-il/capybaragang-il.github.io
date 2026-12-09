@@ -1,6 +1,27 @@
 // נוצר אוטומטית ע"י הבוט (website-export.js) – לא לערוך ידנית
 window.CAPY_DATA = {
-  "updates": [],
+  "updates": [
+    {
+      "id": "1577684910951370782",
+      "channel": "server-updates",
+      "author": "קפיברה מגניבה",
+      "avatar": "https://cdn.discordapp.com/avatars/1563896983662366722/7103cd809c7b9c104e928eb6e60db060.png?size=64",
+      "text": "# 🌐 לשרת יש אתר!\nפתחנו אתר רשמי ל־**Capybara Gang** 🦫\n\n🏆 טבלת ה־XP של השרת, מתעדכנת לבד\n🎁 הזוכים האחרונים בדרופים ובהגרלות\n🎓 כל הצוות של השרת\n🎮 כל מה שיש אצלנו: דרופים, הגרלות, ארקייד, רמות ועוד\n\n## 👉 [כנסו לאתר](https://capybaragang-il.github.io)\n\n-# הקישור תמיד נמצא גם ב־#（📖）server-info",
+      "image": null,
+      "at": 1796219794739,
+      "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577684910951370782"
+    },
+    {
+      "id": "1577309631779176599",
+      "channel": "server-updates",
+      "author": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
+      "text": "# 🎉 השרת נפתח רשמית!\n\nהיי לכולם 👋\nאחרי הרבה עבודה **Capybara Gang** סוף סוף פתוח, ואנחנו ממש שמחים שאתם פה 🦫\n\n\n## __**הגרלות בדרך 👀**__\nאנחנו כבר מתכננים לכם **הגרלות על המון דברים שווים** 🔥\nאז תישארו מעודכנים, יהיה שווה את זה\n\n## __**מחפשים צוות! 🛡️**__\nהשרת רק התחיל ואנחנו **צריכים אנשים שיעזרו לנו** \nאם אתם פעילים, אחראים ובא לכם להיות חלק מזה, תגישו בקשה ב־#（📝）staff-application ✍️\n\n## __**תזמינו חברים!**__\nכמה שיותר אנשים, ככה יותר כיף 😎\n**נשמח מאוד שתזמינו חברים** ותעזרו לנו לגדול 💪\n\n-# יש לכם רעיון לשרת? תכתבו לנו ב #（💡）server-ideas  אנחנו קוראים הכל ❤️\n||  & @server updates  ||",
+      "image": null,
+      "at": 1796130321212,
+      "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
+    }
+  ],
   "events": [],
   "arcade": {
     "top": [
@@ -183,11 +204,19 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796829753791,
+  "updatedAt": 1796829982253,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://ronald-building-occupation-landscapes.trycloudflare.com",
+  "apiUrl": "https://affiliate-fossil-horizon-reasoning.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
+    {
+      "name": "Mr. Bean",
+      "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/665a702979e99ea443f752c7eded4867.png?size=128",
+      "text": "10 בדצמבר",
+      "day": 10,
+      "month": 12,
+      "daysLeft": 1
+    },
     {
       "name": "VIP | ƳARIƝØS🔥",
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
@@ -230,6 +259,12 @@ window.CAPY_DATA = {
     }
   ],
   "calendarBirthdays": [
+    {
+      "name": "Mr. Bean",
+      "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/665a702979e99ea443f752c7eded4867.png?size=64",
+      "day": 10,
+      "month": 12
+    },
     {
       "name": "VIP | ƳARIƝØS🔥",
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=64",
@@ -467,7 +502,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-09",
-      "messages": 13,
+      "messages": 17,
       "voice": 0,
       "joins": 1,
       "members": 20
@@ -560,14 +595,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100519408
+    "totalXp": 100519414
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 44702,
-      "progress": 0.7066666666666667,
+      "progress": 0.708,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
