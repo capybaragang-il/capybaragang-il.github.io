@@ -192,9 +192,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796803017557,
+  "updatedAt": 1796803395793,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://treo-rica-inspiration-glance.trycloudflare.com",
+  "apiUrl": "https://bearing-singer-addressing-asus.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -476,7 +476,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-09",
-      "messages": 0,
+      "messages": 8,
       "voice": 0,
       "joins": 0,
       "members": 19
@@ -569,14 +569,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100518344
+    "totalXp": 100518368
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 44702,
-      "progress": 0.5222222222222223,
+      "progress": 0.5262222222222223,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -606,7 +606,7 @@ window.CAPY_DATA = {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
       "level": 5,
-      "progress": 0.009333333333333334,
+      "progress": 0.029333333333333333,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
