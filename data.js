@@ -204,9 +204,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796824720306,
+  "updatedAt": 1796825286306,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://pac-jewish-owner-rio.trycloudflare.com",
+  "apiUrl": "https://right-valves-blessed-speech.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
