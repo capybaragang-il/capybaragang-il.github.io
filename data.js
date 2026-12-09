@@ -204,7 +204,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796826781785,
+  "updatedAt": 1796827382014,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://right-valves-blessed-speech.trycloudflare.com",
   "clientId": "1563896983662366722",
