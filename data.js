@@ -22,7 +22,18 @@ window.CAPY_DATA = {
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "giveaway:1580273276519841864",
+      "date": "2026-12-10",
+      "time": "19:21",
+      "title": "הגרלה: הגרלה חדשה על  10 אלף XP🎉",
+      "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
+      "emoji": "🎉",
+      "visibility": "public",
+      "auto": true
+    }
+  ],
   "arcade": {
     "top": [
       {
@@ -204,7 +215,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796836877767,
+  "updatedAt": 1796837477872,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://affiliate-fossil-horizon-reasoning.trycloudflare.com",
   "clientId": "1563896983662366722",
