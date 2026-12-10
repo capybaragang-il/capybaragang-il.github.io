@@ -204,7 +204,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796923778867,
+  "updatedAt": 1796924381023,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://hunter-finished-perth-appeals.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -502,7 +502,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-10",
-      "messages": 1,
+      "messages": 3,
       "voice": 0,
       "joins": 0,
       "members": 21
@@ -595,17 +595,27 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 100529420
+    "totalXp": 100529426
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 44707,
-      "progress": 0.15511111111111112,
+      "level": 44702,
+      "progress": 0.7133333333333334,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
+      }
+    },
+    {
+      "name": "STM | Dor The Boss",
+      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+      "level": 16,
+      "progress": 0.581,
+      "levelRole": {
+        "name": "Lvl 10 | קפיברה אלפא",
+        "color": "#178eb0"
       }
     },
     {
@@ -623,16 +633,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
       "level": 5,
       "progress": 0.6666666666666666,
-      "levelRole": {
-        "name": "Lvl 5 |  קפיברה מטימו",
-        "color": "#e56b14"
-      }
-    },
-    {
-      "name": "STM | Dor The Boss",
-      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "level": 5,
-      "progress": 0.44133333333333336,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -789,7 +789,7 @@ window.CAPY_DATA = {
       "title": "הגרלה",
       "prize": "הגרלה חדשה על  10 אלף XP🎉",
       "names": [
-        "OW | teom"
+        "STM | Dor The Boss"
       ],
       "at": 1796923338421
     },
