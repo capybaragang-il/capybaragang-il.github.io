@@ -204,9 +204,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796937113005,
+  "updatedAt": 1796937669948,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://troops-successful-dna-dakota.trycloudflare.com",
+  "apiUrl": "https://passage-logan-aerospace-authors.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -502,7 +502,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-10",
-      "messages": 3,
+      "messages": 5,
       "voice": 0,
       "joins": 0,
       "members": 21
@@ -595,7 +595,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 21128
+    "totalXp": 21135
   },
   "leaderboard": [
     {
