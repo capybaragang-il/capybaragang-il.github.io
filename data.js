@@ -22,18 +22,7 @@ window.CAPY_DATA = {
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
     }
   ],
-  "events": [
-    {
-      "id": "giveaway:1580273276519841864",
-      "date": "2026-12-10",
-      "time": "19:22",
-      "title": "הגרלה: הגרלה חדשה על  10 אלף XP🎉",
-      "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
-      "emoji": "🎉",
-      "visibility": "public",
-      "auto": true
-    }
-  ],
+  "events": [],
   "arcade": {
     "top": [
       {
@@ -215,7 +204,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796923178822,
+  "updatedAt": 1796923778867,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://hunter-finished-perth-appeals.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -605,15 +594,15 @@ window.CAPY_DATA = {
   },
   "stats": {
     "drops": 30,
-    "giveaways": 10,
-    "totalXp": 100519420
+    "giveaways": 11,
+    "totalXp": 100529420
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 44702,
-      "progress": 0.7106666666666667,
+      "level": 44707,
+      "progress": 0.15511111111111112,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -796,6 +785,15 @@ window.CAPY_DATA = {
   ],
   "winners": [
     {
+      "kind": "giveaway",
+      "title": "הגרלה",
+      "prize": "הגרלה חדשה על  10 אלף XP🎉",
+      "names": [
+        "OW | teom"
+      ],
+      "at": 1796923338421
+    },
+    {
       "kind": "drop",
       "title": "מירוץ קפיברות",
       "prize": "500 XP",
@@ -858,15 +856,6 @@ window.CAPY_DATA = {
         "STM | Dor The Boss"
       ],
       "at": 1796212241552
-    },
-    {
-      "kind": "drop",
-      "title": "מירוץ קפיברות",
-      "prize": "5,000 XP",
-      "names": [
-        "VIP | ƳARIƝØS🔥"
-      ],
-      "at": 1796206173115
     }
   ]
 };
