@@ -204,7 +204,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796941608873,
+  "updatedAt": 1796942208635,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://casa-poly-air-cells.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -595,14 +595,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 42692
+    "totalXp": 48083
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 24,
-      "progress": 0.2512,
+      "level": 28,
+      "progress": 0.564,
       "levelRole": {
         "name": "Lvl 20 | איש הקפיברות",
         "color": "#fa070b"
