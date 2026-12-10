@@ -204,9 +204,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796937680200,
+  "updatedAt": 1796937801263,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://passage-logan-aerospace-authors.trycloudflare.com",
+  "apiUrl": "https://gamecube-nothing-kilometers-midnight.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
