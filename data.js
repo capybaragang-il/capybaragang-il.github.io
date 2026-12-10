@@ -215,7 +215,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796887777616,
+  "updatedAt": 1796888377702,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://hunter-finished-perth-appeals.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -513,7 +513,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-10",
-      "messages": 0,
+      "messages": 1,
       "voice": 0,
       "joins": 0,
       "members": 21
@@ -606,14 +606,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 10,
-    "totalXp": 100519417
+    "totalXp": 100519420
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 44702,
-      "progress": 0.7093333333333334,
+      "progress": 0.7106666666666667,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
