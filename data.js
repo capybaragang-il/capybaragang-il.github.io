@@ -204,9 +204,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796940533568,
+  "updatedAt": 1796941323976,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://investigator-santa-soonest-answered.trycloudflare.com",
+  "apiUrl": "https://casa-poly-air-cells.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -502,7 +502,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-11",
-      "messages": 0,
+      "messages": 3,
       "voice": 0,
       "joins": 0,
       "members": 21
@@ -595,9 +595,19 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 21135
+    "totalXp": 42692
   },
   "leaderboard": [
+    {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "level": 24,
+      "progress": 0.2512,
+      "levelRole": {
+        "name": "Lvl 20 | איש הקפיברות",
+        "color": "#fa070b"
+      }
+    },
     {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
@@ -668,13 +678,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1168896519114592307/7fbe33d3c9be3f5a54c4c61ad9a5b702.png?size=128",
       "level": 0,
       "progress": 0.084,
-      "levelRole": null
-    },
-    {
-      "name": "MR | Noam_E",
-      "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
-      "level": 0,
-      "progress": 0.024,
       "levelRole": null
     }
   ],
