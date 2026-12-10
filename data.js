@@ -204,7 +204,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796933979215,
+  "updatedAt": 1796934578215,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://hunter-finished-perth-appeals.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -595,7 +595,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 20821
+    "totalXp": 21128
   },
   "leaderboard": [
     {
@@ -632,7 +632,7 @@ window.CAPY_DATA = {
       "name": "VIP | ƳARIƝØS🔥",
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
       "level": 1,
-      "progress": 0.172,
+      "progress": 0.786,
       "levelRole": null
     },
     {
