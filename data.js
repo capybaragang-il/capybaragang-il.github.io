@@ -214,9 +214,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797005453347,
+  "updatedAt": 1797006338148,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://deal-varies-fluid-minutes.trycloudflare.com",
+  "apiUrl": "https://rand-lifetime-property-details.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
