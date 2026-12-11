@@ -2,6 +2,16 @@
 window.CAPY_DATA = {
   "updates": [
     {
+      "id": "1580902155257253929",
+      "channel": "server-updates",
+      "author": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
+      "text": "# __הוספנו בלאק גק לשרת🃏__\n\nהוספנו משחק בלאק גק לשרת \nמוזמנים לשחק בחדר של ה #（🕹️）arcade  וכל ההסבר מכה לכם שם \n\n#- רוצו לשחק, לצבור XP ולהתקדם בדרגות!",
+      "image": null,
+      "at": 1796986845555,
+      "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1580902155257253929"
+    },
+    {
       "id": "1577684910951370782",
       "channel": "server-updates",
       "author": "קפיברה מגניבה",
@@ -204,7 +214,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796986253001,
+  "updatedAt": 1796986853002,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://deal-varies-fluid-minutes.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -502,7 +512,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-11",
-      "messages": 3,
+      "messages": 5,
       "voice": 0,
       "joins": 1,
       "members": 22
@@ -595,7 +605,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 40070
+    "totalXp": 40076
   },
   "leaderboard": [
     {
@@ -612,7 +622,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 18,
-      "progress": 0.967,
+      "progress": 0.973,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
