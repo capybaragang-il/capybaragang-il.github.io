@@ -2,6 +2,16 @@
 window.CAPY_DATA = {
   "updates": [
     {
+      "id": "1580990472480890881",
+      "channel": "server-updates",
+      "author": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
+      "text": "# היי , השרת שלנו נכנס לסרבר ליסט רוצו להצביע\n**השרת שלנו נכנס לרשימת השרתים המובילים ב - `Server List IL`**\n\nואנחנו צריכים את עזרתכם כדי להגיע למקום הראשון! `🥇`\nאיך אתם יכולים לעזור? היכנסו לשרת הדיסקורד שלהם והצביעו לשרת שלנו – __כל הצבעה נחשבת!__\n\n__מה מחכה לכם בשרת?__\n> .מגוון שרתי פייבאם\n> .קהילות וחניות מכל הסוגים\n> !הגרלות שבועיות ופרסים שווים\n\nלכניסה והצבעה - https://discord.gg/Uj6gtg9NV5",
+      "image": null,
+      "at": 1797007902022,
+      "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1580990472480890881"
+    },
+    {
       "id": "1580902155257253929",
       "channel": "server-updates",
       "author": "OW | teom",
@@ -214,7 +224,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797007832642,
+  "updatedAt": 1797008433562,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://rand-lifetime-property-details.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -512,7 +522,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-11",
-      "messages": 11,
+      "messages": 12,
       "voice": 0,
       "joins": 1,
       "members": 22
@@ -605,7 +615,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 300470
+    "totalXp": 300473
   },
   "leaderboard": [
     {
@@ -649,7 +659,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 1,
-      "progress": 0.018,
+      "progress": 0.024,
       "levelRole": null
     },
     {
