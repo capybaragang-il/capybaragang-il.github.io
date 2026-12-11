@@ -204,7 +204,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796985054707,
+  "updatedAt": 1796985652865,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://deal-varies-fluid-minutes.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -595,19 +595,9 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 51964
+    "totalXp": 40070
   },
   "leaderboard": [
-    {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 28,
-      "progress": 0.564,
-      "levelRole": {
-        "name": "Lvl 20 | איש הקפיברות",
-        "color": "#fa070b"
-      }
-    },
     {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
@@ -616,6 +606,16 @@ window.CAPY_DATA = {
       "levelRole": {
         "name": "Lvl 20 | איש הקפיברות",
         "color": "#fa070b"
+      }
+    },
+    {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "level": 18,
+      "progress": 0.967,
+      "levelRole": {
+        "name": "Lvl 10 | קפיברה אלפא",
+        "color": "#178eb0"
       }
     },
     {
@@ -667,17 +667,17 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "OW | Amitos836",
-      "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
-      "level": 0,
-      "progress": 0.312,
-      "levelRole": null
-    },
-    {
       "name": "tdiwayne",
       "avatar": "https://cdn.discordapp.com/avatars/1168896519114592307/7fbe33d3c9be3f5a54c4c61ad9a5b702.png?size=128",
       "level": 0,
       "progress": 0.084,
+      "levelRole": null
+    },
+    {
+      "name": "MR | Noam_E",
+      "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
+      "level": 0,
+      "progress": 0.024,
       "levelRole": null
     }
   ],
