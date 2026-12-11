@@ -224,9 +224,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797017124499,
+  "updatedAt": 1797017447225,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://background-manhattan-bunny-clubs.trycloudflare.com",
+  "apiUrl": "https://picture-bunch-arrived-getting.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
