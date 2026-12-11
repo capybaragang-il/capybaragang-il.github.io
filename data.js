@@ -46,9 +46,9 @@ window.CAPY_DATA = {
       {
         "name": "STM | Dor The Boss",
         "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-        "wins": 15,
-        "played": 25,
-        "rate": 0.6,
+        "wins": 19,
+        "played": 29,
+        "rate": 0.6551724137931034,
         "fav": "איקס עיגול"
       },
       {
@@ -91,7 +91,7 @@ window.CAPY_DATA = {
         "champion": {
           "name": "STM | Dor The Boss",
           "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-          "wins": 14
+          "wins": 18
         }
       },
       {
@@ -214,7 +214,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796990453086,
+  "updatedAt": 1796991052828,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://deal-varies-fluid-minutes.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -512,7 +512,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-11",
-      "messages": 5,
+      "messages": 8,
       "voice": 0,
       "joins": 1,
       "members": 22
@@ -605,17 +605,17 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 40076
+    "totalXp": 223911
   },
   "leaderboard": [
     {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "level": 20,
-      "progress": 0.3696,
+      "level": 121,
+      "progress": 0.3542222222222222,
       "levelRole": {
-        "name": "Lvl 20 | איש הקפיברות",
-        "color": "#fa070b"
+        "name": "Lvl 100 | מלך הקפיברות",
+        "color": "#119cff"
       }
     },
     {
