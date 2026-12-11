@@ -6,7 +6,7 @@ window.CAPY_DATA = {
       "channel": "server-updates",
       "author": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
-      "text": "# __הוספנו בלאק גק לשרת🃏__\n\nהוספנו משחק בלאק גק לשרת \nמוזמנים לשחק בחדר של ה #（🕹️）arcade  וכל ההסבר מכה לכם שם \n\n#- רוצו לשחק, לצבור XP ולהתקדם בדרגות!",
+      "text": "# __הוספנו בלאק גק לשרת🃏__\n\nהוספנו משחק בלאק גק לשרת \nמוזמנים לשחק בחדר של ה #（🕹️）arcade  וכל ההסבר מכה לכם שם \n\n-# רוצו לשחק, לצבור XP ולהתקדם בדרגות!",
       "image": null,
       "at": 1796986845555,
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1580902155257253929"
@@ -214,7 +214,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796986853002,
+  "updatedAt": 1796987452720,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://deal-varies-fluid-minutes.trycloudflare.com",
   "clientId": "1563896983662366722",
