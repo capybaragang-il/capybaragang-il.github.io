@@ -224,7 +224,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797024193884,
+  "updatedAt": 1797024793669,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://simpson-silly-viewer-visibility.trycloudflare.com",
   "clientId": "1563896983662366722",
