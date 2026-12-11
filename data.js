@@ -54,9 +54,9 @@ window.CAPY_DATA = {
       {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-        "wins": 12,
-        "played": 19,
-        "rate": 0.631578947368421,
+        "wins": 13,
+        "played": 21,
+        "rate": 0.6190476190476191,
         "fav": "עץ או פלי"
       },
       {
@@ -214,7 +214,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1796992253400,
+  "updatedAt": 1796992852936,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://deal-varies-fluid-minutes.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -605,7 +605,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 223911
+    "totalXp": 209688
   },
   "leaderboard": [
     {
@@ -616,16 +616,6 @@ window.CAPY_DATA = {
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
-      }
-    },
-    {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 18,
-      "progress": 0.973,
-      "levelRole": {
-        "name": "Lvl 10 | קפיברה אלפא",
-        "color": "#178eb0"
       }
     },
     {
@@ -647,6 +637,13 @@ window.CAPY_DATA = {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
       }
+    },
+    {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "level": 2,
+      "progress": 0,
+      "levelRole": null
     },
     {
       "name": "VIP | ƳARIƝØS🔥",
