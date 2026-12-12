@@ -57,8 +57,8 @@ window.CAPY_DATA = {
         "name": "STM | Dor The Boss",
         "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
         "wins": 20,
-        "played": 30,
-        "rate": 0.6666666666666666,
+        "played": 31,
+        "rate": 0.6451612903225806,
         "fav": "איקס עיגול"
       },
       {
@@ -224,7 +224,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797070208428,
+  "updatedAt": 1797070808591,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://explains-male-guest-add.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -615,17 +615,17 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 302370
+    "totalXp": 119804
   },
   "leaderboard": [
     {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "level": 162,
-      "progress": 0.04711111111111111,
+      "level": 78,
+      "progress": 0.52,
       "levelRole": {
-        "name": "Lvl 100 | מלך הקפיברות",
-        "color": "#119cff"
+        "name": "Lvl 75 | קפיברה ראשית",
+        "color": "#cc18fa"
       }
     },
     {
