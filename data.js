@@ -224,7 +224,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797112526341,
+  "updatedAt": 1797113126408,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://unified-karl-tall-interview.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -235,7 +235,7 @@ window.CAPY_DATA = {
       "text": "30 בדצמבר",
       "day": 30,
       "month": 12,
-      "daysLeft": 18
+      "daysLeft": 17
     },
     {
       "name": "yanyan_2014",
@@ -243,7 +243,7 @@ window.CAPY_DATA = {
       "text": "13 ביוני",
       "day": 13,
       "month": 6,
-      "daysLeft": 183
+      "daysLeft": 182
     },
     {
       "name": "STM | Dor The Boss",
@@ -251,7 +251,7 @@ window.CAPY_DATA = {
       "text": "23 ביוני",
       "day": 23,
       "month": 6,
-      "daysLeft": 193
+      "daysLeft": 192
     },
     {
       "name": "OW | teom",
@@ -259,7 +259,7 @@ window.CAPY_DATA = {
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
-      "daysLeft": 279
+      "daysLeft": 278
     },
     {
       "name": "OW | Amitos836",
@@ -267,7 +267,7 @@ window.CAPY_DATA = {
       "text": "29 באוקטובר",
       "day": 29,
       "month": 10,
-      "daysLeft": 321
+      "daysLeft": 320
     },
     {
       "name": "Mr. Bean",
@@ -275,7 +275,7 @@ window.CAPY_DATA = {
       "text": "10 בדצמבר",
       "day": 10,
       "month": 12,
-      "daysLeft": 363
+      "daysLeft": 362
     }
   ],
   "calendarBirthdays": [
@@ -317,13 +317,6 @@ window.CAPY_DATA = {
     }
   ],
   "charts": [
-    {
-      "date": "2026-11-13",
-      "messages": 38,
-      "voice": 0,
-      "joins": 0,
-      "members": 8
-    },
     {
       "date": "2026-11-14",
       "messages": 7,
@@ -523,6 +516,13 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-12",
       "messages": 19,
+      "voice": 0,
+      "joins": 0,
+      "members": 22
+    },
+    {
+      "date": "2026-12-13",
+      "messages": 0,
       "voice": 0,
       "joins": 0,
       "members": 22
