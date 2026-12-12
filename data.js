@@ -224,7 +224,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797064394390,
+  "updatedAt": 1797064994636,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://simpson-silly-viewer-visibility.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -522,7 +522,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-12",
-      "messages": 17,
+      "messages": 18,
       "voice": 0,
       "joins": 0,
       "members": 22
@@ -615,7 +615,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 300777
+    "totalXp": 300780
   },
   "leaderboard": [
     {
@@ -659,7 +659,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 1,
-      "progress": 0.054,
+      "progress": 0.06,
       "levelRole": null
     },
     {
