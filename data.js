@@ -224,7 +224,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797069322471,
+  "updatedAt": 1797069608544,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://explains-male-guest-add.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -615,7 +615,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 301310
+    "totalXp": 302370
   },
   "leaderboard": [
     {
@@ -651,8 +651,8 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 2,
-      "progress": 0.12,
+      "level": 4,
+      "progress": 0.24,
       "levelRole": null
     },
     {
