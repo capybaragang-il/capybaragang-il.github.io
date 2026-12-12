@@ -57,8 +57,8 @@ window.CAPY_DATA = {
         "name": "STM | Dor The Boss",
         "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
         "wins": 20,
-        "played": 31,
-        "rate": 0.6451612903225806,
+        "played": 33,
+        "rate": 0.6060606060606061,
         "fav": "איקס עיגול"
       },
       {
@@ -224,7 +224,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797070808591,
+  "updatedAt": 1797071408784,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://explains-male-guest-add.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -615,19 +615,9 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 119804
+    "totalXp": 10714
   },
   "leaderboard": [
-    {
-      "name": "STM | Dor The Boss",
-      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "level": 78,
-      "progress": 0.52,
-      "levelRole": {
-        "name": "Lvl 75 | קפיברה ראשית",
-        "color": "#cc18fa"
-      }
-    },
     {
       "name": "CA | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
@@ -652,7 +642,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 4,
-      "progress": 0.24,
+      "progress": 0.54,
       "levelRole": null
     },
     {
@@ -667,6 +657,13 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1329509296295247943/1dcf250dc7f159f86b0749bd90374f7c.png?size=128",
       "level": 0,
       "progress": 0.646,
+      "levelRole": null
+    },
+    {
+      "name": "STM | Dor The Boss",
+      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+      "level": 0,
+      "progress": 0.6,
       "levelRole": null
     },
     {
