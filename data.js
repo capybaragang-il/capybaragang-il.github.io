@@ -224,7 +224,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797079808898,
+  "updatedAt": 1797080408768,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://explains-male-guest-add.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -675,7 +675,7 @@ window.CAPY_DATA = {
     },
     {
       "name": "AR | Nil",
-      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/eeea4d94c5cb06988bcfaca263cffa86.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/57fe5bb8d773cced8351d344700df94e.png?size=128",
       "level": 0,
       "progress": 0.496,
       "levelRole": null
@@ -768,7 +768,7 @@ window.CAPY_DATA = {
         },
         {
           "name": "AR | Nil",
-          "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/eeea4d94c5cb06988bcfaca263cffa86.png?size=128",
+          "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/57fe5bb8d773cced8351d344700df94e.png?size=128",
           "role": "Advicator",
           "color": "#2493db"
         }
