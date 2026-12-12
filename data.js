@@ -224,7 +224,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797063194105,
+  "updatedAt": 1797063794795,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://simpson-silly-viewer-visibility.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -522,7 +522,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-12",
-      "messages": 0,
+      "messages": 2,
       "voice": 0,
       "joins": 0,
       "members": 22
@@ -615,14 +615,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 300476
+    "totalXp": 300482
   },
   "leaderboard": [
     {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
       "level": 161,
-      "progress": 0.92,
+      "progress": 0.9226666666666666,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
