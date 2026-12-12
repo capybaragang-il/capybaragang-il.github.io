@@ -224,7 +224,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797109526485,
+  "updatedAt": 1797110126826,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://unified-karl-tall-interview.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -522,7 +522,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-12",
-      "messages": 18,
+      "messages": 19,
       "voice": 0,
       "joins": 0,
       "members": 22
@@ -615,7 +615,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 10714
+    "totalXp": 10717
   },
   "leaderboard": [
     {
@@ -642,7 +642,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 4,
-      "progress": 0.54,
+      "progress": 0.546,
       "levelRole": null
     },
     {
