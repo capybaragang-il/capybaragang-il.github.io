@@ -224,11 +224,19 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797125726768,
+  "updatedAt": 1797126326867,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://unified-karl-tall-interview.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
+    {
+      "name": "alinnn",
+      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/69d80b93d1e9b21144a16570a51d6d86.png?size=128",
+      "text": "14 בדצמבר",
+      "day": 14,
+      "month": 12,
+      "daysLeft": 1
+    },
     {
       "name": "VIP | ƳARIƝØS🔥",
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
@@ -279,6 +287,12 @@ window.CAPY_DATA = {
     }
   ],
   "calendarBirthdays": [
+    {
+      "name": "alinnn",
+      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/69d80b93d1e9b21144a16570a51d6d86.png?size=64",
+      "day": 14,
+      "month": 12
+    },
     {
       "name": "VIP | ƳARIƝØS🔥",
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=64",
