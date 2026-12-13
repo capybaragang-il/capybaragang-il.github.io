@@ -245,7 +245,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797178409228,
+  "updatedAt": 1797179009234,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://shares-secrets-democrat-divided.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -558,9 +558,9 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-13",
       "messages": 42,
-      "voice": 0,
-      "joins": 6,
-      "members": 28
+      "voice": 11,
+      "joins": 7,
+      "members": 29
     }
   ],
   "application": {
@@ -640,8 +640,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 30,
-    "humans": 28,
+    "members": 31,
+    "humans": 29,
     "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
@@ -650,14 +650,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 14975
+    "totalXp": 15225
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 7,
-      "progress": 0.7706666666666667,
+      "level": 8,
+      "progress": 0.104,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
