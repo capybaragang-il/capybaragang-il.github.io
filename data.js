@@ -245,7 +245,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797164127129,
+  "updatedAt": 1797164727857,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://unified-karl-tall-interview.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -557,10 +557,10 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-13",
-      "messages": 34,
+      "messages": 42,
       "voice": 0,
-      "joins": 3,
-      "members": 25
+      "joins": 4,
+      "members": 26
     }
   ],
   "application": {
@@ -640,8 +640,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 27,
-    "humans": 25,
+    "members": 28,
+    "humans": 26,
     "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
@@ -650,14 +650,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 16722
+    "totalXp": 14225
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 7,
-      "progress": 0.7666666666666667,
+      "progress": 0.7706666666666667,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -678,16 +678,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
       "level": 5,
       "progress": 0.6666666666666666,
-      "levelRole": {
-        "name": "Lvl 5 |  קפיברה מטימו",
-        "color": "#e56b14"
-      }
-    },
-    {
-      "name": "STM | Dor The Boss",
-      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "level": 5,
-      "progress": 0.3333333333333333,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -731,6 +721,13 @@ window.CAPY_DATA = {
     {
       "name": "MR | Noam_E",
       "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
+      "level": 0,
+      "progress": 0.024,
+      "levelRole": null
+    },
+    {
+      "name": "Co | 𝑅𝑜𝑒𝑒𝑚𝑎𝑛 龍",
+      "avatar": "https://cdn.discordapp.com/avatars/1171358160737542144/12c00731de3c5b276e52e3e5521e55ac.png?size=128",
       "level": 0,
       "progress": 0.024,
       "levelRole": null
