@@ -245,7 +245,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797164727857,
+  "updatedAt": 1797165328796,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://unified-karl-tall-interview.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -559,8 +559,8 @@ window.CAPY_DATA = {
       "date": "2026-12-13",
       "messages": 42,
       "voice": 0,
-      "joins": 4,
-      "members": 26
+      "joins": 5,
+      "members": 27
     }
   ],
   "application": {
@@ -640,8 +640,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 28,
-    "humans": 26,
+    "members": 29,
+    "humans": 27,
     "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
@@ -650,7 +650,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 14225
+    "totalXp": 14475
   },
   "leaderboard": [
     {
@@ -705,6 +705,13 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "YT | ELX_IL",
+      "avatar": "https://cdn.discordapp.com/avatars/955131587471761458/3edcfa61746bf1d022871df5248346c4.png?size=128",
+      "level": 0,
+      "progress": 0.5,
+      "levelRole": null
+    },
+    {
       "name": "AR | Nil",
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/57fe5bb8d773cced8351d344700df94e.png?size=128",
       "level": 0,
@@ -721,13 +728,6 @@ window.CAPY_DATA = {
     {
       "name": "MR | Noam_E",
       "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
-      "level": 0,
-      "progress": 0.024,
-      "levelRole": null
-    },
-    {
-      "name": "Co | 𝑅𝑜𝑒𝑒𝑚𝑎𝑛 龍",
-      "avatar": "https://cdn.discordapp.com/avatars/1171358160737542144/12c00731de3c5b276e52e3e5521e55ac.png?size=128",
       "level": 0,
       "progress": 0.024,
       "levelRole": null
