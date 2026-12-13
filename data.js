@@ -56,7 +56,7 @@ window.CAPY_DATA = {
     {
       "id": "giveaway:1581623718403121234",
       "date": "2026-12-15",
-      "time": "12:47",
+      "time": "14:58",
       "title": "הגרלה: הגרלה חדשה על משתמש נטפליקס",
       "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
       "emoji": "🎉",
@@ -245,9 +245,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797166527853,
+  "updatedAt": 1797166714383,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://unified-karl-tall-interview.trycloudflare.com",
+  "apiUrl": "https://shares-secrets-democrat-divided.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
