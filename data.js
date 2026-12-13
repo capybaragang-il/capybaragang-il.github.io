@@ -224,7 +224,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797152127403,
+  "updatedAt": 1797152727683,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://unified-karl-tall-interview.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -536,10 +536,10 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-13",
-      "messages": 30,
+      "messages": 31,
       "voice": 0,
-      "joins": 2,
-      "members": 24
+      "joins": 3,
+      "members": 25
     }
   ],
   "application": {
@@ -619,8 +619,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 26,
-    "humans": 24,
+    "members": 27,
+    "humans": 25,
     "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
@@ -629,7 +629,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 13760
+    "totalXp": 14013
   },
   "leaderboard": [
     {
