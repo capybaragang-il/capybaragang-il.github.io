@@ -234,7 +234,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797158127898,
+  "updatedAt": 1797158729873,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://unified-karl-tall-interview.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -639,7 +639,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 14022
+    "totalXp": 16472
   },
   "leaderboard": [
     {
@@ -673,6 +673,16 @@ window.CAPY_DATA = {
       }
     },
     {
+      "name": "STM | Dor The Boss",
+      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+      "level": 5,
+      "progress": 0.3333333333333333,
+      "levelRole": {
+        "name": "Lvl 5 |  קפיברה מטימו",
+        "color": "#e56b14"
+      }
+    },
+    {
       "name": "VIP | ƳARIƝØS🔥",
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
       "level": 1,
@@ -684,13 +694,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1329509296295247943/1dcf250dc7f159f86b0749bd90374f7c.png?size=128",
       "level": 0,
       "progress": 0.646,
-      "levelRole": null
-    },
-    {
-      "name": "STM | Dor The Boss",
-      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "level": 0,
-      "progress": 0.6,
       "levelRole": null
     },
     {
