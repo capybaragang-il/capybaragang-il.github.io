@@ -2,6 +2,16 @@
 window.CAPY_DATA = {
   "updates": [
     {
+      "id": "1581608645357994078",
+      "channel": "server-updates",
+      "author": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
+      "text": "נשמח שתצביעו לשרת זה יעזור לנו מאוד",
+      "image": null,
+      "at": 1797155285921,
+      "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1581608645357994078"
+    },
+    {
       "id": "1580990472480890881",
       "channel": "server-updates",
       "author": "OW | teom",
@@ -224,7 +234,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797155127762,
+  "updatedAt": 1797155727742,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://unified-karl-tall-interview.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -536,7 +546,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-13",
-      "messages": 31,
+      "messages": 34,
       "voice": 0,
       "joins": 3,
       "members": 25
@@ -629,14 +639,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 14013
+    "totalXp": 14022
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 7,
-      "progress": 0.7546666666666667,
+      "progress": 0.7666666666666667,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
