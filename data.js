@@ -52,7 +52,18 @@ window.CAPY_DATA = {
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "giveaway:1581623718403121234",
+      "date": "2026-12-15",
+      "time": "12:47",
+      "title": "הגרלה: הגרלה חדשה על משתמש נטפליקס",
+      "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
+      "emoji": "🎉",
+      "visibility": "public",
+      "auto": true
+    }
+  ],
   "arcade": {
     "top": [
       {
@@ -75,9 +86,9 @@ window.CAPY_DATA = {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
         "wins": 13,
-        "played": 26,
-        "rate": 0.5,
-        "fav": "עץ או פלי"
+        "played": 27,
+        "rate": 0.48148148148148145,
+        "fav": "איקס עיגול"
       },
       {
         "name": "OW | Amitos836",
@@ -234,7 +245,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797158729873,
+  "updatedAt": 1797159327734,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://unified-karl-tall-interview.trycloudflare.com",
   "clientId": "1563896983662366722",
