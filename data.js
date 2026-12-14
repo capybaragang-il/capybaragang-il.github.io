@@ -245,7 +245,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797244416186,
+  "updatedAt": 1797245016349,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://shares-secrets-democrat-divided.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -559,8 +559,8 @@ window.CAPY_DATA = {
       "date": "2026-12-14",
       "messages": 4,
       "voice": 0,
-      "joins": 1,
-      "members": 29
+      "joins": 2,
+      "members": 30
     }
   ],
   "application": {
@@ -640,8 +640,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 32,
-    "humans": 29,
+    "members": 33,
+    "humans": 30,
     "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
@@ -650,7 +650,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 16256
+    "totalXp": 16756
   },
   "leaderboard": [
     {
@@ -691,6 +691,13 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "OW | Amitos836",
+      "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
+      "level": 1,
+      "progress": 0.006,
+      "levelRole": null
+    },
+    {
       "name": "Mr. Bean",
       "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/6c6a4d789eaff3814a3f6783b2c546b6.png?size=128",
       "level": 0,
@@ -723,13 +730,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/57fe5bb8d773cced8351d344700df94e.png?size=128",
       "level": 0,
       "progress": 0.496,
-      "levelRole": null
-    },
-    {
-      "name": "pizza",
-      "avatar": "https://cdn.discordapp.com/avatars/1517841938307616788/7d895fcb01238eaf7d4e43cae13728d4.png?size=128",
-      "level": 0,
-      "progress": 0.15,
       "levelRole": null
     }
   ],
