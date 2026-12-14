@@ -245,7 +245,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797243816055,
+  "updatedAt": 1797244416186,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://shares-secrets-democrat-divided.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -650,14 +650,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 15481
+    "totalXp": 16256
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 8,
-      "progress": 0.108,
+      "progress": 0.508,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -691,6 +691,13 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "Mr. Bean",
+      "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/6c6a4d789eaff3814a3f6783b2c546b6.png?size=128",
+      "level": 0,
+      "progress": 0.806,
+      "levelRole": null
+    },
+    {
       "name": "גלקסי גיים",
       "avatar": "https://cdn.discordapp.com/avatars/1329509296295247943/1dcf250dc7f159f86b0749bd90374f7c.png?size=128",
       "level": 0,
@@ -719,17 +726,10 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "tdiwayne",
-      "avatar": "https://cdn.discordapp.com/avatars/1168896519114592307/7fbe33d3c9be3f5a54c4c61ad9a5b702.png?size=128",
+      "name": "pizza",
+      "avatar": "https://cdn.discordapp.com/avatars/1517841938307616788/7d895fcb01238eaf7d4e43cae13728d4.png?size=128",
       "level": 0,
-      "progress": 0.084,
-      "levelRole": null
-    },
-    {
-      "name": "MR | Noam_E",
-      "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
-      "level": 0,
-      "progress": 0.024,
+      "progress": 0.15,
       "levelRole": null
     }
   ],
