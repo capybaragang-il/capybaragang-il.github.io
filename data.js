@@ -245,7 +245,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797274757257,
+  "updatedAt": 1797275355622,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://composer-crawford-terrorist-prototype.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -557,10 +557,10 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-14",
-      "messages": 30,
+      "messages": 31,
       "voice": 0,
-      "joins": 2,
-      "members": 30
+      "joins": 3,
+      "members": 31
     }
   ],
   "application": {
@@ -640,8 +640,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 32,
-    "humans": 30,
+    "members": 33,
+    "humans": 31,
     "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
@@ -650,14 +650,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 16826
+    "totalXp": 17079
   },
   "leaderboard": [
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 8,
-      "progress": 0.5613333333333334,
+      "progress": 0.5653333333333334,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
