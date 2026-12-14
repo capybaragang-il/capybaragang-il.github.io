@@ -1734,6 +1734,7 @@ function renderSite() {
     $('appeal-area').hidden = false;
     const dateText = (t) => new Date(t).toLocaleDateString('he-IL', { timeZone: 'Asia/Jerusalem' });
     info.append(el('h3', { style: 'margin-top:0', text: `שלום ${appealInfo.user?.name || ''} 👋` }));
+    if (appealInfo.preview) info.append(el('p', { style: 'color:#ffd36b', text: '🧪 מצב בדיקה: אין לך באן, אז זה מה שמי שקיבל באן היה רואה. הערעור יגיע לחדר עם סימון "בדיקה".' }));
     const last = appealInfo.last;
     if (!appealInfo.banned) {
       info.append(el('p', { text: last?.status === 'approved'
