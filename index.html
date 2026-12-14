@@ -1397,9 +1397,33 @@
   </div>
 </section>
 
+<section id="appeal" hidden>
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker">ערעור על באן</div>
+      <h2>קיבלתם באן? ⚖️</h2>
+      <p>מתחברים עם דיסקורד, ממלאים טופס קצר, וההנהלה בודקת את הערעור. התשובה תופיע כאן.</p>
+    </div>
+    <div class="panel gate" id="appeal-gate">
+      <div style="font-size:44px">🔐</div>
+      <h3 style="margin:6px 0 0">מתחברים עם דיסקורד</h3>
+      <p>ככה אנחנו יודעים שהערעור באמת שלכם. אנחנו רואים רק את השם והתמונה.</p>
+      <button class="btn" type="button" id="appeal-login">התחברות עם דיסקורד</button>
+    </div>
+    <div class="panel" id="appeal-area" hidden style="max-width:720px;margin:0 auto">
+      <div id="appeal-info"></div>
+      <form id="appeal-form" hidden>
+        <div id="appeal-questions"></div>
+        <button class="btn orange" type="submit" style="width:100%;margin-top:14px">שליחת הערעור</button>
+      </form>
+      <div class="msg" id="appeal-msg"></div>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
-    <span>© Capybara Gang</span>
+    <span>© Capybara Gang • <a href="#appeal" style="color:inherit">ערעור על באן</a></span>
     <span id="updated"></span>
   </div>
 </footer>
@@ -1625,6 +1649,7 @@ function renderSite() {
     if (!online || !data?.clientId) { $('offline').style.display = 'block'; $('me').scrollIntoView(); return; }
     const state = Math.random().toString(36).slice(2) + Date.now().toString(36);
     store.sset('capy_state', state);
+    store.sset('capy_mode', null);
     store.sset('capy_return', location.hash || '#me');
     const url = new URL('https://discord.com/oauth2/authorize');
     // prompt=none: מי שכבר אישר פעם ומחובר לדיסקורד בדפדפן הזה חוזר מיד, בלי מסך אישור
@@ -1645,8 +1670,11 @@ function renderSite() {
     if (!code && !params.get('error')) return;
     const back = store.sget('capy_return') || '#me';
     history.replaceState(null, '', location.pathname + back);
-    if (!code || params.get('state') !== store.sget('capy_state')) return;
+    const mode = store.sget('capy_mode');
+    store.sset('capy_mode', null);
+    if (!code || params.get('state') !== store.sget('capy_state')) { if (mode === 'appeal') showAppeal(); return; }
     store.sset('capy_state', null);
+    if (mode === 'appeal') { await finishAppealLogin(code); return; }
     const res = await api('/api/auth', { method: 'POST', body: { code } }).catch(() => null);
     if (res?.ok) {
       token = res.token;
@@ -1656,6 +1684,98 @@ function renderSite() {
       alert(res?.message || 'ההתחברות נכשלה. נסו שוב.');
     }
     document.querySelector(back)?.scrollIntoView();
+  }
+
+  // ---------- ⚖️ ערעור על באן (למי שקיבל באן – התחברות נפרדת, לא נשמרת אחרי סגירת הדפדפן) ----------
+  const APPEAL_KEY = 'capy_appeal';
+  let appealInfo = null;
+  function showAppeal() {
+    $('appeal').hidden = false;
+    $('appeal').scrollIntoView();
+  }
+  function appealLogin() {
+    if (!online || !data?.clientId) { alert('האתר לא מחובר לשרת כרגע. נסו שוב בעוד כמה דקות.'); return; }
+    const state = Math.random().toString(36).slice(2) + Date.now().toString(36);
+    store.sset('capy_state', state);
+    store.sset('capy_return', '#appeal');
+    store.sset('capy_mode', 'appeal');
+    const url = new URL('https://discord.com/oauth2/authorize');
+    url.search = new URLSearchParams({ client_id: data.clientId, response_type: 'code', scope: 'identify', redirect_uri: redirectUri(), state }).toString();
+    location.href = url.toString();
+  }
+  async function appealApi(path, body) {
+    const res = await fetch(data.apiUrl + path, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...(store.sget(APPEAL_KEY) ? { Authorization: `Bearer ${store.sget(APPEAL_KEY)}` } : {}) },
+      body: JSON.stringify(body || {}),
+    });
+    if (res.status === 401) { store.sset(APPEAL_KEY, null); appealInfo = null; }
+    return res.json().catch(() => ({}));
+  }
+  async function finishAppealLogin(code) {
+    showAppeal();
+    const res = await appealApi('/api/appeal/auth', { code }).catch(() => null);
+    if (res?.ok) {
+      store.sset(APPEAL_KEY, res.token);
+      appealInfo = res;
+    } else {
+      setMsg($('appeal-msg'), res?.message || 'ההתחברות נכשלה. נסו שוב.', false);
+      $('appeal-area').hidden = false;
+    }
+    renderAppeal();
+  }
+  function renderAppeal() {
+    const info = $('appeal-info');
+    const form = $('appeal-form');
+    info.replaceChildren();
+    form.hidden = true;
+    $('appeal-gate').hidden = Boolean(appealInfo);
+    if (!appealInfo) return;
+    $('appeal-area').hidden = false;
+    const dateText = (t) => new Date(t).toLocaleDateString('he-IL', { timeZone: 'Asia/Jerusalem' });
+    info.append(el('h3', { style: 'margin-top:0', text: `שלום ${appealInfo.user?.name || ''} 👋` }));
+    const last = appealInfo.last;
+    if (!appealInfo.banned) {
+      info.append(el('p', { text: last?.status === 'approved'
+        ? '✅ הערעור שלכם אושר והבאן הוסר! אפשר לחזור לשרת:'
+        : 'אין לכם באן בשרת כרגע, אפשר לחזור:' }));
+      info.append(el('a', { class: 'btn green', href: 'https://discord.gg/w8H8GUQJgv', target: '_blank', rel: 'noopener', text: 'חזרה ל־Capybara Gang' }));
+      return;
+    }
+    info.append(el('p', {}, el('b', { text: 'סיבת הבאן: ' }), appealInfo.reason || 'לא נרשמה סיבה'));
+    if (last?.status === 'pending') {
+      info.append(el('p', { text: `⏳ הערעור שלכם מ־${dateText(last.createdAt)} ממתין לבדיקה של ההנהלה. התחברו שוב מאוחר יותר כדי לראות את התשובה.` }));
+    } else if (last?.status === 'denied') {
+      info.append(el('p', { text: `❌ הערעור שלכם מ־${dateText(last.createdAt)} נדחה.` }));
+      if (last.note) info.append(el('p', {}, el('b', { text: 'הסבר מההנהלה: ' }), last.note));
+      if (appealInfo.retryAt) info.append(el('p', { text: `אפשר לערער שוב החל מ־${dateText(appealInfo.retryAt)}.` }));
+    }
+    if (!appealInfo.canSubmit) return;
+    const box = $('appeal-questions');
+    box.replaceChildren();
+    for (const q of appealInfo.questions || []) {
+      box.append(el('label', { class: 'f', for: `appeal-${q.id}`, text: q.label }),
+        el('textarea', { class: 'in', id: `appeal-${q.id}`, maxlength: String(q.max), ...(q.required ? { required: '' } : {}) }));
+    }
+    form.hidden = false;
+  }
+  function setupAppeal() {
+    $('appeal-login').addEventListener('click', appealLogin);
+    const onHash = () => { if (location.hash === '#appeal') showAppeal(); };
+    window.addEventListener('hashchange', onHash);
+    onHash();
+    $('appeal-form').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const button = event.submitter || $('appeal-form').querySelector('button');
+      const answers = {};
+      for (const q of appealInfo?.questions || []) answers[q.id] = $(`appeal-${q.id}`).value;
+      button.disabled = true;
+      const res = await appealApi('/api/appeal/submit', { answers }).catch(() => null);
+      button.disabled = false;
+      if (res?.banned !== undefined) appealInfo = { ...appealInfo, ...res };
+      renderAppeal();
+      setMsg($('appeal-msg'), res?.message || 'השליחה נכשלה. נסו שוב.', Boolean(res?.ok));
+    });
   }
 
   // ---------- אזור אישי ----------
@@ -3632,6 +3752,7 @@ function renderSite() {
     setupChat();
     setupCommunity();
     setupSocial();
+    setupAppeal();
     renderMe();
     // בודקים שה־API זמין (המחשב של השרת דולק)
     const status = data?.apiUrl ? await api('/api/status', { timeout: 8000 }).catch(() => null) : null;
