@@ -245,7 +245,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797270556406,
+  "updatedAt": 1797271156457,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://composer-crawford-terrorist-prototype.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -557,7 +557,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-14",
-      "messages": 29,
+      "messages": 30,
       "voice": 0,
       "joins": 2,
       "members": 30
@@ -650,7 +650,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 16823
+    "totalXp": 16826
   },
   "leaderboard": [
     {
@@ -712,15 +712,15 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "THErealmor",
-      "avatar": "https://cdn.discordapp.com/avatars/1561061918116937744/c82b3fa769ed6e6ffdea579381ed5f5c.png?size=128",
+      "name": "YT | ELX_IL",
+      "avatar": "https://cdn.discordapp.com/avatars/955131587471761458/3edcfa61746bf1d022871df5248346c4.png?size=128",
       "level": 0,
-      "progress": 0.5,
+      "progress": 0.506,
       "levelRole": null
     },
     {
-      "name": "YT | ELX_IL",
-      "avatar": "https://cdn.discordapp.com/avatars/955131587471761458/3edcfa61746bf1d022871df5248346c4.png?size=128",
+      "name": "THErealmor",
+      "avatar": "https://cdn.discordapp.com/avatars/1561061918116937744/c82b3fa769ed6e6ffdea579381ed5f5c.png?size=128",
       "level": 0,
       "progress": 0.5,
       "levelRole": null
