@@ -245,7 +245,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797276179136,
+  "updatedAt": 1797276464307,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://keywords-rfc-provision-revealed.trycloudflare.com",
   "clientId": "1563896983662366722",
