@@ -52,18 +52,7 @@ window.CAPY_DATA = {
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
     }
   ],
-  "events": [
-    {
-      "id": "giveaway:1581623718403121234",
-      "date": "2026-12-15",
-      "time": "14:58",
-      "title": "הגרלה: הגרלה חדשה על משתמש נטפליקס",
-      "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
-      "emoji": "🎉",
-      "visibility": "public",
-      "auto": true
-    }
-  ],
+  "events": [],
   "arcade": {
     "top": [
       {
@@ -245,7 +234,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797339466862,
+  "updatedAt": 1797340067088,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://keywords-rfc-provision-revealed.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -557,7 +546,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-15",
-      "messages": 20,
+      "messages": 22,
       "voice": 3,
       "joins": 1,
       "members": 32
@@ -649,8 +638,8 @@ window.CAPY_DATA = {
   },
   "stats": {
     "drops": 30,
-    "giveaways": 11,
-    "totalXp": 12158
+    "giveaways": 12,
+    "totalXp": 12164
   },
   "leaderboard": [
     {
@@ -836,6 +825,15 @@ window.CAPY_DATA = {
     {
       "kind": "giveaway",
       "title": "הגרלה",
+      "prize": "הגרלה חדשה על משתמש נטפליקס",
+      "names": [
+        "YT | ELX_IL"
+      ],
+      "at": 1797339512546
+    },
+    {
+      "kind": "giveaway",
+      "title": "הגרלה",
       "prize": "הגרלה חדשה על  10 אלף XP🎉",
       "names": [
         "STM | Dor The Boss"
@@ -895,16 +893,6 @@ window.CAPY_DATA = {
         "AR | Nil"
       ],
       "at": 1796214831991
-    },
-    {
-      "kind": "drop",
-      "title": "מירוץ קפיברות",
-      "prize": "10,000 XP",
-      "names": [
-        "VIP | ƳARIƝØS🔥",
-        "STM | Dor The Boss"
-      ],
-      "at": 1796212241552
     }
   ]
 };
