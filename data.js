@@ -86,8 +86,8 @@ window.CAPY_DATA = {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
         "wins": 13,
-        "played": 27,
-        "rate": 0.48148148148148145,
+        "played": 28,
+        "rate": 0.4642857142857143,
         "fav": "איקס עיגול"
       },
       {
@@ -245,7 +245,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797331666500,
+  "updatedAt": 1797332267048,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://keywords-rfc-provision-revealed.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -650,19 +650,9 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 11,
-    "totalXp": 16041
+    "totalXp": 12155
   },
   "leaderboard": [
-    {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 6,
-      "progress": 0.848,
-      "levelRole": {
-        "name": "Lvl 5 |  קפיברה מטימו",
-        "color": "#e56b14"
-      }
-    },
     {
       "name": "CA | juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
@@ -730,6 +720,13 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/57fe5bb8d773cced8351d344700df94e.png?size=128",
       "level": 0,
       "progress": 0.496,
+      "levelRole": null
+    },
+    {
+      "name": "pizza",
+      "avatar": "https://cdn.discordapp.com/avatars/1517841938307616788/7d895fcb01238eaf7d4e43cae13728d4.png?size=128",
+      "level": 0,
+      "progress": 0.15,
       "levelRole": null
     }
   ],
