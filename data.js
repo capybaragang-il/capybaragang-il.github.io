@@ -234,7 +234,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797349385782,
+  "updatedAt": 1797349614579,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://lanka-sending-distributor-initiative.trycloudflare.com",
   "clientId": "1563896983662366722",
