@@ -99,8 +99,8 @@ window.CAPY_DATA = {
         "name": "NADPRO",
         "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
         "wins": 1,
-        "played": 2,
-        "rate": 0.5,
+        "played": 3,
+        "rate": 0.3333333333333333,
         "fav": "עץ או פלי"
       },
       {
@@ -242,7 +242,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797429572381,
+  "updatedAt": 1797430172332,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://orlando-bookmark-unknown-producing.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -647,7 +647,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 12,
-    "totalXp": 12167
+    "totalXp": 12417
   },
   "leaderboard": [
     {
@@ -699,6 +699,13 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "NADPRO",
+      "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
+      "level": 0,
+      "progress": 0.554,
+      "levelRole": null
+    },
+    {
       "name": "YT | ELX_IL",
       "avatar": "https://cdn.discordapp.com/avatars/955131587471761458/3edcfa61746bf1d022871df5248346c4.png?size=128",
       "level": 0,
@@ -717,13 +724,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/57fe5bb8d773cced8351d344700df94e.png?size=128",
       "level": 0,
       "progress": 0.496,
-      "levelRole": null
-    },
-    {
-      "name": "pizza",
-      "avatar": "https://cdn.discordapp.com/avatars/1517841938307616788/7d895fcb01238eaf7d4e43cae13728d4.png?size=128",
-      "level": 0,
-      "progress": 0.15,
       "levelRole": null
     }
   ],
