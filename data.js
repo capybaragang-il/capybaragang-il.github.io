@@ -74,9 +74,9 @@ window.CAPY_DATA = {
       {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-        "wins": 13,
-        "played": 29,
-        "rate": 0.4482758620689655,
+        "wins": 14,
+        "played": 30,
+        "rate": 0.4666666666666667,
         "fav": "עץ או פלי"
       },
       {
@@ -160,7 +160,11 @@ window.CAPY_DATA = {
       {
         "type": "num",
         "name": "נחש את המספר",
-        "champion": null
+        "champion": {
+          "name": "OW | teom",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "wins": 1
+        }
       },
       {
         "type": "vault",
@@ -255,9 +259,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797453553066,
+  "updatedAt": 1797453814854,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://throat-merchandise-extract-border.trycloudflare.com",
+  "apiUrl": "https://links-cleaner-boundary-hood.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
