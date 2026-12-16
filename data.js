@@ -259,7 +259,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797454696071,
+  "updatedAt": 1797454982141,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://acer-bacon-playing-clothes.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -572,7 +572,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-16",
       "messages": 5,
-      "voice": 236,
+      "voice": 716,
       "joins": 1,
       "members": 33
     }
@@ -664,7 +664,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 12,
-    "totalXp": 12935
+    "totalXp": 12983
   },
   "leaderboard": [
     {
@@ -681,7 +681,7 @@ window.CAPY_DATA = {
       "name": "SV | Gevos",
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
       "level": 5,
-      "progress": 0.6826666666666666,
+      "progress": 0.7146666666666667,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
