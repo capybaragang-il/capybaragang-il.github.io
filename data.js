@@ -250,7 +250,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797442172679,
+  "updatedAt": 1797442772932,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://orlando-bookmark-unknown-producing.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -562,7 +562,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-16",
-      "messages": 2,
+      "messages": 3,
       "voice": 0,
       "joins": 0,
       "members": 32
