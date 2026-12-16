@@ -75,8 +75,8 @@ window.CAPY_DATA = {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
         "wins": 14,
-        "played": 30,
-        "rate": 0.4666666666666667,
+        "played": 31,
+        "rate": 0.45161290322580644,
         "fav": "עץ או פלי"
       },
       {
@@ -102,6 +102,14 @@ window.CAPY_DATA = {
         "played": 1,
         "rate": 1,
         "fav": "אבן נייר ומספריים"
+      },
+      {
+        "name": "SV | Gevos",
+        "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
+        "wins": 1,
+        "played": 1,
+        "rate": 1,
+        "fav": "כספת"
       },
       {
         "name": "NADPRO",
@@ -259,7 +267,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797454982141,
+  "updatedAt": 1797455582141,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://acer-bacon-playing-clothes.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -572,7 +580,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-16",
       "messages": 5,
-      "voice": 716,
+      "voice": 1916,
       "joins": 1,
       "members": 33
     }
@@ -664,7 +672,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 12,
-    "totalXp": 12983
+    "totalXp": 13353
   },
   "leaderboard": [
     {
@@ -681,7 +689,7 @@ window.CAPY_DATA = {
       "name": "SV | Gevos",
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
       "level": 5,
-      "progress": 0.7146666666666667,
+      "progress": 0.7946666666666666,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -709,6 +717,13 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "level": 0,
+      "progress": 0.698,
+      "levelRole": null
+    },
+    {
       "name": "גלקסי גיים",
       "avatar": "https://cdn.discordapp.com/avatars/1329509296295247943/1dcf250dc7f159f86b0749bd90374f7c.png?size=128",
       "level": 0,
@@ -732,13 +747,6 @@ window.CAPY_DATA = {
     {
       "name": "THErealmor",
       "avatar": "https://cdn.discordapp.com/avatars/1561061918116937744/c82b3fa769ed6e6ffdea579381ed5f5c.png?size=128",
-      "level": 0,
-      "progress": 0.5,
-      "levelRole": null
-    },
-    {
-      "name": "itskreMb0",
-      "avatar": "https://cdn.discordapp.com/avatars/1139175544353730660/6db1bcd5e9dda8d8b1f89fd32a320563.png?size=128",
       "level": 0,
       "progress": 0.5,
       "levelRole": null
