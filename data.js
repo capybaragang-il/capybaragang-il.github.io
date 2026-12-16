@@ -267,9 +267,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797455582141,
+  "updatedAt": 1797456158821,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://acer-bacon-playing-clothes.trycloudflare.com",
+  "apiUrl": "https://scheduling-rolling-picking-excessive.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -580,7 +580,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-16",
       "messages": 5,
-      "voice": 1916,
+      "voice": 3123,
       "joins": 1,
       "members": 33
     }
@@ -672,24 +672,24 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 12,
-    "totalXp": 13353
+    "totalXp": 13723
   },
   "leaderboard": [
     {
-      "name": "CA | juice",
-      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
+      "name": "SV | Gevos",
+      "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
       "level": 6,
-      "progress": 0.144,
+      "progress": 0.208,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
       }
     },
     {
-      "name": "SV | Gevos",
-      "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
-      "level": 5,
-      "progress": 0.7946666666666666,
+      "name": "CA | juice",
+      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
+      "level": 6,
+      "progress": 0.144,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -710,17 +710,17 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "level": 0,
+      "progress": 0.818,
+      "levelRole": null
+    },
+    {
       "name": "Mr. Bean",
       "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/6c6a4d789eaff3814a3f6783b2c546b6.png?size=128",
       "level": 0,
       "progress": 0.806,
-      "levelRole": null
-    },
-    {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 0,
-      "progress": 0.698,
       "levelRole": null
     },
     {
