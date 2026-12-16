@@ -96,6 +96,14 @@ window.CAPY_DATA = {
         "fav": "מי האימפוסטר"
       },
       {
+        "name": "itskreMb0",
+        "avatar": "https://cdn.discordapp.com/avatars/1139175544353730660/6db1bcd5e9dda8d8b1f89fd32a320563.png?size=128",
+        "wins": 1,
+        "played": 1,
+        "rate": 1,
+        "fav": "אבן נייר ומספריים"
+      },
+      {
         "name": "NADPRO",
         "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
         "wins": 1,
@@ -242,7 +250,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797440372750,
+  "updatedAt": 1797440972704,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://orlando-bookmark-unknown-producing.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -554,7 +562,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-16",
-      "messages": 1,
+      "messages": 2,
       "voice": 0,
       "joins": 0,
       "members": 32
@@ -647,7 +655,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 12,
-    "totalXp": 12417
+    "totalXp": 12667
   },
   "leaderboard": [
     {
@@ -720,10 +728,10 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "AR | Nil",
-      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/57fe5bb8d773cced8351d344700df94e.png?size=128",
+      "name": "itskreMb0",
+      "avatar": "https://cdn.discordapp.com/avatars/1139175544353730660/6db1bcd5e9dda8d8b1f89fd32a320563.png?size=128",
       "level": 0,
-      "progress": 0.496,
+      "progress": 0.5,
       "levelRole": null
     }
   ],
