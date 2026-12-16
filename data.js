@@ -158,6 +158,11 @@ window.CAPY_DATA = {
         }
       },
       {
+        "type": "num",
+        "name": "נחש את המספר",
+        "champion": null
+      },
+      {
         "type": "vault",
         "name": "כספת",
         "champion": {
@@ -250,9 +255,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797453079411,
+  "updatedAt": 1797453545332,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://feat-take-connecticut-ratios.trycloudflare.com",
+  "apiUrl": "https://throat-merchandise-extract-border.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
