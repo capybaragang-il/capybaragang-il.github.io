@@ -234,7 +234,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797420861069,
+  "updatedAt": 1797421461101,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://ted-insured-elected-art.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -546,7 +546,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-16",
-      "messages": 0,
+      "messages": 1,
       "voice": 0,
       "joins": 0,
       "members": 32
@@ -639,7 +639,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 12,
-    "totalXp": 12164
+    "totalXp": 12167
   },
   "leaderboard": [
     {
