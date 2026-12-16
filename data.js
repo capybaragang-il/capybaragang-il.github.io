@@ -96,6 +96,14 @@ window.CAPY_DATA = {
         "fav": "מי האימפוסטר"
       },
       {
+        "name": "NADPRO",
+        "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
+        "wins": 1,
+        "played": 2,
+        "rate": 0.5,
+        "fav": "עץ או פלי"
+      },
+      {
         "name": "VIP | ƳARIƝØS🔥",
         "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
         "wins": 1,
@@ -234,7 +242,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797428972217,
+  "updatedAt": 1797429572381,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://orlando-bookmark-unknown-producing.trycloudflare.com",
   "clientId": "1563896983662366722",
