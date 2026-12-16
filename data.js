@@ -267,7 +267,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797458253283,
+  "updatedAt": 1797458853155,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://scheduling-rolling-picking-excessive.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -278,7 +278,7 @@ window.CAPY_DATA = {
       "text": "30 בדצמבר",
       "day": 30,
       "month": 12,
-      "daysLeft": 14
+      "daysLeft": 13
     },
     {
       "name": "yanyan_2014",
@@ -286,7 +286,7 @@ window.CAPY_DATA = {
       "text": "13 ביוני",
       "day": 13,
       "month": 6,
-      "daysLeft": 179
+      "daysLeft": 178
     },
     {
       "name": "STM | Dor The Boss",
@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "text": "23 ביוני",
       "day": 23,
       "month": 6,
-      "daysLeft": 189
+      "daysLeft": 188
     },
     {
       "name": "OW | teom",
@@ -302,7 +302,7 @@ window.CAPY_DATA = {
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
-      "daysLeft": 275
+      "daysLeft": 274
     },
     {
       "name": "OW | Amitos836",
@@ -310,7 +310,7 @@ window.CAPY_DATA = {
       "text": "29 באוקטובר",
       "day": 29,
       "month": 10,
-      "daysLeft": 317
+      "daysLeft": 316
     },
     {
       "name": "Mr. Bean",
@@ -318,7 +318,7 @@ window.CAPY_DATA = {
       "text": "10 בדצמבר",
       "day": 10,
       "month": 12,
-      "daysLeft": 359
+      "daysLeft": 358
     },
     {
       "name": "alinnn",
@@ -326,7 +326,7 @@ window.CAPY_DATA = {
       "text": "14 בדצמבר",
       "day": 14,
       "month": 12,
-      "daysLeft": 363
+      "daysLeft": 362
     }
   ],
   "calendarBirthdays": [
@@ -374,13 +374,6 @@ window.CAPY_DATA = {
     }
   ],
   "charts": [
-    {
-      "date": "2026-11-17",
-      "messages": 0,
-      "voice": 0,
-      "joins": 0,
-      "members": 8
-    },
     {
       "date": "2026-11-18",
       "messages": 0,
@@ -582,6 +575,13 @@ window.CAPY_DATA = {
       "messages": 5,
       "voice": 3200,
       "joins": 1,
+      "members": 33
+    },
+    {
+      "date": "2026-12-17",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
       "members": 33
     }
   ],
