@@ -234,7 +234,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797422661288,
+  "updatedAt": 1797423260977,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://ted-insured-elected-art.trycloudflare.com",
   "clientId": "1563896983662366722",
