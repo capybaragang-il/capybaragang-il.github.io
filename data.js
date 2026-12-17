@@ -85,8 +85,8 @@ window.CAPY_DATA = {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
         "wins": 16,
-        "played": 34,
-        "rate": 0.47058823529411764,
+        "played": 35,
+        "rate": 0.45714285714285713,
         "fav": "עץ או פלי"
       },
       {
@@ -193,11 +193,6 @@ window.CAPY_DATA = {
         }
       },
       {
-        "type": "snake",
-        "name": "נחש",
-        "champion": null
-      },
-      {
         "type": "vault",
         "name": "כספת",
         "champion": {
@@ -290,9 +285,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797511887652,
+  "updatedAt": 1797512066083,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://yourself-survive-displaying-hiv.trycloudflare.com",
+  "apiUrl": "https://clocks-arrivals-adaptation-stuck.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
