@@ -267,7 +267,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797486453951,
+  "updatedAt": 1797487053931,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://scheduling-rolling-picking-excessive.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -579,7 +579,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-17",
-      "messages": 0,
+      "messages": 3,
       "voice": 0,
       "joins": 0,
       "members": 32
