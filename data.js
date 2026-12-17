@@ -290,7 +290,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797522635563,
+  "updatedAt": 1797523835721,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://flexibility-arctic-orientation-effect.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -603,7 +603,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-17",
       "messages": 20,
-      "voice": 105,
+      "voice": 2505,
       "joins": 0,
       "members": 32
     }
@@ -695,7 +695,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 12,
-    "totalXp": 25206
+    "totalXp": 25446
   },
   "leaderboard": [
     {
@@ -731,8 +731,8 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 1,
-      "progress": 0.966,
+      "level": 2,
+      "progress": 0.206,
       "levelRole": null
     },
     {
@@ -757,17 +757,17 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "NADPRO",
+      "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
+      "level": 0,
+      "progress": 0.794,
+      "levelRole": null
+    },
+    {
       "name": "גלקסי גיים",
       "avatar": "https://cdn.discordapp.com/avatars/1329509296295247943/1dcf250dc7f159f86b0749bd90374f7c.png?size=128",
       "level": 0,
       "progress": 0.646,
-      "levelRole": null
-    },
-    {
-      "name": "NADPRO",
-      "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
-      "level": 0,
-      "progress": 0.554,
       "levelRole": null
     },
     {
