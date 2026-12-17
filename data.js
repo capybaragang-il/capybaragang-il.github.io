@@ -77,16 +77,16 @@ window.CAPY_DATA = {
         "name": "STM | Dor The Boss",
         "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
         "wins": 20,
-        "played": 33,
-        "rate": 0.6060606060606061,
+        "played": 34,
+        "rate": 0.5882352941176471,
         "fav": "איקס עיגול"
       },
       {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-        "wins": 14,
-        "played": 31,
-        "rate": 0.45161290322580644,
+        "wins": 16,
+        "played": 33,
+        "rate": 0.48484848484848486,
         "fav": "עץ או פלי"
       },
       {
@@ -122,6 +122,14 @@ window.CAPY_DATA = {
         "fav": "כספת"
       },
       {
+        "name": "pizza",
+        "avatar": "https://cdn.discordapp.com/avatars/1517841938307616788/7d895fcb01238eaf7d4e43cae13728d4.png?size=128",
+        "wins": 1,
+        "played": 2,
+        "rate": 0.5,
+        "fav": "אבן נייר ומספריים"
+      },
+      {
         "name": "NADPRO",
         "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
         "wins": 1,
@@ -152,9 +160,9 @@ window.CAPY_DATA = {
         "type": "rps",
         "name": "אבן נייר ומספריים",
         "champion": {
-          "name": "CA | juice",
-          "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-          "wins": 2
+          "name": "OW | teom",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "wins": 4
         }
       },
       {
@@ -277,7 +285,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797505654619,
+  "updatedAt": 1797506255098,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://scheduling-rolling-picking-excessive.trycloudflare.com",
   "clientId": "1563896983662366722",
