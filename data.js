@@ -285,7 +285,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797510455946,
+  "updatedAt": 1797511055097,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://scheduling-rolling-picking-excessive.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -597,7 +597,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-17",
-      "messages": 17,
+      "messages": 20,
       "voice": 0,
       "joins": 0,
       "members": 32
@@ -690,14 +690,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 12,
-    "totalXp": 24697
+    "totalXp": 24706
   },
   "leaderboard": [
     {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
       "level": 14,
-      "progress": 0.006,
+      "progress": 0.012,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -734,7 +734,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 1,
-      "progress": 0.46,
+      "progress": 0.466,
       "levelRole": null
     },
     {
