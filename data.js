@@ -290,7 +290,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797511880884,
+  "updatedAt": 1797511887652,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://yourself-survive-displaying-hiv.trycloudflare.com",
   "clientId": "1563896983662366722",
