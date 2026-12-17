@@ -209,6 +209,11 @@ window.CAPY_DATA = {
           "avatar": "https://cdn.discordapp.com/avatars/1561061918116937744/c82b3fa769ed6e6ffdea579381ed5f5c.png?size=128",
           "wins": 1
         }
+      },
+      {
+        "type": "ana",
+        "name": "אנגרם",
+        "champion": null
       }
     ]
   },
@@ -285,9 +290,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797512361458,
+  "updatedAt": 1797513044690,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://clocks-arrivals-adaptation-stuck.trycloudflare.com",
+  "apiUrl": "https://teachers-ferrari-attorney-differently.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
