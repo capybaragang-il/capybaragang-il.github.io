@@ -290,7 +290,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797518739027,
+  "updatedAt": 1797519338591,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://teachers-ferrari-attorney-differently.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -695,7 +695,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 12,
-    "totalXp": 24956
+    "totalXp": 25206
   },
   "leaderboard": [
     {
