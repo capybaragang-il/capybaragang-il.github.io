@@ -290,9 +290,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797521369590,
+  "updatedAt": 1797521741999,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://sought-gnu-jeans-hypothesis.trycloudflare.com",
+  "apiUrl": "https://flexibility-arctic-orientation-effect.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
