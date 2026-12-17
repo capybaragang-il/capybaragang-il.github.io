@@ -290,7 +290,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797522035827,
+  "updatedAt": 1797522635563,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://flexibility-arctic-orientation-effect.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -603,7 +603,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-17",
       "messages": 20,
-      "voice": 0,
+      "voice": 105,
       "joins": 0,
       "members": 32
     }
