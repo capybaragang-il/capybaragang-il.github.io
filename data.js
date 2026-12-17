@@ -285,7 +285,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797507454581,
+  "updatedAt": 1797508054583,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://scheduling-rolling-picking-excessive.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -682,17 +682,27 @@ window.CAPY_DATA = {
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
     "members": 34,
     "humans": 32,
-    "boosts": 1,
-    "boostTier": 0,
+    "boosts": 2,
+    "boostTier": 1,
     "createdAt": 1792932931413,
     "staffCount": 8
   },
   "stats": {
     "drops": 30,
     "giveaways": 12,
-    "totalXp": 14432
+    "totalXp": 24682
   },
   "leaderboard": [
+    {
+      "name": "STM | Dor The Boss",
+      "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
+      "level": 14,
+      "progress": 0.003,
+      "levelRole": {
+        "name": "Lvl 10 | קפיברה אלפא",
+        "color": "#178eb0"
+      }
+    },
     {
       "name": "SV | Gevos",
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
@@ -760,13 +770,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/955131587471761458/3edcfa61746bf1d022871df5248346c4.png?size=128",
       "level": 0,
       "progress": 0.506,
-      "levelRole": null
-    },
-    {
-      "name": "THErealmor",
-      "avatar": "https://cdn.discordapp.com/avatars/1561061918116937744/c82b3fa769ed6e6ffdea579381ed5f5c.png?size=128",
-      "level": 0,
-      "progress": 0.5,
       "levelRole": null
     }
   ],
