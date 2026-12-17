@@ -2,6 +2,16 @@
 window.CAPY_DATA = {
   "updates": [
     {
+      "id": "1583068068010008607",
+      "channel": "server-updates",
+      "author": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
+      "text": "✦・┈┈・┈┈・⚡・┈┈・┈┈・✦\n🔥 𝐄𝐍𝐂𝐇𝐀𝐈𝐍 𝐒𝐌𝐏 𝐈𝐋 🔥\n✦・┈┈・┈┈・⚡・┈┈・┈┈・✦\nנמאס לכם משרתי SMP רגילים שנמרחים ונהיים משעממים אחרי יומיים? מחפשים אקשן אמיתי?\nבואו ל־Enchain SMP – שרת איוונטים מטורף שבו כל עונה נפתחת לשבוע אחד בלבד!\nהקטע של השרת? אין חוקים לכישופים.\nיש לנו פלאגין פרטי שנותן לכם לשים כל כישוף על כל חפץ וליצור שילובים שבורים לגמרי במרוץ נגד הזמן כדי להתכונן לקרב הסופי.\n━━━━━━━ ⟡ ━━━━━━━\nמה מחכה לכם בשרת?\n⏳ איוונט של שבוע ⇽ השרת נפתח רק לשבוע אחד בכל פעם! אין זמן להתמרח, כל דקה חשובה כדי להתחזק ולהשיג גיר.\n✨ פלאגין Enchain ייחודי ⇽ שלבו כישופים בלי הגבלות של מיינקראפט רגיל ותבנו נשקים וחפצים אגדיים.\n🌩️ שילובים שוברי משחק ⇽ חרב עם Channeling שמורידה ברקים בכל מכה, Riptide שמשגר אתכם באוויר, ועוד מלא שילובים סודיים שתצטרכו לגלות לבד.\n⚔️ PvP, קלאנים ובגידות ⇽ שבוע אחד להשיג משאבים, לסגור בריתות (או לתקוע סכין בגב) ולהתכונן לסוף השבוע.\n💀 ה־PURGE (קרב הסיום) ⇽ בסוף השבוע מתחיל הטירוף: כולם עוברים ל־Hardcore (מוות אחד ואתם בחוץ!), הבורדר נסגר וה־Locator Bar נדלק ככה שאף אחד לא יכול להתחבא – עד שנשאר שורד אחרון!\n🖥️ אחסון חזק ובלי לאגים ⇽ שרת מושקע שיכול להחזיק את כל הכישופים וקרבות הסיום חלק לגמרי, עם צוות זמין וקהילה ישראלית פעילה.\n━━━━━━━ ⟡ ━━━━━━━\nחושבים שאתם יכולים להרכיב את הבילד הכי שבור בשרת ולשרוד את ה־Purge?\nאל תפספסו את הפתיחה הקרובה – כנסו עכשיו לדיסקורד כדי לתפוס מקום ולהתעדכן מתי השרת עולה!\n✦・┈┈・┈┈・💬・┈┈・┈┈・✦\n🔗 הדיסקורד שלנו: \nhttps://discord.gg/uMygmPq5A\nמחכים לכם באיוונט הקרוב של Enchain SMP 🔥\n✦・┈┈・┈┈・⚡・┈┈・┈┈・✦",
+      "image": null,
+      "at": 1797503239396,
+      "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1583068068010008607"
+    },
+    {
       "id": "1581608645357994078",
       "channel": "server-updates",
       "author": "OW | teom",
@@ -267,7 +277,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797502654627,
+  "updatedAt": 1797503254495,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://scheduling-rolling-picking-excessive.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -579,7 +589,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-17",
-      "messages": 9,
+      "messages": 10,
       "voice": 0,
       "joins": 0,
       "members": 32
@@ -672,14 +682,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 12,
-    "totalXp": 13729
+    "totalXp": 14432
   },
   "leaderboard": [
     {
       "name": "SV | Gevos",
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
       "level": 6,
-      "progress": 0.208,
+      "progress": 0.7413333333333333,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -703,17 +713,17 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "level": 1,
+      "progress": 0.436,
+      "levelRole": null
+    },
+    {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
       "level": 1,
       "progress": 0.006,
-      "levelRole": null
-    },
-    {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 0,
-      "progress": 0.83,
       "levelRole": null
     },
     {
