@@ -267,7 +267,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797484654461,
+  "updatedAt": 1797485254074,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://scheduling-rolling-picking-excessive.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -574,15 +574,15 @@ window.CAPY_DATA = {
       "date": "2026-12-16",
       "messages": 5,
       "voice": 3200,
-      "joins": 1,
-      "members": 33
+      "joins": 0,
+      "members": 32
     },
     {
       "date": "2026-12-17",
       "messages": 0,
       "voice": 0,
       "joins": 0,
-      "members": 33
+      "members": 32
     }
   ],
   "application": {
@@ -662,8 +662,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 35,
-    "humans": 33,
+    "members": 34,
+    "humans": 32,
     "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
