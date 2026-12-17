@@ -85,8 +85,8 @@ window.CAPY_DATA = {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
         "wins": 16,
-        "played": 33,
-        "rate": 0.48484848484848486,
+        "played": 34,
+        "rate": 0.47058823529411764,
         "fav": "עץ או פלי"
       },
       {
@@ -193,6 +193,11 @@ window.CAPY_DATA = {
         }
       },
       {
+        "type": "snake",
+        "name": "נחש",
+        "champion": null
+      },
+      {
         "type": "vault",
         "name": "כספת",
         "champion": {
@@ -285,9 +290,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797511055097,
+  "updatedAt": 1797511880884,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://scheduling-rolling-picking-excessive.trycloudflare.com",
+  "apiUrl": "https://yourself-survive-displaying-hiv.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -690,7 +695,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 12,
-    "totalXp": 24706
+    "totalXp": 24956
   },
   "leaderboard": [
     {
@@ -724,17 +729,17 @@ window.CAPY_DATA = {
       }
     },
     {
+      "name": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "level": 1,
+      "progress": 0.966,
+      "levelRole": null
+    },
+    {
       "name": "VIP | ƳARIƝØS🔥",
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
       "level": 1,
       "progress": 0.786,
-      "levelRole": null
-    },
-    {
-      "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 1,
-      "progress": 0.466,
       "levelRole": null
     },
     {
@@ -815,14 +820,14 @@ window.CAPY_DATA = {
       "name": "הנהלה",
       "members": [
         {
-          "name": "OW | teom",
-          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "name": "OW | Amitos836",
+          "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
           "role": "Owners",
           "color": "#5998c1"
         },
         {
-          "name": "OW | Amitos836",
-          "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/7f933a38f7eaff2e9ca3caab9c65131c.png?size=128",
+          "name": "OW | teom",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
           "role": "Owners",
           "color": "#5998c1"
         },
