@@ -290,9 +290,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797520538737,
+  "updatedAt": 1797521369590,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://teachers-ferrari-attorney-differently.trycloudflare.com",
+  "apiUrl": "https://sought-gnu-jeans-hypothesis.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
