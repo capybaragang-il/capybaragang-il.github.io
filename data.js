@@ -130,7 +130,7 @@ window.CAPY_DATA = {
         "fav": "אבן נייר ומספריים"
       },
       {
-        "name": "NADPRO",
+        "name": "IN | NADPRO",
         "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
         "wins": 1,
         "played": 3,
@@ -290,7 +290,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797590357228,
+  "updatedAt": 1797590957035,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://griffin-letting-survivors-governments.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -602,7 +602,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-18",
-      "messages": 14,
+      "messages": 24,
       "voice": 1423,
       "joins": 0,
       "members": 32
@@ -690,12 +690,12 @@ window.CAPY_DATA = {
     "boosts": 2,
     "boostTier": 1,
     "createdAt": 1792932931413,
-    "staffCount": 8
+    "staffCount": 9
   },
   "stats": {
     "drops": 32,
     "giveaways": 12,
-    "totalXp": 25890
+    "totalXp": 25893
   },
   "leaderboard": [
     {
@@ -732,7 +732,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 2,
-      "progress": 0.512,
+      "progress": 0.518,
       "levelRole": null
     },
     {
@@ -743,7 +743,7 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "NADPRO",
+      "name": "IN | NADPRO",
       "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
       "level": 1,
       "progress": 0.37,
@@ -876,6 +876,12 @@ window.CAPY_DATA = {
           "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
           "role": "Supervisor",
           "color": "#2274d8"
+        },
+        {
+          "name": "IN | NADPRO",
+          "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
+          "role": "Inspectors",
+          "color": "#28cd90"
         }
       ]
     }
