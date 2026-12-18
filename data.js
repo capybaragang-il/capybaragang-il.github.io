@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797614041698,
+  "updatedAt": 1797614641560,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://crops-boots-celtic-gods.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -349,7 +349,7 @@ window.CAPY_DATA = {
     },
     {
       "name": "alinnn",
-      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/69d80b93d1e9b21144a16570a51d6d86.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/ec6cc9ba8f3c1298f6ea9033adb33e05.png?size=128",
       "text": "14 בדצמבר",
       "day": 14,
       "month": 12,
@@ -395,7 +395,7 @@ window.CAPY_DATA = {
     },
     {
       "name": "alinnn",
-      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/69d80b93d1e9b21144a16570a51d6d86.png?size=64",
+      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/ec6cc9ba8f3c1298f6ea9033adb33e05.png?size=64",
       "day": 14,
       "month": 12
     }
