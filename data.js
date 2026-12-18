@@ -5,7 +5,7 @@ window.CAPY_DATA = {
       "id": "1583068068010008607",
       "channel": "server-updates",
       "author": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=64",
       "text": "✦・┈┈・┈┈・⚡・┈┈・┈┈・✦\n🔥 𝐄𝐍𝐂𝐇𝐀𝐈𝐍 𝐒𝐌𝐏 𝐈𝐋 🔥\n✦・┈┈・┈┈・⚡・┈┈・┈┈・✦\nנמאס לכם משרתי SMP רגילים שנמרחים ונהיים משעממים אחרי יומיים? מחפשים אקשן אמיתי?\nבואו ל־Enchain SMP – שרת איוונטים מטורף שבו כל עונה נפתחת לשבוע אחד בלבד!\nהקטע של השרת? אין חוקים לכישופים.\nיש לנו פלאגין פרטי שנותן לכם לשים כל כישוף על כל חפץ וליצור שילובים שבורים לגמרי במרוץ נגד הזמן כדי להתכונן לקרב הסופי.\n━━━━━━━ ⟡ ━━━━━━━\nמה מחכה לכם בשרת?\n⏳ איוונט של שבוע ⇽ השרת נפתח רק לשבוע אחד בכל פעם! אין זמן להתמרח, כל דקה חשובה כדי להתחזק ולהשיג גיר.\n✨ פלאגין Enchain ייחודי ⇽ שלבו כישופים בלי הגבלות של מיינקראפט רגיל ותבנו נשקים וחפצים אגדיים.\n🌩️ שילובים שוברי משחק ⇽ חרב עם Channeling שמורידה ברקים בכל מכה, Riptide שמשגר אתכם באוויר, ועוד מלא שילובים סודיים שתצטרכו לגלות לבד.\n⚔️ PvP, קלאנים ובגידות ⇽ שבוע אחד להשיג משאבים, לסגור בריתות (או לתקוע סכין בגב) ולהתכונן לסוף השבוע.\n💀 ה־PURGE (קרב הסיום) ⇽ בסוף השבוע מתחיל הטירוף: כולם עוברים ל־Hardcore (מוות אחד ואתם בחוץ!), הבורדר נסגר וה־Locator Bar נדלק ככה שאף אחד לא יכול להתחבא – עד שנשאר שורד אחרון!\n🖥️ אחסון חזק ובלי לאגים ⇽ שרת מושקע שיכול להחזיק את כל הכישופים וקרבות הסיום חלק לגמרי, עם צוות זמין וקהילה ישראלית פעילה.\n━━━━━━━ ⟡ ━━━━━━━\nחושבים שאתם יכולים להרכיב את הבילד הכי שבור בשרת ולשרוד את ה־Purge?\nאל תפספסו את הפתיחה הקרובה – כנסו עכשיו לדיסקורד כדי לתפוס מקום ולהתעדכן מתי השרת עולה!\n✦・┈┈・┈┈・💬・┈┈・┈┈・✦\n🔗 הדיסקורד שלנו: \nhttps://discord.gg/uMygmPq5A\nמחכים לכם באיוונט הקרוב של Enchain SMP 🔥\n✦・┈┈・┈┈・⚡・┈┈・┈┈・✦",
       "image": null,
       "at": 1797503239396,
@@ -15,7 +15,7 @@ window.CAPY_DATA = {
       "id": "1581608645357994078",
       "channel": "server-updates",
       "author": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=64",
       "text": "נשמח שתצביעו לשרת זה יעזור לנו מאוד",
       "image": null,
       "at": 1797155285921,
@@ -25,7 +25,7 @@ window.CAPY_DATA = {
       "id": "1580990472480890881",
       "channel": "server-updates",
       "author": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=64",
       "text": "# היי , השרת שלנו נכנס לסרבר ליסט רוצו להצביע\n**השרת שלנו נכנס לרשימת השרתים המובילים ב - `Server List IL`**\n\nואנחנו צריכים את עזרתכם כדי להגיע למקום הראשון! `🥇`\nאיך אתם יכולים לעזור? היכנסו לשרת הדיסקורד שלהם והצביעו לשרת שלנו – __כל הצבעה נחשבת!__\n\n__מה מחכה לכם בשרת?__\n> .מגוון שרתי פייבאם\n> .קהילות וחניות מכל הסוגים\n> !הגרלות שבועיות ופרסים שווים\n\nלכניסה והצבעה - https://discord.gg/Uj6gtg9NV5",
       "image": null,
       "at": 1797007902022,
@@ -35,7 +35,7 @@ window.CAPY_DATA = {
       "id": "1580902155257253929",
       "channel": "server-updates",
       "author": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=64",
       "text": "# __הוספנו בלאק גק לשרת🃏__\n\nהוספנו משחק בלאק גק לשרת \nמוזמנים לשחק בחדר של ה #（🕹️）arcade  וכל ההסבר מכה לכם שם \n\n-# רוצו לשחק, לצבור XP ולהתקדם בדרגות!",
       "image": null,
       "at": 1796986845555,
@@ -55,7 +55,7 @@ window.CAPY_DATA = {
       "id": "1577309631779176599",
       "channel": "server-updates",
       "author": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=64",
       "text": "# 🎉 השרת נפתח רשמית!\n\nהיי לכולם 👋\nאחרי הרבה עבודה **Capybara Gang** סוף סוף פתוח, ואנחנו ממש שמחים שאתם פה 🦫\n\n\n## __**הגרלות בדרך 👀**__\nאנחנו כבר מתכננים לכם **הגרלות על המון דברים שווים** 🔥\nאז תישארו מעודכנים, יהיה שווה את זה\n\n## __**מחפשים צוות! 🛡️**__\nהשרת רק התחיל ואנחנו **צריכים אנשים שיעזרו לנו** \nאם אתם פעילים, אחראים ובא לכם להיות חלק מזה, תגישו בקשה ב־#（📝）staff-application ✍️\n\n## __**תזמינו חברים!**__\nכמה שיותר אנשים, ככה יותר כיף 😎\n**נשמח מאוד שתזמינו חברים** ותעזרו לנו לגדול 💪\n\n-# יש לכם רעיון לשרת? תכתבו לנו ב #（💡）server-ideas  אנחנו קוראים הכל ❤️\n||  & @server updates  ||",
       "image": null,
       "at": 1796130321212,
@@ -83,7 +83,7 @@ window.CAPY_DATA = {
       },
       {
         "name": "OW | teom",
-        "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+        "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
         "wins": 19,
         "played": 38,
         "rate": 0.5,
@@ -161,7 +161,7 @@ window.CAPY_DATA = {
         "name": "אבן נייר ומספריים",
         "champion": {
           "name": "OW | teom",
-          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
           "wins": 4
         }
       },
@@ -170,7 +170,7 @@ window.CAPY_DATA = {
         "name": "משחק זיכרון",
         "champion": {
           "name": "OW | teom",
-          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
           "wins": 1
         }
       },
@@ -188,7 +188,7 @@ window.CAPY_DATA = {
         "name": "נחש את המספר",
         "champion": {
           "name": "OW | teom",
-          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
           "wins": 1
         }
       },
@@ -197,7 +197,7 @@ window.CAPY_DATA = {
         "name": "כספת",
         "champion": {
           "name": "OW | teom",
-          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
           "wins": 1
         }
       },
@@ -206,7 +206,7 @@ window.CAPY_DATA = {
         "name": "מי האימפוסטר",
         "champion": {
           "name": "OW | teom",
-          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
           "wins": 2
         }
       },
@@ -215,7 +215,7 @@ window.CAPY_DATA = {
         "name": "אנגרם",
         "champion": {
           "name": "OW | teom",
-          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
           "wins": 1
         }
       }
@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797606842039,
+  "updatedAt": 1797607441301,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://crops-boots-celtic-gods.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -325,7 +325,7 @@ window.CAPY_DATA = {
     },
     {
       "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
@@ -377,7 +377,7 @@ window.CAPY_DATA = {
     },
     {
       "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=64",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=64",
       "day": 17,
       "month": 9
     },
@@ -724,7 +724,7 @@ window.CAPY_DATA = {
     },
     {
       "name": "OW | teom",
-      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 3,
       "progress": 0.018,
       "levelRole": null
@@ -828,7 +828,7 @@ window.CAPY_DATA = {
         },
         {
           "name": "OW | teom",
-          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
           "role": "Owners",
           "color": "#5998c1"
         },
