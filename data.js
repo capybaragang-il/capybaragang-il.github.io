@@ -290,7 +290,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797589757939,
+  "updatedAt": 1797590357228,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://griffin-letting-survivors-governments.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -602,7 +602,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-18",
-      "messages": 2,
+      "messages": 14,
       "voice": 1423,
       "joins": 0,
       "members": 32
@@ -693,9 +693,9 @@ window.CAPY_DATA = {
     "staffCount": 8
   },
   "stats": {
-    "drops": 30,
+    "drops": 32,
     "giveaways": 12,
-    "totalXp": 25875
+    "totalXp": 25890
   },
   "leaderboard": [
     {
@@ -732,7 +732,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
       "level": 2,
-      "progress": 0.488,
+      "progress": 0.512,
       "levelRole": null
     },
     {
@@ -760,7 +760,7 @@ window.CAPY_DATA = {
       "name": "Mr. Bean",
       "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/6c6a4d789eaff3814a3f6783b2c546b6.png?size=128",
       "level": 0,
-      "progress": 0.806,
+      "progress": 0.812,
       "levelRole": null
     },
     {
@@ -882,6 +882,24 @@ window.CAPY_DATA = {
   ],
   "winners": [
     {
+      "kind": "drop",
+      "title": "שאלה ותשובות",
+      "prize": "10 אלף קודים לא בדוקים לנייטרו",
+      "names": [
+        "alinnn"
+      ],
+      "at": 1797590264926
+    },
+    {
+      "kind": "drop",
+      "title": "הכפתור הנכון",
+      "prize": "10 אלף קודים לא בדוקים לנייטרו",
+      "names": [
+        "OW | teom"
+      ],
+      "at": 1797590045328
+    },
+    {
       "kind": "giveaway",
       "title": "הגרלה",
       "prize": "הגרלה חדשה על משתמש נטפליקס",
@@ -934,24 +952,6 @@ window.CAPY_DATA = {
         "OW | teom"
       ],
       "at": 1796313527608
-    },
-    {
-      "kind": "drop",
-      "title": "לחיצה ראשונה",
-      "prize": "1,000,000 XP",
-      "names": [
-        "OW | Amitos836"
-      ],
-      "at": 1796291736759
-    },
-    {
-      "kind": "drop",
-      "title": "הגרלה מהירה",
-      "prize": "200 XP",
-      "names": [
-        "AR | Nil"
-      ],
-      "at": 1796214831991
     }
   ]
 };
