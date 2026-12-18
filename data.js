@@ -290,7 +290,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797598157442,
+  "updatedAt": 1797598757318,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://griffin-letting-survivors-governments.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -506,106 +506,106 @@ window.CAPY_DATA = {
       "date": "2026-12-04",
       "messages": 32,
       "voice": 1300,
-      "joins": 2,
-      "members": 17
+      "joins": 1,
+      "members": 16
     },
     {
       "date": "2026-12-05",
       "messages": 18,
       "voice": 21865,
       "joins": 1,
-      "members": 18
+      "members": 17
     },
     {
       "date": "2026-12-06",
       "messages": 3,
       "voice": 46,
       "joins": 0,
-      "members": 18
+      "members": 17
     },
     {
       "date": "2026-12-07",
       "messages": 27,
       "voice": 9882,
       "joins": 1,
-      "members": 19
+      "members": 18
     },
     {
       "date": "2026-12-08",
       "messages": 8,
       "voice": 325,
       "joins": 0,
-      "members": 19
+      "members": 18
     },
     {
       "date": "2026-12-09",
       "messages": 18,
       "voice": 0,
       "joins": 2,
-      "members": 21
+      "members": 20
     },
     {
       "date": "2026-12-10",
       "messages": 5,
       "voice": 0,
       "joins": 0,
-      "members": 21
+      "members": 20
     },
     {
       "date": "2026-12-11",
       "messages": 13,
       "voice": 0,
       "joins": 1,
-      "members": 22
+      "members": 21
     },
     {
       "date": "2026-12-12",
       "messages": 19,
       "voice": 0,
       "joins": 0,
-      "members": 22
+      "members": 21
     },
     {
       "date": "2026-12-13",
       "messages": 42,
       "voice": 11,
       "joins": 6,
-      "members": 28
+      "members": 27
     },
     {
       "date": "2026-12-14",
       "messages": 31,
       "voice": 0,
       "joins": 3,
-      "members": 31
+      "members": 30
     },
     {
       "date": "2026-12-15",
       "messages": 25,
       "voice": 3,
       "joins": 1,
-      "members": 32
+      "members": 31
     },
     {
       "date": "2026-12-16",
       "messages": 5,
       "voice": 3200,
       "joins": 0,
-      "members": 32
+      "members": 31
     },
     {
       "date": "2026-12-17",
       "messages": 21,
       "voice": 5278,
       "joins": 0,
-      "members": 32
+      "members": 31
     },
     {
       "date": "2026-12-18",
       "messages": 24,
       "voice": 1423,
       "joins": 0,
-      "members": 32
+      "members": 31
     }
   ],
   "application": {
@@ -685,8 +685,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 34,
-    "humans": 32,
+    "members": 33,
+    "humans": 31,
     "boosts": 2,
     "boostTier": 1,
     "createdAt": 1792932931413,
@@ -695,7 +695,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 32,
     "giveaways": 12,
-    "totalXp": 25893
+    "totalXp": 22535
   },
   "leaderboard": [
     {
@@ -713,16 +713,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
       "level": 6,
       "progress": 0.7413333333333333,
-      "levelRole": {
-        "name": "Lvl 5 |  קפיברה מטימו",
-        "color": "#e56b14"
-      }
-    },
-    {
-      "name": "CA | juice",
-      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-      "level": 6,
-      "progress": 0.144,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -775,6 +765,13 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/955131587471761458/3edcfa61746bf1d022871df5248346c4.png?size=128",
       "level": 0,
       "progress": 0.506,
+      "levelRole": null
+    },
+    {
+      "name": "THErealmor",
+      "avatar": "https://cdn.discordapp.com/avatars/1561061918116937744/c82b3fa769ed6e6ffdea579381ed5f5c.png?size=128",
+      "level": 0,
+      "progress": 0.5,
       "levelRole": null
     }
   ],
