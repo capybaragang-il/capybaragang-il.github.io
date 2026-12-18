@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797606241234,
+  "updatedAt": 1797606842039,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://crops-boots-celtic-gods.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -608,8 +608,8 @@ window.CAPY_DATA = {
       "date": "2026-12-18",
       "messages": 24,
       "voice": 1423,
-      "joins": 0,
-      "members": 31
+      "joins": 1,
+      "members": 32
     }
   ],
   "application": {
@@ -689,8 +689,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 33,
-    "humans": 31,
+    "members": 34,
+    "humans": 32,
     "boosts": 2,
     "boostTier": 1,
     "createdAt": 1792932931413,
@@ -699,7 +699,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 32,
     "giveaways": 12,
-    "totalXp": 23035
+    "totalXp": 23285
   },
   "leaderboard": [
     {
