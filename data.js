@@ -290,7 +290,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797586757122,
+  "updatedAt": 1797587356994,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://griffin-letting-survivors-governments.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -603,7 +603,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-18",
       "messages": 2,
-      "voice": 414,
+      "voice": 1014,
       "joins": 0,
       "members": 32
     }
@@ -695,7 +695,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 30,
     "giveaways": 12,
-    "totalXp": 25773
+    "totalXp": 25833
   },
   "leaderboard": [
     {
@@ -746,7 +746,7 @@ window.CAPY_DATA = {
       "name": "NADPRO",
       "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
       "level": 1,
-      "progress": 0.166,
+      "progress": 0.286,
       "levelRole": null
     },
     {
