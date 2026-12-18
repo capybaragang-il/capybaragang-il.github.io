@@ -77,17 +77,25 @@ window.CAPY_DATA = {
         "name": "STM | Dor The Boss",
         "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
         "wins": 20,
-        "played": 34,
-        "rate": 0.5882352941176471,
+        "played": 35,
+        "rate": 0.5714285714285714,
         "fav": "איקס עיגול"
       },
       {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-        "wins": 16,
-        "played": 35,
-        "rate": 0.45714285714285713,
+        "wins": 17,
+        "played": 36,
+        "rate": 0.4722222222222222,
         "fav": "עץ או פלי"
+      },
+      {
+        "name": "SV | Gevos",
+        "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
+        "wins": 2,
+        "played": 2,
+        "rate": 1,
+        "fav": "כספת"
       },
       {
         "name": "OW | Amitos836",
@@ -112,14 +120,6 @@ window.CAPY_DATA = {
         "played": 1,
         "rate": 1,
         "fav": "אבן נייר ומספריים"
-      },
-      {
-        "name": "SV | Gevos",
-        "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
-        "wins": 1,
-        "played": 1,
-        "rate": 1,
-        "fav": "כספת"
       },
       {
         "name": "pizza",
@@ -205,8 +205,8 @@ window.CAPY_DATA = {
         "type": "imp",
         "name": "מי האימפוסטר",
         "champion": {
-          "name": "THErealmor",
-          "avatar": "https://cdn.discordapp.com/avatars/1561061918116937744/c82b3fa769ed6e6ffdea579381ed5f5c.png?size=128",
+          "name": "OW | teom",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
           "wins": 1
         }
       },
@@ -290,7 +290,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797600557554,
+  "updatedAt": 1797601157500,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://griffin-letting-survivors-governments.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -695,7 +695,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 32,
     "giveaways": 12,
-    "totalXp": 22535
+    "totalXp": 22785
   },
   "leaderboard": [
     {
@@ -711,8 +711,8 @@ window.CAPY_DATA = {
     {
       "name": "SV | Gevos",
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
-      "level": 6,
-      "progress": 0.7413333333333333,
+      "level": 7,
+      "progress": 0.07466666666666667,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
