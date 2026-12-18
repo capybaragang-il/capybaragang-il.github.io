@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797612841407,
+  "updatedAt": 1797613441544,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://crops-boots-celtic-gods.trycloudflare.com",
   "clientId": "1563896983662366722",
