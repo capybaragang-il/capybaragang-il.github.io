@@ -77,25 +77,25 @@ window.CAPY_DATA = {
         "name": "STM | Dor The Boss",
         "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
         "wins": 20,
-        "played": 35,
-        "rate": 0.5714285714285714,
+        "played": 37,
+        "rate": 0.5405405405405406,
         "fav": "איקס עיגול"
       },
       {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-        "wins": 17,
-        "played": 36,
-        "rate": 0.4722222222222222,
+        "wins": 19,
+        "played": 38,
+        "rate": 0.5,
         "fav": "עץ או פלי"
       },
       {
         "name": "SV | Gevos",
         "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
-        "wins": 2,
-        "played": 2,
+        "wins": 3,
+        "played": 3,
         "rate": 1,
-        "fav": "כספת"
+        "fav": "מי האימפוסטר"
       },
       {
         "name": "OW | Amitos836",
@@ -207,13 +207,17 @@ window.CAPY_DATA = {
         "champion": {
           "name": "OW | teom",
           "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-          "wins": 1
+          "wins": 2
         }
       },
       {
         "type": "ana",
         "name": "אנגרם",
-        "champion": null
+        "champion": {
+          "name": "OW | teom",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
+          "wins": 1
+        }
       }
     ]
   },
@@ -290,9 +294,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797601157500,
+  "updatedAt": 1797601748347,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://griffin-letting-survivors-governments.trycloudflare.com",
+  "apiUrl": "https://crops-boots-celtic-gods.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -695,7 +699,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 32,
     "giveaways": 12,
-    "totalXp": 22785
+    "totalXp": 23035
   },
   "leaderboard": [
     {
@@ -721,8 +725,8 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/ac91e870076c00bb1fe08d1211fe89ec.png?size=128",
-      "level": 2,
-      "progress": 0.518,
+      "level": 3,
+      "progress": 0.018,
       "levelRole": null
     },
     {
