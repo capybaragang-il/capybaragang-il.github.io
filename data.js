@@ -290,7 +290,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797572956614,
+  "updatedAt": 1797573557212,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://griffin-letting-survivors-governments.trycloudflare.com",
   "clientId": "1563896983662366722",
