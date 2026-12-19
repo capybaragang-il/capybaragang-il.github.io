@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797691644476,
+  "updatedAt": 1797692244256,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://closer-fur-productivity-imposed.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -336,14 +336,6 @@ window.CAPY_DATA = {
       "day": 10,
       "month": 12,
       "daysLeft": 356
-    },
-    {
-      "name": "alinnn",
-      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/6b2e1bf5142248a8f156e3950214c927.png?size=128",
-      "text": "14 בדצמבר",
-      "day": 14,
-      "month": 12,
-      "daysLeft": 360
     }
   ],
   "calendarBirthdays": [
@@ -381,12 +373,6 @@ window.CAPY_DATA = {
       "name": "Mr. Bean",
       "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/6c6a4d789eaff3814a3f6783b2c546b6.png?size=64",
       "day": 10,
-      "month": 12
-    },
-    {
-      "name": "alinnn",
-      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/6b2e1bf5142248a8f156e3950214c927.png?size=64",
-      "day": 14,
       "month": 12
     }
   ],
@@ -556,50 +542,50 @@ window.CAPY_DATA = {
       "date": "2026-12-13",
       "messages": 42,
       "voice": 11,
-      "joins": 6,
-      "members": 27
+      "joins": 5,
+      "members": 26
     },
     {
       "date": "2026-12-14",
       "messages": 31,
       "voice": 0,
       "joins": 3,
-      "members": 30
+      "members": 29
     },
     {
       "date": "2026-12-15",
       "messages": 25,
       "voice": 3,
       "joins": 1,
-      "members": 31
+      "members": 30
     },
     {
       "date": "2026-12-16",
       "messages": 5,
       "voice": 3200,
       "joins": 0,
-      "members": 31
+      "members": 30
     },
     {
       "date": "2026-12-17",
       "messages": 21,
       "voice": 5278,
       "joins": 0,
-      "members": 31
+      "members": 30
     },
     {
       "date": "2026-12-18",
       "messages": 28,
       "voice": 1423,
       "joins": 1,
-      "members": 32
+      "members": 31
     },
     {
       "date": "2026-12-19",
       "messages": 2,
       "voice": 0,
       "joins": 1,
-      "members": 33
+      "members": 32
     }
   ],
   "application": {
@@ -679,8 +665,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 35,
-    "humans": 33,
+    "members": 34,
+    "humans": 32,
     "boosts": 2,
     "boostTier": 1,
     "createdAt": 1792932931413,
@@ -880,15 +866,6 @@ window.CAPY_DATA = {
   "winners": [
     {
       "kind": "drop",
-      "title": "שאלה ותשובות",
-      "prize": "10 אלף קודים לא בדוקים לנייטרו",
-      "names": [
-        "alinnn"
-      ],
-      "at": 1797590264926
-    },
-    {
-      "kind": "drop",
       "title": "הכפתור הנכון",
       "prize": "10 אלף קודים לא בדוקים לנייטרו",
       "names": [
@@ -949,6 +926,15 @@ window.CAPY_DATA = {
         "OW | teom"
       ],
       "at": 1796313527608
+    },
+    {
+      "kind": "drop",
+      "title": "לחיצה ראשונה",
+      "prize": "1,000,000 XP",
+      "names": [
+        "OW | Amitos836"
+      ],
+      "at": 1796291736759
     }
   ]
 };
