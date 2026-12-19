@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797711221376,
+  "updatedAt": 1797711822021,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://fur-differences-joan-folding.trycloudflare.com",
   "clientId": "1563896983662366722",
