@@ -294,9 +294,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797661660384,
+  "updatedAt": 1797662682306,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://respiratory-distance-sole-copyrighted.trycloudflare.com",
+  "apiUrl": "https://closer-fur-productivity-imposed.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
