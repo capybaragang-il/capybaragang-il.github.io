@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797712421328,
+  "updatedAt": 1797713021286,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://fur-differences-joan-folding.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -331,7 +331,7 @@ window.CAPY_DATA = {
     },
     {
       "name": "Mr. Bean",
-      "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/6c6a4d789eaff3814a3f6783b2c546b6.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/29afc10e90c89b9c8efed89ceeebfbf1.png?size=128",
       "text": "10 בדצמבר",
       "day": 10,
       "month": 12,
@@ -371,7 +371,7 @@ window.CAPY_DATA = {
     },
     {
       "name": "Mr. Bean",
-      "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/6c6a4d789eaff3814a3f6783b2c546b6.png?size=64",
+      "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/29afc10e90c89b9c8efed89ceeebfbf1.png?size=64",
       "day": 10,
       "month": 12
     }
@@ -738,7 +738,7 @@ window.CAPY_DATA = {
     },
     {
       "name": "Mr. Bean",
-      "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/6c6a4d789eaff3814a3f6783b2c546b6.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/29afc10e90c89b9c8efed89ceeebfbf1.png?size=128",
       "level": 0,
       "progress": 0.812,
       "levelRole": null
