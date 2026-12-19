@@ -75,8 +75,8 @@ window.CAPY_DATA = {
         "name": "OW | teom",
         "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
         "wins": 19,
-        "played": 38,
-        "rate": 0.5,
+        "played": 39,
+        "rate": 0.48717948717948717,
         "fav": "עץ או פלי"
       },
       {
@@ -284,9 +284,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797695660266,
+  "updatedAt": 1797696467300,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://clinical-korean-tba-zero.trycloudflare.com",
+  "apiUrl": "https://magnitude-acceptance-magic-valves.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -675,9 +675,19 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 33,
     "giveaways": 12,
-    "totalXp": 24316
+    "totalXp": 1000024316
   },
   "leaderboard": [
+    {
+      "name": "MR | Noam_E",
+      "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
+      "level": 444476,
+      "progress": 0.672,
+      "levelRole": {
+        "name": "Lvl 100 | מלך הקפיברות",
+        "color": "#119cff"
+      }
+    },
     {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
@@ -745,13 +755,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/955131587471761458/3edcfa61746bf1d022871df5248346c4.png?size=128",
       "level": 0,
       "progress": 0.506,
-      "levelRole": null
-    },
-    {
-      "name": "THErealmor",
-      "avatar": "https://cdn.discordapp.com/avatars/1561061918116937744/c82b3fa769ed6e6ffdea579381ed5f5c.png?size=128",
-      "level": 0,
-      "progress": 0.5,
       "levelRole": null
     }
   ],
