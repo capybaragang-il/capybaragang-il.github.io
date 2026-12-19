@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797669744315,
+  "updatedAt": 1797670644149,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://closer-fur-productivity-imposed.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -606,7 +606,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-19",
-      "messages": 0,
+      "messages": 1,
       "voice": 0,
       "joins": 0,
       "members": 32
@@ -699,7 +699,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 33,
     "giveaways": 12,
-    "totalXp": 23285
+    "totalXp": 23288
   },
   "leaderboard": [
     {
@@ -726,7 +726,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 3,
-      "progress": 0.018,
+      "progress": 0.024,
       "levelRole": null
     },
     {
