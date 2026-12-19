@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797688644369,
+  "updatedAt": 1797689244231,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://closer-fur-productivity-imposed.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -608,8 +608,8 @@ window.CAPY_DATA = {
       "date": "2026-12-19",
       "messages": 1,
       "voice": 0,
-      "joins": 0,
-      "members": 32
+      "joins": 1,
+      "members": 33
     }
   ],
   "application": {
@@ -689,8 +689,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 34,
-    "humans": 32,
+    "members": 35,
+    "humans": 33,
     "boosts": 2,
     "boostTier": 1,
     "createdAt": 1792932931413,
@@ -699,7 +699,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 33,
     "giveaways": 12,
-    "totalXp": 24063
+    "totalXp": 24313
   },
   "leaderboard": [
     {
