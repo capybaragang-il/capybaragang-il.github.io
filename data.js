@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797676044838,
+  "updatedAt": 1797676644313,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://closer-fur-productivity-imposed.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -699,7 +699,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 33,
     "giveaways": 12,
-    "totalXp": 23288
+    "totalXp": 24063
   },
   "leaderboard": [
     {
@@ -726,7 +726,14 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 3,
-      "progress": 0.024,
+      "progress": 0.824,
+      "levelRole": null
+    },
+    {
+      "name": "IN | NADPRO",
+      "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
+      "level": 1,
+      "progress": 0.97,
       "levelRole": null
     },
     {
@@ -734,13 +741,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
       "level": 1,
       "progress": 0.786,
-      "levelRole": null
-    },
-    {
-      "name": "IN | NADPRO",
-      "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
-      "level": 1,
-      "progress": 0.37,
       "levelRole": null
     },
     {
