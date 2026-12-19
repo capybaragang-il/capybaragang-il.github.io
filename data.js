@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797696467300,
+  "updatedAt": 1797696475800,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://magnitude-acceptance-magic-valves.trycloudflare.com",
   "clientId": "1563896983662366722",
