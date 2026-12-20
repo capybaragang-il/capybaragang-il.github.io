@@ -66,9 +66,9 @@ window.CAPY_DATA = {
       {
         "name": "STM | Dor The Boss",
         "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-        "wins": 20,
-        "played": 37,
-        "rate": 0.5405405405405406,
+        "wins": 21,
+        "played": 44,
+        "rate": 0.4772727272727273,
         "fav": "איקס עיגול"
       },
       {
@@ -143,7 +143,7 @@ window.CAPY_DATA = {
         "champion": {
           "name": "STM | Dor The Boss",
           "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-          "wins": 19
+          "wins": 20
         }
       },
       {
@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797791023376,
+  "updatedAt": 1797791623060,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://fur-differences-joan-folding.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -582,8 +582,8 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-20",
-      "messages": 24,
-      "voice": 585,
+      "messages": 33,
+      "voice": 800,
       "joins": 0,
       "members": 31
     }
@@ -675,7 +675,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 12,
-    "totalXp": 1000024909
+    "totalXp": 1000024960
   },
   "leaderboard": [
     {
@@ -712,7 +712,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 4,
-      "progress": 0.504,
+      "progress": 0.588,
       "levelRole": null
     },
     {
