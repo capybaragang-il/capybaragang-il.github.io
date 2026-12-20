@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797789823024,
+  "updatedAt": 1797790423044,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://fur-differences-joan-folding.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -582,7 +582,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-20",
-      "messages": 13,
+      "messages": 23,
       "voice": 5,
       "joins": 0,
       "members": 31
@@ -673,9 +673,9 @@ window.CAPY_DATA = {
     "staffCount": 9
   },
   "stats": {
-    "drops": 33,
+    "drops": 34,
     "giveaways": 12,
-    "totalXp": 1000024599
+    "totalXp": 1000024605
   },
   "leaderboard": [
     {
@@ -712,7 +712,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 3,
-      "progress": 0.884,
+      "progress": 0.896,
       "levelRole": null
     },
     {
@@ -869,6 +869,15 @@ window.CAPY_DATA = {
   "winners": [
     {
       "kind": "drop",
+      "title": "הגרלה מהירה",
+      "prize": "10 קודים לא בדוקים לנייטרו",
+      "names": [
+        "STM | Dor The Boss"
+      ],
+      "at": 1797789823111
+    },
+    {
+      "kind": "drop",
       "title": "הכפתור הנכון",
       "prize": "10 אלף קודים לא בדוקים לנייטרו",
       "names": [
@@ -929,15 +938,6 @@ window.CAPY_DATA = {
         "OW | teom"
       ],
       "at": 1796313527608
-    },
-    {
-      "kind": "drop",
-      "title": "לחיצה ראשונה",
-      "prize": "1,000,000 XP",
-      "names": [
-        "OW | Amitos836"
-      ],
-      "at": 1796291736759
     }
   ]
 };
