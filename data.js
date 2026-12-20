@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797790423044,
+  "updatedAt": 1797791023376,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://fur-differences-joan-folding.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -582,8 +582,8 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-20",
-      "messages": 23,
-      "voice": 5,
+      "messages": 24,
+      "voice": 585,
       "joins": 0,
       "members": 31
     }
@@ -675,7 +675,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 12,
-    "totalXp": 1000024605
+    "totalXp": 1000024909
   },
   "leaderboard": [
     {
@@ -711,8 +711,8 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
-      "level": 3,
-      "progress": 0.896,
+      "level": 4,
+      "progress": 0.504,
       "levelRole": null
     },
     {
