@@ -284,9 +284,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797792823502,
+  "updatedAt": 1797794956930,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://fur-differences-joan-folding.trycloudflare.com",
+  "apiUrl": "https://actively-russia-string-perry.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -582,8 +582,8 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-20",
-      "messages": 38,
-      "voice": 4373,
+      "messages": 40,
+      "voice": 7391,
       "joins": 0,
       "members": 30
     }
@@ -675,14 +675,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 13,
-    "totalXp": 1000025287
+    "totalXp": 1000026919
   },
   "leaderboard": [
     {
       "name": "MR | Noam_E",
       "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
       "level": 444476,
-      "progress": 0.672,
+      "progress": 0.8444444444444444,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -711,8 +711,18 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
-      "level": 4,
-      "progress": 0.822,
+      "level": 5,
+      "progress": 0.15733333333333333,
+      "levelRole": {
+        "name": "Lvl 5 |  קפיברה מטימו",
+        "color": "#e56b14"
+      }
+    },
+    {
+      "name": "VIP | ƳARIƝØS🔥",
+      "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
+      "level": 2,
+      "progress": 0.562,
       "levelRole": null
     },
     {
@@ -723,17 +733,17 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "VIP | ƳARIƝØS🔥",
-      "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
-      "level": 1,
-      "progress": 0.786,
-      "levelRole": null
-    },
-    {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/d1165f8734f05ae26b2d3c4dc96965f4.png?size=128",
       "level": 1,
-      "progress": 0.006,
+      "progress": 0.282,
+      "levelRole": null
+    },
+    {
+      "name": "CA | juice",
+      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
+      "level": 1,
+      "progress": 0.124,
       "levelRole": null
     },
     {
@@ -747,14 +757,7 @@ window.CAPY_DATA = {
       "name": "AR | Nil",
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/57fe5bb8d773cced8351d344700df94e.png?size=128",
       "level": 0,
-      "progress": 0.664,
-      "levelRole": null
-    },
-    {
-      "name": "גלקסי גיים",
-      "avatar": "https://cdn.discordapp.com/avatars/1329509296295247943/1dcf250dc7f159f86b0749bd90374f7c.png?size=128",
-      "level": 0,
-      "progress": 0.646,
+      "progress": 0.784,
       "levelRole": null
     }
   ],
@@ -800,14 +803,14 @@ window.CAPY_DATA = {
       "name": "הנהלה",
       "members": [
         {
-          "name": "OW | Amitos836",
-          "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/d1165f8734f05ae26b2d3c4dc96965f4.png?size=128",
+          "name": "OW | teom",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
           "role": "Owners",
           "color": "#5998c1"
         },
         {
-          "name": "OW | teom",
-          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
+          "name": "OW | Amitos836",
+          "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/d1165f8734f05ae26b2d3c4dc96965f4.png?size=128",
           "role": "Owners",
           "color": "#5998c1"
         },
