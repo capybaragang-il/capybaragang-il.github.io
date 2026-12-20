@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797782622807,
+  "updatedAt": 1797783222617,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://fur-differences-joan-folding.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -535,57 +535,57 @@ window.CAPY_DATA = {
       "date": "2026-12-13",
       "messages": 42,
       "voice": 11,
-      "joins": 5,
-      "members": 26
+      "joins": 4,
+      "members": 25
     },
     {
       "date": "2026-12-14",
       "messages": 31,
       "voice": 0,
       "joins": 3,
-      "members": 29
+      "members": 28
     },
     {
       "date": "2026-12-15",
       "messages": 25,
       "voice": 3,
       "joins": 1,
-      "members": 30
+      "members": 29
     },
     {
       "date": "2026-12-16",
       "messages": 5,
       "voice": 3200,
       "joins": 0,
-      "members": 30
+      "members": 29
     },
     {
       "date": "2026-12-17",
       "messages": 21,
       "voice": 5278,
       "joins": 0,
-      "members": 30
+      "members": 29
     },
     {
       "date": "2026-12-18",
       "messages": 28,
       "voice": 1423,
       "joins": 1,
-      "members": 31
+      "members": 30
     },
     {
       "date": "2026-12-19",
       "messages": 2,
       "voice": 0,
       "joins": 1,
-      "members": 32
+      "members": 31
     },
     {
       "date": "2026-12-20",
       "messages": 11,
-      "voice": 0,
+      "voice": 5,
       "joins": 0,
-      "members": 32
+      "members": 31
     }
   ],
   "application": {
@@ -665,8 +665,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 34,
-    "humans": 32,
+    "members": 33,
+    "humans": 31,
     "boosts": 2,
     "boostTier": 1,
     "createdAt": 1792932931413,
