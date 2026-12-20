@@ -52,7 +52,18 @@ window.CAPY_DATA = {
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "giveaway:1584279275924623485",
+      "date": "2026-12-20",
+      "time": "20:50",
+      "title": "הגרלה: 30 קודים לא בדוקים לנייטרו (15 לכל אחד)",
+      "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
+      "emoji": "🎉",
+      "visibility": "public",
+      "auto": true
+    }
+  ],
   "arcade": {
     "top": [
       {
@@ -284,7 +295,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797791623060,
+  "updatedAt": 1797792222962,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://fur-differences-joan-folding.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -458,134 +469,134 @@ window.CAPY_DATA = {
       "date": "2026-12-02",
       "messages": 44,
       "voice": 175,
-      "joins": 1,
-      "members": 14
+      "joins": 0,
+      "members": 13
     },
     {
       "date": "2026-12-03",
       "messages": 24,
       "voice": 573,
       "joins": 1,
-      "members": 15
+      "members": 14
     },
     {
       "date": "2026-12-04",
       "messages": 32,
       "voice": 1300,
       "joins": 1,
-      "members": 16
+      "members": 15
     },
     {
       "date": "2026-12-05",
       "messages": 18,
       "voice": 21865,
       "joins": 1,
-      "members": 17
+      "members": 16
     },
     {
       "date": "2026-12-06",
       "messages": 3,
       "voice": 46,
       "joins": 0,
-      "members": 17
+      "members": 16
     },
     {
       "date": "2026-12-07",
       "messages": 27,
       "voice": 9882,
       "joins": 1,
-      "members": 18
+      "members": 17
     },
     {
       "date": "2026-12-08",
       "messages": 8,
       "voice": 325,
       "joins": 0,
-      "members": 18
+      "members": 17
     },
     {
       "date": "2026-12-09",
       "messages": 18,
       "voice": 0,
       "joins": 2,
-      "members": 20
+      "members": 19
     },
     {
       "date": "2026-12-10",
       "messages": 5,
       "voice": 0,
       "joins": 0,
-      "members": 20
+      "members": 19
     },
     {
       "date": "2026-12-11",
       "messages": 13,
       "voice": 0,
       "joins": 1,
-      "members": 21
+      "members": 20
     },
     {
       "date": "2026-12-12",
       "messages": 19,
       "voice": 0,
       "joins": 0,
-      "members": 21
+      "members": 20
     },
     {
       "date": "2026-12-13",
       "messages": 42,
       "voice": 11,
       "joins": 4,
-      "members": 25
+      "members": 24
     },
     {
       "date": "2026-12-14",
       "messages": 31,
       "voice": 0,
       "joins": 3,
-      "members": 28
+      "members": 27
     },
     {
       "date": "2026-12-15",
       "messages": 25,
       "voice": 3,
       "joins": 1,
-      "members": 29
+      "members": 28
     },
     {
       "date": "2026-12-16",
       "messages": 5,
       "voice": 3200,
       "joins": 0,
-      "members": 29
+      "members": 28
     },
     {
       "date": "2026-12-17",
       "messages": 21,
       "voice": 5278,
       "joins": 0,
-      "members": 29
+      "members": 28
     },
     {
       "date": "2026-12-18",
       "messages": 28,
       "voice": 1423,
       "joins": 1,
-      "members": 30
+      "members": 29
     },
     {
       "date": "2026-12-19",
       "messages": 2,
       "voice": 0,
       "joins": 1,
-      "members": 31
+      "members": 30
     },
     {
       "date": "2026-12-20",
-      "messages": 33,
-      "voice": 800,
+      "messages": 34,
+      "voice": 2593,
       "joins": 0,
-      "members": 31
+      "members": 30
     }
   ],
   "application": {
@@ -665,8 +676,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 33,
-    "humans": 31,
+    "members": 32,
+    "humans": 30,
     "boosts": 2,
     "boostTier": 1,
     "createdAt": 1792932931413,
@@ -675,7 +686,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 12,
-    "totalXp": 1000024960
+    "totalXp": 1000025125
   },
   "leaderboard": [
     {
@@ -692,7 +703,7 @@ window.CAPY_DATA = {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
       "level": 14,
-      "progress": 0.012,
+      "progress": 0.03,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -712,7 +723,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 4,
-      "progress": 0.588,
+      "progress": 0.702,
       "levelRole": null
     },
     {
@@ -751,10 +762,10 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "YT | ELX_IL",
-      "avatar": "https://cdn.discordapp.com/avatars/955131587471761458/3edcfa61746bf1d022871df5248346c4.png?size=128",
+      "name": "AR | Nil",
+      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/57fe5bb8d773cced8351d344700df94e.png?size=128",
       "level": 0,
-      "progress": 0.506,
+      "progress": 0.568,
       "levelRole": null
     }
   ],
