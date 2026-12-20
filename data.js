@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797803544956,
+  "updatedAt": 1797804144906,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://actively-russia-string-perry.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -295,7 +295,7 @@ window.CAPY_DATA = {
       "text": "30 בדצמבר",
       "day": 30,
       "month": 12,
-      "daysLeft": 10
+      "daysLeft": 9
     },
     {
       "name": "yanyan_2014",
@@ -303,7 +303,7 @@ window.CAPY_DATA = {
       "text": "13 ביוני",
       "day": 13,
       "month": 6,
-      "daysLeft": 175
+      "daysLeft": 174
     },
     {
       "name": "STM | Dor The Boss",
@@ -311,7 +311,7 @@ window.CAPY_DATA = {
       "text": "23 ביוני",
       "day": 23,
       "month": 6,
-      "daysLeft": 185
+      "daysLeft": 184
     },
     {
       "name": "OW | teom",
@@ -319,7 +319,7 @@ window.CAPY_DATA = {
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
-      "daysLeft": 271
+      "daysLeft": 270
     },
     {
       "name": "OW | Amitos836",
@@ -327,7 +327,7 @@ window.CAPY_DATA = {
       "text": "29 באוקטובר",
       "day": 29,
       "month": 10,
-      "daysLeft": 313
+      "daysLeft": 312
     },
     {
       "name": "Mr. Bean",
@@ -335,7 +335,7 @@ window.CAPY_DATA = {
       "text": "10 בדצמבר",
       "day": 10,
       "month": 12,
-      "daysLeft": 355
+      "daysLeft": 354
     }
   ],
   "calendarBirthdays": [
@@ -377,13 +377,6 @@ window.CAPY_DATA = {
     }
   ],
   "charts": [
-    {
-      "date": "2026-11-21",
-      "messages": 1,
-      "voice": 18,
-      "joins": 0,
-      "members": 8
-    },
     {
       "date": "2026-11-22",
       "messages": 0,
@@ -583,7 +576,14 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-20",
       "messages": 41,
-      "voice": 29610,
+      "voice": 30031,
+      "joins": 0,
+      "members": 30
+    },
+    {
+      "date": "2026-12-21",
+      "messages": 0,
+      "voice": 180,
       "joins": 0,
       "members": 30
     }
@@ -675,7 +675,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 13,
-    "totalXp": 1000029362
+    "totalXp": 1000029422
   },
   "leaderboard": [
     {
@@ -728,8 +728,8 @@ window.CAPY_DATA = {
     {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/d1165f8734f05ae26b2d3c4dc96965f4.png?size=128",
-      "level": 2,
-      "progress": 0.998,
+      "level": 3,
+      "progress": 0.118,
       "levelRole": null
     },
     {
