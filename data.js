@@ -56,7 +56,7 @@ window.CAPY_DATA = {
   "arcade": {
     "top": [
       {
-        "name": "CA | CIA | Juice",
+        "name": "CIA | Juice",
         "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
         "wins": 25,
         "played": 56,
@@ -168,7 +168,7 @@ window.CAPY_DATA = {
         "type": "coin",
         "name": "עץ או פלי",
         "champion": {
-          "name": "CA | CIA | Juice",
+          "name": "CIA | Juice",
           "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
           "wins": 19
         }
@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797797544664,
+  "updatedAt": 1797798144545,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://actively-russia-string-perry.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-20",
       "messages": 40,
-      "voice": 17834,
+      "voice": 20076,
       "joins": 0,
       "members": 30
     }
@@ -670,19 +670,19 @@ window.CAPY_DATA = {
     "boosts": 2,
     "boostTier": 1,
     "createdAt": 1792932931413,
-    "staffCount": 9
+    "staffCount": 8
   },
   "stats": {
     "drops": 34,
     "giveaways": 13,
-    "totalXp": 1000028183
+    "totalXp": 1000028405
   },
   "leaderboard": [
     {
       "name": "MR | Noam_E",
       "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
       "level": 444476,
-      "progress": 0.9564444444444444,
+      "progress": 0.9751111111111112,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -722,7 +722,7 @@ window.CAPY_DATA = {
       "name": "VIP | ƳARIƝØS🔥",
       "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
       "level": 3,
-      "progress": 0.566,
+      "progress": 0.686,
       "levelRole": null
     },
     {
@@ -736,14 +736,14 @@ window.CAPY_DATA = {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/d1165f8734f05ae26b2d3c4dc96965f4.png?size=128",
       "level": 1,
-      "progress": 0.798,
+      "progress": 0.918,
       "levelRole": null
     },
     {
-      "name": "CA | CIA | Juice",
+      "name": "CIA | Juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 1,
-      "progress": 0.604,
+      "progress": 0.724,
       "levelRole": null
     },
     {
@@ -841,17 +841,6 @@ window.CAPY_DATA = {
       ]
     },
     {
-      "name": "צוות גבוה",
-      "members": [
-        {
-          "name": "CA | CIA | Juice",
-          "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-          "role": "Co admin",
-          "color": "#ff69b4"
-        }
-      ]
-    },
-    {
       "name": "צוות נמוך",
       "members": [
         {
@@ -921,7 +910,7 @@ window.CAPY_DATA = {
       "title": "מירוץ קפיברות",
       "prize": "500 XP",
       "names": [
-        "CA | CIA | Juice"
+        "CIA | Juice"
       ],
       "at": 1796646131567
     },
