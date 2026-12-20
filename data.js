@@ -52,26 +52,15 @@ window.CAPY_DATA = {
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
     }
   ],
-  "events": [
-    {
-      "id": "giveaway:1584279275924623485",
-      "date": "2026-12-20",
-      "time": "20:50",
-      "title": "הגרלה: 30 קודים לא בדוקים לנייטרו (15 לכל אחד)",
-      "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
-      "emoji": "🎉",
-      "visibility": "public",
-      "auto": true
-    }
-  ],
+  "events": [],
   "arcade": {
     "top": [
       {
         "name": "CA | juice",
         "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
         "wins": 25,
-        "played": 54,
-        "rate": 0.46296296296296297,
+        "played": 56,
+        "rate": 0.44642857142857145,
         "fav": "עץ או פלי"
       },
       {
@@ -295,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797792222962,
+  "updatedAt": 1797792823502,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://fur-differences-joan-folding.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -593,8 +582,8 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-20",
-      "messages": 34,
-      "voice": 2593,
+      "messages": 38,
+      "voice": 4373,
       "joins": 0,
       "members": 30
     }
@@ -685,8 +674,8 @@ window.CAPY_DATA = {
   },
   "stats": {
     "drops": 34,
-    "giveaways": 12,
-    "totalXp": 1000025125
+    "giveaways": 13,
+    "totalXp": 1000025287
   },
   "leaderboard": [
     {
@@ -723,7 +712,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 4,
-      "progress": 0.702,
+      "progress": 0.822,
       "levelRole": null
     },
     {
@@ -755,17 +744,17 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "AR | Nil",
+      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/57fe5bb8d773cced8351d344700df94e.png?size=128",
+      "level": 0,
+      "progress": 0.664,
+      "levelRole": null
+    },
+    {
       "name": "גלקסי גיים",
       "avatar": "https://cdn.discordapp.com/avatars/1329509296295247943/1dcf250dc7f159f86b0749bd90374f7c.png?size=128",
       "level": 0,
       "progress": 0.646,
-      "levelRole": null
-    },
-    {
-      "name": "AR | Nil",
-      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/57fe5bb8d773cced8351d344700df94e.png?size=128",
-      "level": 0,
-      "progress": 0.568,
       "levelRole": null
     }
   ],
@@ -879,6 +868,16 @@ window.CAPY_DATA = {
   ],
   "winners": [
     {
+      "kind": "giveaway",
+      "title": "הגרלה",
+      "prize": "30 קודים לא בדוקים לנייטרו (15 לכל אחד)",
+      "names": [
+        "STM | Dor The Boss",
+        "AR | Nil"
+      ],
+      "at": 1797792614856
+    },
+    {
       "kind": "drop",
       "title": "הגרלה מהירה",
       "prize": "10 קודים לא בדוקים לנייטרו",
@@ -940,15 +939,6 @@ window.CAPY_DATA = {
         "OW | Amitos836"
       ],
       "at": 1796313862024
-    },
-    {
-      "kind": "drop",
-      "title": "מירוץ קפיברות",
-      "prize": "300 XP",
-      "names": [
-        "OW | teom"
-      ],
-      "at": 1796313527608
     }
   ]
 };
