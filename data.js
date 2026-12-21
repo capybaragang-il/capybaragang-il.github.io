@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797889917991,
+  "updatedAt": 1797890519517,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://grocery-sat-amber-gifts.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -295,7 +295,7 @@ window.CAPY_DATA = {
       "text": "30 בדצמבר",
       "day": 30,
       "month": 12,
-      "daysLeft": 9
+      "daysLeft": 8
     },
     {
       "name": "yanyan_2014",
@@ -303,7 +303,7 @@ window.CAPY_DATA = {
       "text": "13 ביוני",
       "day": 13,
       "month": 6,
-      "daysLeft": 174
+      "daysLeft": 173
     },
     {
       "name": "STM | Dor The Boss",
@@ -311,7 +311,7 @@ window.CAPY_DATA = {
       "text": "23 ביוני",
       "day": 23,
       "month": 6,
-      "daysLeft": 184
+      "daysLeft": 183
     },
     {
       "name": "OW | teom",
@@ -319,7 +319,7 @@ window.CAPY_DATA = {
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
-      "daysLeft": 270
+      "daysLeft": 269
     },
     {
       "name": "OW | Amitos836",
@@ -327,7 +327,7 @@ window.CAPY_DATA = {
       "text": "29 באוקטובר",
       "day": 29,
       "month": 10,
-      "daysLeft": 312
+      "daysLeft": 311
     },
     {
       "name": "Mr. Bean",
@@ -335,7 +335,7 @@ window.CAPY_DATA = {
       "text": "10 בדצמבר",
       "day": 10,
       "month": 12,
-      "daysLeft": 354
+      "daysLeft": 353
     }
   ],
   "calendarBirthdays": [
@@ -377,13 +377,6 @@ window.CAPY_DATA = {
     }
   ],
   "charts": [
-    {
-      "date": "2026-11-22",
-      "messages": 0,
-      "voice": 0,
-      "joins": 0,
-      "members": 8
-    },
     {
       "date": "2026-11-23",
       "messages": 0,
@@ -584,6 +577,13 @@ window.CAPY_DATA = {
       "date": "2026-12-21",
       "messages": 4,
       "voice": 87349,
+      "joins": 0,
+      "members": 30
+    },
+    {
+      "date": "2026-12-22",
+      "messages": 0,
+      "voice": 0,
       "joins": 0,
       "members": 30
     }
