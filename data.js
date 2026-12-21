@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797872547487,
+  "updatedAt": 1797873147451,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://actively-russia-string-perry.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-21",
       "messages": 0,
-      "voice": 68853,
+      "voice": 69453,
       "joins": 0,
       "members": 30
     }
@@ -675,7 +675,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 13,
-    "totalXp": 1000037555
+    "totalXp": 1000037615
   },
   "leaderboard": [
     {
@@ -702,7 +702,7 @@ window.CAPY_DATA = {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/d1165f8734f05ae26b2d3c4dc96965f4.png?size=128",
       "level": 12,
-      "progress": 0.393,
+      "progress": 0.453,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
