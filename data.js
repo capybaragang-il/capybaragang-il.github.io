@@ -284,9 +284,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797882740679,
+  "updatedAt": 1797883138314,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://salon-poker-ocean-marketing.trycloudflare.com",
+  "apiUrl": "https://api.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-21",
       "messages": 4,
-      "voice": 82455,
+      "voice": 82817,
       "joins": 0,
       "members": 30
     }
