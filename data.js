@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797826345834,
+  "updatedAt": 1797826945833,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://actively-russia-string-perry.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-21",
       "messages": 0,
-      "voice": 22324,
+      "voice": 22924,
       "joins": 0,
       "members": 30
     }
@@ -675,7 +675,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 13,
-    "totalXp": 1000031886
+    "totalXp": 1000031946
   },
   "leaderboard": [
     {
@@ -699,20 +699,20 @@ window.CAPY_DATA = {
       }
     },
     {
-      "name": "SV | Gevos",
-      "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
+      "name": "OW | Amitos836",
+      "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/d1165f8734f05ae26b2d3c4dc96965f4.png?size=128",
       "level": 7,
-      "progress": 0.07466666666666667,
+      "progress": 0.11066666666666666,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
       }
     },
     {
-      "name": "OW | Amitos836",
-      "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/d1165f8734f05ae26b2d3c4dc96965f4.png?size=128",
+      "name": "SV | Gevos",
+      "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
       "level": 7,
-      "progress": 0.030666666666666665,
+      "progress": 0.07466666666666667,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
