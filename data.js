@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797848546726,
+  "updatedAt": 1797849146434,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://actively-russia-string-perry.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-21",
       "messages": 0,
-      "voice": 44528,
+      "voice": 45128,
       "joins": 0,
       "members": 30
     }
@@ -675,7 +675,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 13,
-    "totalXp": 1000034106
+    "totalXp": 1000034941
   },
   "leaderboard": [
     {
@@ -692,7 +692,7 @@ window.CAPY_DATA = {
       "name": "STM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
       "level": 14,
-      "progress": 0.03,
+      "progress": 0.43,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -701,11 +701,11 @@ window.CAPY_DATA = {
     {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/d1165f8734f05ae26b2d3c4dc96965f4.png?size=128",
-      "level": 9,
-      "progress": 0.9906666666666667,
+      "level": 10,
+      "progress": 0.053,
       "levelRole": {
-        "name": "Lvl 5 |  קפיברה מטימו",
-        "color": "#e56b14"
+        "name": "Lvl 10 | קפיברה אלפא",
+        "color": "#178eb0"
       }
     },
     {
@@ -722,7 +722,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 5,
-      "progress": 0.17733333333333334,
+      "progress": 0.5773333333333334,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -739,7 +739,7 @@ window.CAPY_DATA = {
       "name": "CA | CIA | Juice (בנים❤️)",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 2,
-      "progress": 0.492,
+      "progress": 0.642,
       "levelRole": null
     },
     {
