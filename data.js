@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797958317422,
+  "updatedAt": 1797958917632,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://ira-absolutely-sales-relief.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -583,7 +583,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-22",
       "messages": 4,
-      "voice": 1133,
+      "voice": 1488,
       "joins": 0,
       "members": 30
     }
@@ -675,7 +675,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 13,
-    "totalXp": 1000037939
+    "totalXp": 1000037975
   },
   "leaderboard": [
     {
@@ -722,7 +722,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 6,
-      "progress": 0.24533333333333332,
+      "progress": 0.29333333333333333,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
