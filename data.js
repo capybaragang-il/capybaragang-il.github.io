@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797960558568,
+  "updatedAt": 1797960844789,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://listen-families-partly-platforms.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -582,7 +582,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-22",
-      "messages": 10,
+      "messages": 13,
       "voice": 1488,
       "joins": 0,
       "members": 29
@@ -675,7 +675,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 13,
-    "totalXp": 1000037993
+    "totalXp": 1000038002
   },
   "leaderboard": [
     {
@@ -732,7 +732,7 @@ window.CAPY_DATA = {
       "name": "AD | CIA| Juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 4,
-      "progress": 0.186,
+      "progress": 0.204,
       "levelRole": null
     },
     {
