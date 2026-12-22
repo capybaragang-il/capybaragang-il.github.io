@@ -295,9 +295,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797968135734,
+  "updatedAt": 1797968464891,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://tender-tours-pumps-departure.trycloudflare.com",
+  "apiUrl": "https://talented-excerpt-outsourcing-club.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -594,7 +594,7 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-22",
       "messages": 30,
-      "voice": 22127,
+      "voice": 23627,
       "joins": 0,
       "members": 29
     }
@@ -686,7 +686,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 13,
-    "totalXp": 1000041063
+    "totalXp": 1000041213
   },
   "leaderboard": [
     {
@@ -713,7 +713,7 @@ window.CAPY_DATA = {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/d1165f8734f05ae26b2d3c4dc96965f4.png?size=128",
       "level": 13,
-      "progress": 0.656,
+      "progress": 0.686,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -723,7 +723,7 @@ window.CAPY_DATA = {
       "name": "SV | Gevos",
       "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/c7c3b90ad60459599094fd8174fd7dc9.png?size=128",
       "level": 7,
-      "progress": 0.8,
+      "progress": 0.84,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -733,7 +733,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 7,
-      "progress": 0.444,
+      "progress": 0.484,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -743,7 +743,7 @@ window.CAPY_DATA = {
       "name": "AD | CIA| Juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 5,
-      "progress": 0.6826666666666666,
+      "progress": 0.7226666666666667,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
