@@ -112,14 +112,6 @@ window.CAPY_DATA = {
         "fav": "אבן נייר ומספריים"
       },
       {
-        "name": "pizza",
-        "avatar": "https://cdn.discordapp.com/avatars/1517841938307616788/7d895fcb01238eaf7d4e43cae13728d4.png?size=128",
-        "wins": 1,
-        "played": 2,
-        "rate": 0.5,
-        "fav": "אבן נייר ומספריים"
-      },
-      {
         "name": "IN | NADPRO",
         "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
         "wins": 1,
@@ -133,6 +125,14 @@ window.CAPY_DATA = {
         "wins": 1,
         "played": 6,
         "rate": 0.16666666666666666,
+        "fav": "עץ או פלי"
+      },
+      {
+        "name": "MR | Noam_E",
+        "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
+        "wins": 0,
+        "played": 1,
+        "rate": 0,
         "fav": "עץ או פלי"
       }
     ],
@@ -284,9 +284,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797959517660,
+  "updatedAt": 1797960276075,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://ira-absolutely-sales-relief.trycloudflare.com",
+  "apiUrl": "https://great-const-perceived-tremendous.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -528,64 +528,64 @@ window.CAPY_DATA = {
       "date": "2026-12-14",
       "messages": 31,
       "voice": 0,
-      "joins": 3,
-      "members": 27
+      "joins": 2,
+      "members": 26
     },
     {
       "date": "2026-12-15",
       "messages": 25,
       "voice": 3,
       "joins": 1,
-      "members": 28
+      "members": 27
     },
     {
       "date": "2026-12-16",
       "messages": 5,
       "voice": 3200,
       "joins": 0,
-      "members": 28
+      "members": 27
     },
     {
       "date": "2026-12-17",
       "messages": 21,
       "voice": 5278,
       "joins": 0,
-      "members": 28
+      "members": 27
     },
     {
       "date": "2026-12-18",
       "messages": 28,
       "voice": 1423,
       "joins": 1,
-      "members": 29
+      "members": 28
     },
     {
       "date": "2026-12-19",
       "messages": 2,
       "voice": 0,
       "joins": 1,
-      "members": 30
+      "members": 29
     },
     {
       "date": "2026-12-20",
       "messages": 41,
       "voice": 30031,
       "joins": 0,
-      "members": 30
+      "members": 29
     },
     {
       "date": "2026-12-21",
       "messages": 4,
       "voice": 87349,
       "joins": 0,
-      "members": 30
+      "members": 29
     },
     {
       "date": "2026-12-22",
-      "messages": 6,
+      "messages": 9,
       "voice": 1488,
       "joins": 0,
-      "members": 30
+      "members": 29
     }
   ],
   "application": {
@@ -665,8 +665,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 32,
-    "humans": 30,
+    "members": 31,
+    "humans": 29,
     "boosts": 2,
     "boostTier": 1,
     "createdAt": 1792932931413,
@@ -675,7 +675,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 13,
-    "totalXp": 1000037981
+    "totalXp": 1000037990
   },
   "leaderboard": [
     {
@@ -722,7 +722,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 6,
-      "progress": 0.29733333333333334,
+      "progress": 0.30933333333333335,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
