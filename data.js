@@ -56,7 +56,7 @@ window.CAPY_DATA = {
   "arcade": {
     "top": [
       {
-        "name": "CA | CIA| Juice",
+        "name": "AD | CIA| Juice",
         "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
         "wins": 25,
         "played": 56,
@@ -64,7 +64,7 @@ window.CAPY_DATA = {
         "fav": "עץ או פלי"
       },
       {
-        "name": "STM | Dor The Boss",
+        "name": "VM | Dor The Boss",
         "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
         "wins": 21,
         "played": 44,
@@ -141,7 +141,7 @@ window.CAPY_DATA = {
         "type": "ttt",
         "name": "איקס עיגול",
         "champion": {
-          "name": "STM | Dor The Boss",
+          "name": "VM | Dor The Boss",
           "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
           "wins": 20
         }
@@ -168,7 +168,7 @@ window.CAPY_DATA = {
         "type": "coin",
         "name": "עץ או פלי",
         "champion": {
-          "name": "CA | CIA| Juice",
+          "name": "AD | CIA| Juice",
           "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
           "wins": 19
         }
@@ -284,9 +284,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797946380198,
+  "updatedAt": 1797947225562,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://custom-tokyo-guitars-exams.trycloudflare.com",
+  "apiUrl": "https://ira-absolutely-sales-relief.trycloudflare.com",
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -306,7 +306,7 @@ window.CAPY_DATA = {
       "daysLeft": 173
     },
     {
-      "name": "STM | Dor The Boss",
+      "name": "VM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
       "text": "23 ביוני",
       "day": 23,
@@ -352,7 +352,7 @@ window.CAPY_DATA = {
       "month": 6
     },
     {
-      "name": "STM | Dor The Boss",
+      "name": "VM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=64",
       "day": 23,
       "month": 6
@@ -689,7 +689,7 @@ window.CAPY_DATA = {
       }
     },
     {
-      "name": "STM | Dor The Boss",
+      "name": "VM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
       "level": 14,
       "progress": 0.556,
@@ -729,7 +729,7 @@ window.CAPY_DATA = {
       }
     },
     {
-      "name": "CA | CIA| Juice",
+      "name": "AD | CIA| Juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 4,
       "progress": 0.186,
@@ -830,10 +830,10 @@ window.CAPY_DATA = {
           "color": "#e38200"
         },
         {
-          "name": "STM | Dor The Boss",
+          "name": "VM | Dor The Boss",
           "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-          "role": "Staff Manager",
-          "color": "#c010e3"
+          "role": "Vice Manager",
+          "color": "#00ff86"
         },
         {
           "name": "AR | Nil",
@@ -847,10 +847,10 @@ window.CAPY_DATA = {
       "name": "צוות גבוה",
       "members": [
         {
-          "name": "CA | CIA| Juice",
+          "name": "AD | CIA| Juice",
           "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
-          "role": "Co admin",
-          "color": "#ff69b4"
+          "role": "Admin",
+          "color": "#7851a9"
         }
       ]
     },
@@ -878,7 +878,7 @@ window.CAPY_DATA = {
       "title": "הגרלה",
       "prize": "30 קודים לא בדוקים לנייטרו (15 לכל אחד)",
       "names": [
-        "STM | Dor The Boss",
+        "VM | Dor The Boss",
         "AR | Nil"
       ],
       "at": 1797792614856
@@ -888,7 +888,7 @@ window.CAPY_DATA = {
       "title": "הגרלה מהירה",
       "prize": "10 קודים לא בדוקים לנייטרו",
       "names": [
-        "STM | Dor The Boss"
+        "VM | Dor The Boss"
       ],
       "at": 1797789823111
     },
@@ -915,7 +915,7 @@ window.CAPY_DATA = {
       "title": "הגרלה",
       "prize": "הגרלה חדשה על  10 אלף XP🎉",
       "names": [
-        "STM | Dor The Boss"
+        "VM | Dor The Boss"
       ],
       "at": 1796923338421
     },
@@ -924,7 +924,7 @@ window.CAPY_DATA = {
       "title": "מירוץ קפיברות",
       "prize": "500 XP",
       "names": [
-        "CA | CIA| Juice"
+        "AD | CIA| Juice"
       ],
       "at": 1796646131567
     },
