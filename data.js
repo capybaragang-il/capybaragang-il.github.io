@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797910918307,
+  "updatedAt": 1797911518258,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://grocery-sat-amber-gifts.trycloudflare.com",
   "clientId": "1563896983662366722",
