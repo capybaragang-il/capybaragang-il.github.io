@@ -295,7 +295,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797971996885,
+  "updatedAt": 1797972005064,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://efficiently-exceed-per-blackjack.trycloudflare.com",
   "clientId": "1563896983662366722",
