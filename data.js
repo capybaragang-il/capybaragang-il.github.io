@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1797952917561,
+  "updatedAt": 1797953517280,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://ira-absolutely-sales-relief.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -582,7 +582,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-22",
-      "messages": 0,
+      "messages": 4,
       "voice": 0,
       "joins": 0,
       "members": 30
@@ -675,7 +675,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 13,
-    "totalXp": 1000039701
+    "totalXp": 1000037831
   },
   "leaderboard": [
     {
@@ -722,7 +722,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 6,
-      "progress": 0.09733333333333333,
+      "progress": 0.10133333333333333,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -733,13 +733,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 4,
       "progress": 0.186,
-      "levelRole": null
-    },
-    {
-      "name": "FR | ƳARIƝØS🔥",
-      "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
-      "level": 3,
-      "progress": 0.746,
       "levelRole": null
     },
     {
@@ -761,6 +754,13 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/57fe5bb8d773cced8351d344700df94e.png?size=128",
       "level": 0,
       "progress": 0.784,
+      "levelRole": null
+    },
+    {
+      "name": "גלקסי גיים",
+      "avatar": "https://cdn.discordapp.com/avatars/1329509296295247943/1dcf250dc7f159f86b0749bd90374f7c.png?size=128",
+      "level": 0,
+      "progress": 0.646,
       "levelRole": null
     }
   ],
