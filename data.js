@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798050483414,
+  "updatedAt": 1798051083391,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://like-theatre-commit-cbs.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -665,7 +665,7 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 32,
+    "members": 31,
     "humans": 30,
     "boosts": 2,
     "boostTier": 1,
