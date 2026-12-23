@@ -284,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798062968549,
+  "updatedAt": 1798063568857,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -295,7 +295,7 @@ window.CAPY_DATA = {
       "text": "30 בדצמבר",
       "day": 30,
       "month": 12,
-      "daysLeft": 7
+      "daysLeft": 6
     },
     {
       "name": "yanyan_2014",
@@ -303,7 +303,7 @@ window.CAPY_DATA = {
       "text": "13 ביוני",
       "day": 13,
       "month": 6,
-      "daysLeft": 172
+      "daysLeft": 171
     },
     {
       "name": "VM | Dor The Boss",
@@ -311,7 +311,7 @@ window.CAPY_DATA = {
       "text": "23 ביוני",
       "day": 23,
       "month": 6,
-      "daysLeft": 182
+      "daysLeft": 181
     },
     {
       "name": "OW | teom",
@@ -319,7 +319,7 @@ window.CAPY_DATA = {
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
-      "daysLeft": 268
+      "daysLeft": 267
     },
     {
       "name": "OW | Amitos836",
@@ -327,7 +327,7 @@ window.CAPY_DATA = {
       "text": "29 באוקטובר",
       "day": 29,
       "month": 10,
-      "daysLeft": 310
+      "daysLeft": 309
     },
     {
       "name": "Mr. Bean",
@@ -335,7 +335,7 @@ window.CAPY_DATA = {
       "text": "10 בדצמבר",
       "day": 10,
       "month": 12,
-      "daysLeft": 352
+      "daysLeft": 351
     }
   ],
   "calendarBirthdays": [
@@ -377,13 +377,6 @@ window.CAPY_DATA = {
     }
   ],
   "charts": [
-    {
-      "date": "2026-11-24",
-      "messages": 0,
-      "voice": 0,
-      "joins": 0,
-      "members": 8
-    },
     {
       "date": "2026-11-25",
       "messages": 1,
@@ -585,6 +578,13 @@ window.CAPY_DATA = {
       "messages": 14,
       "voice": 10242,
       "joins": 2,
+      "members": 30
+    },
+    {
+      "date": "2026-12-24",
+      "messages": 0,
+      "voice": 0,
+      "joins": 0,
       "members": 30
     }
   ],
