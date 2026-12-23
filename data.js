@@ -295,7 +295,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798045481058,
+  "updatedAt": 1798046080640,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://research-updated-shared-laughing.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -497,105 +497,105 @@ window.CAPY_DATA = {
       "date": "2026-12-09",
       "messages": 18,
       "voice": 0,
-      "joins": 2,
-      "members": 19
+      "joins": 1,
+      "members": 18
     },
     {
       "date": "2026-12-10",
       "messages": 5,
       "voice": 0,
       "joins": 0,
-      "members": 19
+      "members": 18
     },
     {
       "date": "2026-12-11",
       "messages": 13,
       "voice": 0,
       "joins": 1,
-      "members": 20
+      "members": 19
     },
     {
       "date": "2026-12-12",
       "messages": 19,
       "voice": 0,
       "joins": 0,
-      "members": 20
+      "members": 19
     },
     {
       "date": "2026-12-13",
       "messages": 42,
       "voice": 11,
       "joins": 4,
-      "members": 24
+      "members": 23
     },
     {
       "date": "2026-12-14",
       "messages": 31,
       "voice": 0,
       "joins": 2,
-      "members": 26
+      "members": 25
     },
     {
       "date": "2026-12-15",
       "messages": 25,
       "voice": 3,
       "joins": 1,
-      "members": 27
+      "members": 26
     },
     {
       "date": "2026-12-16",
       "messages": 5,
       "voice": 3200,
       "joins": 0,
-      "members": 27
+      "members": 26
     },
     {
       "date": "2026-12-17",
       "messages": 21,
       "voice": 5278,
       "joins": 0,
-      "members": 27
+      "members": 26
     },
     {
       "date": "2026-12-18",
       "messages": 28,
       "voice": 1423,
       "joins": 1,
-      "members": 28
+      "members": 27
     },
     {
       "date": "2026-12-19",
       "messages": 2,
       "voice": 0,
       "joins": 1,
-      "members": 29
+      "members": 28
     },
     {
       "date": "2026-12-20",
       "messages": 41,
       "voice": 30031,
       "joins": 0,
-      "members": 29
+      "members": 28
     },
     {
       "date": "2026-12-21",
       "messages": 4,
       "voice": 87349,
       "joins": 0,
-      "members": 29
+      "members": 28
     },
     {
       "date": "2026-12-22",
       "messages": 32,
       "voice": 30131,
       "joins": 0,
-      "members": 29
+      "members": 28
     },
     {
       "date": "2026-12-23",
       "messages": 2,
       "voice": 2760,
-      "joins": 0,
+      "joins": 1,
       "members": 29
     }
   ],
@@ -686,7 +686,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 13,
-    "totalXp": 1000043388
+    "totalXp": 1000043888
   },
   "leaderboard": [
     {
@@ -702,8 +702,8 @@ window.CAPY_DATA = {
     {
       "name": "VM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/2f96f1f6bd038c90ca1a6bb06a1497b5.png?size=128",
-      "level": 14,
-      "progress": 0.559,
+      "level": 15,
+      "progress": 0.059,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
