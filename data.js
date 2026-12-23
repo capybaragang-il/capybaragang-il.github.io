@@ -52,18 +52,7 @@ window.CAPY_DATA = {
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
     }
   ],
-  "events": [
-    {
-      "id": "giveaway:1584983578641436686",
-      "date": "2026-12-23",
-      "time": "19:57",
-      "title": "הגרלה: משתמש פורטנייט עובד",
-      "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
-      "emoji": "🎉",
-      "visibility": "public",
-      "auto": true
-    }
-  ],
+  "events": [],
   "arcade": {
     "top": [
       {
@@ -295,7 +284,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798048497123,
+  "updatedAt": 1798049080789,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": "https://research-updated-shared-laughing.trycloudflare.com",
   "clientId": "1563896983662366722",
@@ -593,10 +582,10 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-23",
-      "messages": 3,
-      "voice": 7337,
-      "joins": 1,
-      "members": 29
+      "messages": 8,
+      "voice": 8537,
+      "joins": 2,
+      "members": 30
     }
   ],
   "application": {
@@ -676,8 +665,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 31,
-    "humans": 29,
+    "members": 32,
+    "humans": 30,
     "boosts": 2,
     "boostTier": 1,
     "createdAt": 1792932931413,
@@ -685,8 +674,8 @@ window.CAPY_DATA = {
   },
   "stats": {
     "drops": 34,
-    "giveaways": 13,
-    "totalXp": 1000044591
+    "giveaways": 14,
+    "totalXp": 1000044964
   },
   "leaderboard": [
     {
@@ -723,7 +712,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 9,
-      "progress": 0.010666666666666666,
+      "progress": 0.11066666666666666,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -743,7 +732,7 @@ window.CAPY_DATA = {
       "name": "AD | CIA| Juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/e4e65d9efef05d3f4041e8f6f9bedcb4.png?size=128",
       "level": 7,
-      "progress": 0.144,
+      "progress": 0.224,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -752,8 +741,8 @@ window.CAPY_DATA = {
     {
       "name": "IN | NADPRO",
       "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
-      "level": 1,
-      "progress": 0.97,
+      "level": 2,
+      "progress": 0.47,
       "levelRole": null
     },
     {
@@ -890,6 +879,15 @@ window.CAPY_DATA = {
     {
       "kind": "giveaway",
       "title": "הגרלה",
+      "prize": "משתמש פורטנייט עובד",
+      "names": [
+        "IN | NADPRO"
+      ],
+      "at": 1798048629618
+    },
+    {
+      "kind": "giveaway",
+      "title": "הגרלה",
       "prize": "30 קודים לא בדוקים לנייטרו (15 לכל אחד)",
       "names": [
         "VM | Dor The Boss",
@@ -950,15 +948,6 @@ window.CAPY_DATA = {
         "OW | teom"
       ],
       "at": 1796472225274
-    },
-    {
-      "kind": "drop",
-      "title": "מירוץ קפיברות",
-      "prize": "100 XP",
-      "names": [
-        "OW | Amitos836"
-      ],
-      "at": 1796313862024
     }
   ]
 };
