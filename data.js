@@ -2,6 +2,16 @@
 window.CAPY_DATA = {
   "updates": [
     {
+      "id": "1585718837796667574",
+      "channel": "server-updates",
+      "author": "OW | teom",
+      "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=64",
+      "text": "🎮🔥 ברוכים הבאים לשרת הרשמי של Playtron Gaming! 🔥🎮\n\nמחפשים קהילה כיפית של גיימרים? הגעתם למקום הנכון!\n\n✨ מה מחכה לכם בשרת?\n🎥 עדכונים על סרטונים ולייבים\n🎮 Roblox, Fortnite, Minecraft ועוד\n💬 צ'אטים פעילים וקהילה ידידותית\n🎉 אירועים, אתגרים והגרלות בעתיד\n🤖 בוטים ומערכת טיקטים\n📢 הכרזות ועדכונים לפני כולם\n\n🔗  הצטרפו עכשיו:\nhttps://discord.gg/HgvJUARvkG\n\n🔥 מחכים לראות אתכם בשרת! 🔥\n||   ||",
+      "image": null,
+      "at": 1798135232162,
+      "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1585718837796667574"
+    },
+    {
       "id": "1581608645357994078",
       "channel": "server-updates",
       "author": "OW | teom",
@@ -295,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798134932110,
+  "updatedAt": 1798135531902,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -607,10 +617,10 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-24",
-      "messages": 3,
+      "messages": 6,
       "voice": 11,
-      "joins": 1,
-      "members": 31
+      "joins": 3,
+      "members": 33
     }
   ],
   "application": {
@@ -690,8 +700,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 32,
-    "humans": 31,
+    "members": 34,
+    "humans": 33,
     "boosts": 2,
     "boostTier": 1,
     "createdAt": 1792932931413,
@@ -700,7 +710,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 14,
-    "totalXp": 1000045920
+    "totalXp": 1000046429
   },
   "leaderboard": [
     {
@@ -737,7 +747,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 9,
-      "progress": 0.436,
+      "progress": 0.44,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
