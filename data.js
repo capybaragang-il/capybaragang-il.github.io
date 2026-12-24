@@ -284,9 +284,9 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798122055060,
+  "updatedAt": 1798122331865,
   "invite": "https://discord.gg/w8H8GUQJgv",
-  "apiUrl": "https://jenny-penetration-intelligent-cheaper.trycloudflare.com",
+  "apiUrl": null,
   "clientId": "1563896983662366722",
   "birthdays": [
     {
@@ -575,8 +575,8 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-23",
-      "messages": 17,
-      "voice": 11909,
+      "messages": 14,
+      "voice": 10242,
       "joins": 2,
       "members": 30
     },
@@ -675,14 +675,14 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 14,
-    "totalXp": 1000046075
+    "totalXp": 1000045911
   },
   "leaderboard": [
     {
       "name": "MR | Noam_E",
       "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
       "level": 444476,
-      "progress": 0.9804444444444445,
+      "progress": 0.9751111111111112,
       "levelRole": {
         "name": "Lvl 100 | מלך הקפיברות",
         "color": "#119cff"
@@ -692,7 +692,7 @@ window.CAPY_DATA = {
       "name": "VM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/eb8cc74ea85fbe09b5cc0946bc08dd53.png?size=128",
       "level": 15,
-      "progress": 0.068,
+      "progress": 0.059,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -702,7 +702,7 @@ window.CAPY_DATA = {
       "name": "OW | Amitos836",
       "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/d1165f8734f05ae26b2d3c4dc96965f4.png?size=128",
       "level": 14,
-      "progress": 0.468,
+      "progress": 0.17,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -712,7 +712,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 9,
-      "progress": 0.49066666666666664,
+      "progress": 0.428,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -731,8 +731,8 @@ window.CAPY_DATA = {
     {
       "name": "AD | CIA| Juice",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/16dc226dfe1ae0341ddf9df149972766.png?size=128",
-      "level": 7,
-      "progress": 0.784,
+      "level": 8,
+      "progress": 0.05333333333333334,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -809,14 +809,14 @@ window.CAPY_DATA = {
       "name": "הנהלה",
       "members": [
         {
-          "name": "OW | teom",
-          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
+          "name": "OW | Amitos836",
+          "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/d1165f8734f05ae26b2d3c4dc96965f4.png?size=128",
           "role": "Owners",
           "color": "#5998c1"
         },
         {
-          "name": "OW | Amitos836",
-          "avatar": "https://cdn.discordapp.com/avatars/1216388429227495467/d1165f8734f05ae26b2d3c4dc96965f4.png?size=128",
+          "name": "OW | teom",
+          "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
           "role": "Owners",
           "color": "#5998c1"
         },
