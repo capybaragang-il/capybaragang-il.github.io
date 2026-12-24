@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798140932146,
+  "updatedAt": 1798141532172,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -606,10 +606,10 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-24",
-      "messages": 15,
+      "messages": 29,
       "voice": 11,
-      "joins": 3,
-      "members": 33
+      "joins": 4,
+      "members": 34
     }
   ],
   "application": {
@@ -689,8 +689,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 34,
-    "humans": 33,
+    "members": 35,
+    "humans": 34,
     "boosts": 2,
     "boostTier": 1,
     "createdAt": 1792932931413,
@@ -699,7 +699,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 15,
-    "totalXp": 1000046456
+    "totalXp": 1000046712
   },
   "leaderboard": [
     {
@@ -736,7 +736,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 9,
-      "progress": 0.476,
+      "progress": 0.484,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -905,7 +905,7 @@ window.CAPY_DATA = {
       "title": "הגרלה",
       "prize": "10 אלף קודים לא בדוקים לנייטרו",
       "names": [
-        "VM | Dor The Boss"
+        "AD | CIA| Juice"
       ],
       "at": 1798136485611
     },
