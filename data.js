@@ -62,7 +62,18 @@ window.CAPY_DATA = {
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "giveaway:1585756173796118700",
+      "date": "2026-12-27",
+      "time": "22:28",
+      "title": "הגרלה: הגרלה חדשה על מיליון משתמשי פורטנייט לא בדוקים",
+      "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
+      "emoji": "🎉",
+      "visibility": "public",
+      "auto": true
+    }
+  ],
   "arcade": {
     "top": [
       {
@@ -77,8 +88,8 @@ window.CAPY_DATA = {
         "name": "VM | Dor The Boss",
         "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/eb8cc74ea85fbe09b5cc0946bc08dd53.png?size=128",
         "wins": 21,
-        "played": 44,
-        "rate": 0.4772727272727273,
+        "played": 45,
+        "rate": 0.4666666666666667,
         "fav": "איקס עיגול"
       },
       {
@@ -294,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798143931874,
+  "updatedAt": 1798144532304,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -606,7 +617,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-24",
-      "messages": 43,
+      "messages": 47,
       "voice": 11,
       "joins": 4,
       "members": 34
@@ -699,7 +710,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 15,
-    "totalXp": 1000046980
+    "totalXp": 1000046983
   },
   "leaderboard": [
     {
@@ -736,7 +747,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 9,
-      "progress": 0.508,
+      "progress": 0.512,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
