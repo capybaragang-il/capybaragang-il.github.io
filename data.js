@@ -52,7 +52,18 @@ window.CAPY_DATA = {
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "giveaway:1585678795497541765",
+      "date": "2026-12-24",
+      "time": "20:21",
+      "title": "הגרלה: 10 אלף קודים לא בדוקים לנייטרו",
+      "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
+      "emoji": "🎉",
+      "visibility": "public",
+      "auto": true
+    }
+  ],
   "arcade": {
     "top": [
       {
@@ -284,7 +295,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798125331990,
+  "updatedAt": 1798125932102,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -336,6 +347,14 @@ window.CAPY_DATA = {
       "day": 10,
       "month": 12,
       "daysLeft": 351
+    },
+    {
+      "name": "alinnn",
+      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/6b2e1bf5142248a8f156e3950214c927.png?size=128",
+      "text": "14 בדצמבר",
+      "day": 14,
+      "month": 12,
+      "daysLeft": 355
     }
   ],
   "calendarBirthdays": [
@@ -373,6 +392,12 @@ window.CAPY_DATA = {
       "name": "Mr. Bean",
       "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/29afc10e90c89b9c8efed89ceeebfbf1.png?size=64",
       "day": 10,
+      "month": 12
+    },
+    {
+      "name": "alinnn",
+      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/6b2e1bf5142248a8f156e3950214c927.png?size=64",
+      "day": 14,
       "month": 12
     }
   ],
@@ -582,10 +607,10 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-24",
-      "messages": 0,
+      "messages": 3,
       "voice": 0,
-      "joins": 0,
-      "members": 30
+      "joins": 1,
+      "members": 31
     }
   ],
   "application": {
@@ -665,8 +690,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 31,
-    "humans": 30,
+    "members": 32,
+    "humans": 31,
     "boosts": 2,
     "boostTier": 1,
     "createdAt": 1792932931413,
@@ -675,7 +700,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 14,
-    "totalXp": 1000045911
+    "totalXp": 1000045920
   },
   "leaderboard": [
     {
@@ -712,7 +737,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 9,
-      "progress": 0.428,
+      "progress": 0.436,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -906,6 +931,15 @@ window.CAPY_DATA = {
     },
     {
       "kind": "drop",
+      "title": "שאלה ותשובות",
+      "prize": "10 אלף קודים לא בדוקים לנייטרו",
+      "names": [
+        "alinnn"
+      ],
+      "at": 1797590264926
+    },
+    {
+      "kind": "drop",
       "title": "הכפתור הנכון",
       "prize": "10 אלף קודים לא בדוקים לנייטרו",
       "names": [
@@ -939,15 +973,6 @@ window.CAPY_DATA = {
         "AD | CIA| Juice"
       ],
       "at": 1796646131567
-    },
-    {
-      "kind": "drop",
-      "title": "הכפתור הנכון",
-      "prize": "500 XP",
-      "names": [
-        "OW | teom"
-      ],
-      "at": 1796472225274
     }
   ]
 };
