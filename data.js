@@ -62,18 +62,7 @@ window.CAPY_DATA = {
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
     }
   ],
-  "events": [
-    {
-      "id": "giveaway:1585678795497541765",
-      "date": "2026-12-24",
-      "time": "20:21",
-      "title": "הגרלה: 10 אלף קודים לא בדוקים לנייטרו",
-      "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
-      "emoji": "🎉",
-      "visibility": "public",
-      "auto": true
-    }
-  ],
+  "events": [],
   "arcade": {
     "top": [
       {
@@ -305,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798136132009,
+  "updatedAt": 1798136732597,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -617,7 +606,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-24",
-      "messages": 6,
+      "messages": 10,
       "voice": 11,
       "joins": 3,
       "members": 33
@@ -709,8 +698,8 @@ window.CAPY_DATA = {
   },
   "stats": {
     "drops": 34,
-    "giveaways": 14,
-    "totalXp": 1000046429
+    "giveaways": 15,
+    "totalXp": 1000046441
   },
   "leaderboard": [
     {
@@ -747,7 +736,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 9,
-      "progress": 0.44,
+      "progress": 0.456,
       "levelRole": {
         "name": "Lvl 5 |  קפיברה מטימו",
         "color": "#e56b14"
@@ -914,6 +903,15 @@ window.CAPY_DATA = {
     {
       "kind": "giveaway",
       "title": "הגרלה",
+      "prize": "10 אלף קודים לא בדוקים לנייטרו",
+      "names": [
+        "VM | Dor The Boss"
+      ],
+      "at": 1798136485611
+    },
+    {
+      "kind": "giveaway",
+      "title": "הגרלה",
       "prize": "משתמש פורטנייט עובד",
       "names": [
         "IN | NADPRO"
@@ -974,15 +972,6 @@ window.CAPY_DATA = {
         "VM | Dor The Boss"
       ],
       "at": 1796923338421
-    },
-    {
-      "kind": "drop",
-      "title": "מירוץ קפיברות",
-      "prize": "500 XP",
-      "names": [
-        "AD | CIA| Juice"
-      ],
-      "at": 1796646131567
     }
   ]
 };
