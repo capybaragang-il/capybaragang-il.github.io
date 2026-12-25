@@ -77,7 +77,7 @@ window.CAPY_DATA = {
   "arcade": {
     "top": [
       {
-        "name": "AD | CIA| Juice",
+        "name": "AD | kaWa1x",
         "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/d703f863f389ba40a79e9edd02f63c23.png?size=128",
         "wins": 25,
         "played": 56,
@@ -189,7 +189,7 @@ window.CAPY_DATA = {
         "type": "coin",
         "name": "עץ או פלי",
         "champion": {
-          "name": "AD | CIA| Juice",
+          "name": "AD | kaWa1x",
           "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/d703f863f389ba40a79e9edd02f63c23.png?size=128",
           "wins": 19
         }
@@ -305,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798231531939,
+  "updatedAt": 1798232132285,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -764,7 +764,7 @@ window.CAPY_DATA = {
       }
     },
     {
-      "name": "AD | CIA| Juice",
+      "name": "AD | kaWa1x",
       "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/d703f863f389ba40a79e9edd02f63c23.png?size=128",
       "level": 8,
       "progress": 0.05333333333333334,
@@ -885,7 +885,7 @@ window.CAPY_DATA = {
       "name": "צוות גבוה",
       "members": [
         {
-          "name": "AD | CIA| Juice",
+          "name": "AD | kaWa1x",
           "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/d703f863f389ba40a79e9edd02f63c23.png?size=128",
           "role": "Admin",
           "color": "#7851a9"
