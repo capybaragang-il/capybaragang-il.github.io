@@ -305,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798212331943,
+  "updatedAt": 1798212931893,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -617,7 +617,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-25",
-      "messages": 0,
+      "messages": 1,
       "voice": 0,
       "joins": 0,
       "members": 34
@@ -710,7 +710,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 15,
-    "totalXp": 1000048008
+    "totalXp": 1000048011
   },
   "leaderboard": [
     {
@@ -791,7 +791,7 @@ window.CAPY_DATA = {
       "name": "alinnn",
       "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/6b2e1bf5142248a8f156e3950214c927.png?size=128",
       "level": 0,
-      "progress": 0.812,
+      "progress": 0.818,
       "levelRole": null
     },
     {
