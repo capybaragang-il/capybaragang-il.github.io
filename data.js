@@ -305,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798194331822,
+  "updatedAt": 1798194932174,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -710,7 +710,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 15,
-    "totalXp": 1000046983
+    "totalXp": 1000048008
   },
   "leaderboard": [
     {
@@ -746,11 +746,11 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
-      "level": 9,
-      "progress": 0.512,
+      "level": 10,
+      "progress": 0.184,
       "levelRole": {
-        "name": "Lvl 5 |  קפיברה מטימו",
-        "color": "#e56b14"
+        "name": "Lvl 10 | קפיברה אלפא",
+        "color": "#178eb0"
       }
     },
     {
@@ -788,17 +788,17 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "alinnn",
+      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/6b2e1bf5142248a8f156e3950214c927.png?size=128",
+      "level": 0,
+      "progress": 0.812,
+      "levelRole": null
+    },
+    {
       "name": "AR | Nil",
       "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/e2823082ce93a9a6eb53f981302645a2.png?size=128",
       "level": 0,
       "progress": 0.784,
-      "levelRole": null
-    },
-    {
-      "name": "FR | ƳARIƝØS🔥",
-      "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
-      "level": 0,
-      "progress": 0.672,
       "levelRole": null
     }
   ],
