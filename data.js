@@ -78,7 +78,7 @@ window.CAPY_DATA = {
     "top": [
       {
         "name": "AD | CIA| Juice",
-        "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/16dc226dfe1ae0341ddf9df149972766.png?size=128",
+        "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/d703f863f389ba40a79e9edd02f63c23.png?size=128",
         "wins": 25,
         "played": 56,
         "rate": 0.44642857142857145,
@@ -190,7 +190,7 @@ window.CAPY_DATA = {
         "name": "עץ או פלי",
         "champion": {
           "name": "AD | CIA| Juice",
-          "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/16dc226dfe1ae0341ddf9df149972766.png?size=128",
+          "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/d703f863f389ba40a79e9edd02f63c23.png?size=128",
           "wins": 19
         }
       },
@@ -305,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798194932174,
+  "updatedAt": 1798195531903,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -765,7 +765,7 @@ window.CAPY_DATA = {
     },
     {
       "name": "AD | CIA| Juice",
-      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/16dc226dfe1ae0341ddf9df149972766.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/d703f863f389ba40a79e9edd02f63c23.png?size=128",
       "level": 8,
       "progress": 0.05333333333333334,
       "levelRole": {
@@ -886,7 +886,7 @@ window.CAPY_DATA = {
       "members": [
         {
           "name": "AD | CIA| Juice",
-          "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/16dc226dfe1ae0341ddf9df149972766.png?size=128",
+          "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/d703f863f389ba40a79e9edd02f63c23.png?size=128",
           "role": "Admin",
           "color": "#7851a9"
         }
