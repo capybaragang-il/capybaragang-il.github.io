@@ -305,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798179931867,
+  "updatedAt": 1798180531998,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -789,7 +789,7 @@ window.CAPY_DATA = {
     },
     {
       "name": "AR | Nil",
-      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/c20a82e1543c4c1d190ecbc8971e7c51.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/e2823082ce93a9a6eb53f981302645a2.png?size=128",
       "level": 0,
       "progress": 0.784,
       "levelRole": null
@@ -875,7 +875,7 @@ window.CAPY_DATA = {
         },
         {
           "name": "AR | Nil",
-          "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/c20a82e1543c4c1d190ecbc8971e7c51.png?size=128",
+          "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/e2823082ce93a9a6eb53f981302645a2.png?size=128",
           "role": "Advicator",
           "color": "#2493db"
         }
