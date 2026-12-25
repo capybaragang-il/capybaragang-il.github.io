@@ -305,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798235731834,
+  "updatedAt": 1798236331906,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -316,7 +316,7 @@ window.CAPY_DATA = {
       "text": "30 בדצמבר",
       "day": 30,
       "month": 12,
-      "daysLeft": 5
+      "daysLeft": 4
     },
     {
       "name": "yanyan_2014",
@@ -324,7 +324,7 @@ window.CAPY_DATA = {
       "text": "13 ביוני",
       "day": 13,
       "month": 6,
-      "daysLeft": 170
+      "daysLeft": 169
     },
     {
       "name": "VM | Dor The Boss",
@@ -332,7 +332,7 @@ window.CAPY_DATA = {
       "text": "23 ביוני",
       "day": 23,
       "month": 6,
-      "daysLeft": 180
+      "daysLeft": 179
     },
     {
       "name": "OW | teom",
@@ -340,7 +340,7 @@ window.CAPY_DATA = {
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
-      "daysLeft": 266
+      "daysLeft": 265
     },
     {
       "name": "OW | Amitos836",
@@ -348,7 +348,7 @@ window.CAPY_DATA = {
       "text": "29 באוקטובר",
       "day": 29,
       "month": 10,
-      "daysLeft": 308
+      "daysLeft": 307
     },
     {
       "name": "Mr. Bean",
@@ -356,7 +356,7 @@ window.CAPY_DATA = {
       "text": "10 בדצמבר",
       "day": 10,
       "month": 12,
-      "daysLeft": 350
+      "daysLeft": 349
     },
     {
       "name": "alinnn",
@@ -364,7 +364,7 @@ window.CAPY_DATA = {
       "text": "14 בדצמבר",
       "day": 14,
       "month": 12,
-      "daysLeft": 354
+      "daysLeft": 353
     }
   ],
   "calendarBirthdays": [
@@ -412,13 +412,6 @@ window.CAPY_DATA = {
     }
   ],
   "charts": [
-    {
-      "date": "2026-11-26",
-      "messages": 14,
-      "voice": 0,
-      "joins": 0,
-      "members": 8
-    },
     {
       "date": "2026-11-27",
       "messages": 17,
@@ -618,6 +611,13 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-25",
       "messages": 1,
+      "voice": 0,
+      "joins": 0,
+      "members": 34
+    },
+    {
+      "date": "2026-12-26",
+      "messages": 0,
       "voice": 0,
       "joins": 0,
       "members": 34
