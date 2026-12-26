@@ -305,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798273316464,
+  "updatedAt": 1798273916810,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -617,7 +617,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-26",
-      "messages": 19,
+      "messages": 35,
       "voice": 0,
       "joins": 0,
       "members": 34
@@ -705,12 +705,12 @@ window.CAPY_DATA = {
     "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
-    "staffCount": 9
+    "staffCount": 10
   },
   "stats": {
     "drops": 34,
     "giveaways": 15,
-    "totalXp": 1000048318
+    "totalXp": 1000048330
   },
   "leaderboard": [
     {
@@ -747,7 +747,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 10,
-      "progress": 0.491,
+      "progress": 0.497,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -889,6 +889,12 @@ window.CAPY_DATA = {
           "avatar": "https://cdn.discordapp.com/avatars/1454502943922327578/d703f863f389ba40a79e9edd02f63c23.png?size=128",
           "role": "Admin",
           "color": "#7851a9"
+        },
+        {
+          "name": "CA | shahar | טונג",
+          "avatar": "https://cdn.discordapp.com/avatars/1494944633598509127/d0a4fbf1973119bb3e3a0fa6d951ca29.png?size=128",
+          "role": "Co admin",
+          "color": "#ff69b4"
         }
       ]
     },
