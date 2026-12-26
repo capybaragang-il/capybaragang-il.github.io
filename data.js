@@ -305,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798314116637,
+  "updatedAt": 1798314716448,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -617,10 +617,10 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-26",
-      "messages": 42,
+      "messages": 48,
       "voice": 0,
-      "joins": 0,
-      "members": 34
+      "joins": 1,
+      "members": 35
     }
   ],
   "application": {
@@ -700,8 +700,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 35,
-    "humans": 34,
+    "members": 36,
+    "humans": 35,
     "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
@@ -710,7 +710,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 15,
-    "totalXp": 1000048277
+    "totalXp": 1000048527
   },
   "leaderboard": [
     {
@@ -747,7 +747,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 10,
-      "progress": 0.506,
+      "progress": 0.756,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
