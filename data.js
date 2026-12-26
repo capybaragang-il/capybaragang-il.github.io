@@ -305,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798314716448,
+  "updatedAt": 1798315316191,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -617,7 +617,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-26",
-      "messages": 48,
+      "messages": 54,
       "voice": 0,
       "joins": 1,
       "members": 35
@@ -705,7 +705,7 @@ window.CAPY_DATA = {
     "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
-    "staffCount": 10
+    "staffCount": 11
   },
   "stats": {
     "drops": 34,
@@ -862,16 +862,16 @@ window.CAPY_DATA = {
           "color": "#ee509f"
         },
         {
-          "name": "MR | Noam_E",
-          "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
-          "role": "Manager",
-          "color": "#e38200"
-        },
-        {
           "name": "VM | Dor The Boss",
           "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/eb8cc74ea85fbe09b5cc0946bc08dd53.png?size=128",
           "role": "Vice Manager",
           "color": "#00ff86"
+        },
+        {
+          "name": "MR | Noam_E",
+          "avatar": "https://cdn.discordapp.com/avatars/1352340230752960542/0e3fca360345f64d52eba1642f8311da.png?size=128",
+          "role": "Staff Manager",
+          "color": "#c010e3"
         },
         {
           "name": "AR | Nil",
@@ -912,6 +912,12 @@ window.CAPY_DATA = {
           "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
           "role": "Inspectors",
           "color": "#28cd90"
+        },
+        {
+          "name": "HP | Yam",
+          "avatar": "https://cdn.discordapp.com/avatars/1314213645672251454/03772efc80644df8bfb2d941ee47f687.png?size=128",
+          "role": "Helper",
+          "color": "#df680c"
         }
       ]
     }
