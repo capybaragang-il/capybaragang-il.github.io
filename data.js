@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798403750765,
+  "updatedAt": 1798404350918,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -606,7 +606,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-27",
-      "messages": 6,
+      "messages": 14,
       "voice": 0,
       "joins": 1,
       "members": 36
@@ -699,7 +699,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 16,
-    "totalXp": 1000049045
+    "totalXp": 1000049069
   },
   "leaderboard": [
     {
@@ -736,7 +736,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 10,
-      "progress": 0.759,
+      "progress": 0.783,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -917,7 +917,7 @@ window.CAPY_DATA = {
       "title": "הגרלה",
       "prize": "הגרלה חדשה על מיליון משתמשי פורטנייט לא בדוקים",
       "names": [
-        "VM | Dor The Boss"
+        "ZENØX"
       ],
       "at": 1798403334630
     },
