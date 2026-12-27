@@ -62,18 +62,7 @@ window.CAPY_DATA = {
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
     }
   ],
-  "events": [
-    {
-      "id": "giveaway:1585756173796118700",
-      "date": "2026-12-27",
-      "time": "22:28",
-      "title": "הגרלה: הגרלה חדשה על מיליון משתמשי פורטנייט לא בדוקים",
-      "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
-      "emoji": "🎉",
-      "visibility": "public",
-      "auto": true
-    }
-  ],
+  "events": [],
   "arcade": {
     "top": [
       {
@@ -305,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798403150664,
+  "updatedAt": 1798403750765,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -709,7 +698,7 @@ window.CAPY_DATA = {
   },
   "stats": {
     "drops": 34,
-    "giveaways": 15,
+    "giveaways": 16,
     "totalXp": 1000049045
   },
   "leaderboard": [
@@ -926,6 +915,15 @@ window.CAPY_DATA = {
     {
       "kind": "giveaway",
       "title": "הגרלה",
+      "prize": "הגרלה חדשה על מיליון משתמשי פורטנייט לא בדוקים",
+      "names": [
+        "VM | Dor The Boss"
+      ],
+      "at": 1798403334630
+    },
+    {
+      "kind": "giveaway",
+      "title": "הגרלה",
       "prize": "10 אלף קודים לא בדוקים לנייטרו",
       "names": [
         "alinnn"
@@ -986,15 +984,6 @@ window.CAPY_DATA = {
         "YT | ELX_IL"
       ],
       "at": 1797339512546
-    },
-    {
-      "kind": "giveaway",
-      "title": "הגרלה",
-      "prize": "הגרלה חדשה על  10 אלף XP🎉",
-      "names": [
-        "VM | Dor The Boss"
-      ],
-      "at": 1796923338421
     }
   ]
 };
