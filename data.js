@@ -102,7 +102,7 @@ window.CAPY_DATA = {
       },
       {
         "name": "SV | Gevos",
-        "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/1956440e0e9e47bf59e67de1cd56c29e.png?size=128",
+        "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/3c7125ecf21a0d3c877876a65e07fedf.png?size=128",
         "wins": 3,
         "played": 3,
         "rate": 1,
@@ -305,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798379672952,
+  "updatedAt": 1798380273034,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -755,7 +755,7 @@ window.CAPY_DATA = {
     },
     {
       "name": "SV | Gevos",
-      "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/1956440e0e9e47bf59e67de1cd56c29e.png?size=128",
+      "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/3c7125ecf21a0d3c877876a65e07fedf.png?size=128",
       "level": 8,
       "progress": 0.16,
       "levelRole": {
@@ -903,7 +903,7 @@ window.CAPY_DATA = {
       "members": [
         {
           "name": "SV | Gevos",
-          "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/1956440e0e9e47bf59e67de1cd56c29e.png?size=128",
+          "avatar": "https://cdn.discordapp.com/avatars/1221452145862381568/3c7125ecf21a0d3c877876a65e07fedf.png?size=128",
           "role": "Supervisor",
           "color": "#2274d8"
         },
