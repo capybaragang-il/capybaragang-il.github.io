@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798460150882,
+  "updatedAt": 1798460750794,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -606,7 +606,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-28",
-      "messages": 6,
+      "messages": 30,
       "voice": 0,
       "joins": 0,
       "members": 35
@@ -697,9 +697,9 @@ window.CAPY_DATA = {
     "staffCount": 11
   },
   "stats": {
-    "drops": 34,
+    "drops": 35,
     "giveaways": 16,
-    "totalXp": 1000049537
+    "totalXp": 1000049597
   },
   "leaderboard": [
     {
@@ -716,7 +716,7 @@ window.CAPY_DATA = {
       "name": "VM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/eb8cc74ea85fbe09b5cc0946bc08dd53.png?size=128",
       "level": 15,
-      "progress": 0.059,
+      "progress": 0.071,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -736,7 +736,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 11,
-      "progress": 0.095,
+      "progress": 0.143,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -913,6 +913,15 @@ window.CAPY_DATA = {
   ],
   "winners": [
     {
+      "kind": "drop",
+      "title": "מילת זכייה",
+      "prize": "מיליון משתשי פורטנייט לא בדוקים",
+      "names": [
+        "VM | Dor The Boss"
+      ],
+      "at": 1798460485527
+    },
+    {
       "kind": "giveaway",
       "title": "הגרלה",
       "prize": "10 אלף קודים לא בדוקים לנייטרו",
@@ -975,15 +984,6 @@ window.CAPY_DATA = {
         "YT | ELX_IL"
       ],
       "at": 1797339512546
-    },
-    {
-      "kind": "giveaway",
-      "title": "הגרלה",
-      "prize": "הגרלה חדשה על  10 אלף XP🎉",
-      "names": [
-        "VM | Dor The Boss"
-      ],
-      "at": 1796923338421
     }
   ]
 };
