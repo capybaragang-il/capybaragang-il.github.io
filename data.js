@@ -114,20 +114,20 @@ window.CAPY_DATA = {
         "fav": "מי האימפוסטר"
       },
       {
-        "name": "itskreMb0",
-        "avatar": "https://cdn.discordapp.com/avatars/1139175544353730660/6db1bcd5e9dda8d8b1f89fd32a320563.png?size=128",
-        "wins": 1,
-        "played": 1,
-        "rate": 1,
-        "fav": "אבן נייר ומספריים"
-      },
-      {
         "name": "IN | NADPRO",
         "avatar": "https://cdn.discordapp.com/avatars/1236305207990943905/5b623ca200a4c4bd704b8a9ca7785dee.png?size=128",
         "wins": 1,
         "played": 3,
         "rate": 0.3333333333333333,
         "fav": "עץ או פלי"
+      },
+      {
+        "name": "itskreMb0",
+        "avatar": "https://cdn.discordapp.com/avatars/1139175544353730660/6db1bcd5e9dda8d8b1f89fd32a320563.png?size=128",
+        "wins": 1,
+        "played": 3,
+        "rate": 0.3333333333333333,
+        "fav": "איקס עיגול"
       },
       {
         "name": "FR | ƳARIƝØS🔥",
@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798478151153,
+  "updatedAt": 1798478750984,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -606,7 +606,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-28",
-      "messages": 32,
+      "messages": 35,
       "voice": 0,
       "joins": 0,
       "members": 34
@@ -699,7 +699,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 35,
     "giveaways": 16,
-    "totalXp": 1000049603
+    "totalXp": 1000049612
   },
   "leaderboard": [
     {
@@ -736,7 +736,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 11,
-      "progress": 0.149,
+      "progress": 0.155,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
