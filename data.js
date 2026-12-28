@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798458351125,
+  "updatedAt": 1798458950972,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -606,7 +606,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-28",
-      "messages": 2,
+      "messages": 3,
       "voice": 0,
       "joins": 0,
       "members": 35
@@ -699,7 +699,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 34,
     "giveaways": 16,
-    "totalXp": 1000049525
+    "totalXp": 1000049528
   },
   "leaderboard": [
     {
