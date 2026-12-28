@@ -112,8 +112,8 @@ window.CAPY_DATA = {
         "name": "itskreMb0",
         "avatar": "https://cdn.discordapp.com/avatars/1139175544353730660/6db1bcd5e9dda8d8b1f89fd32a320563.png?size=128",
         "wins": 3,
-        "played": 19,
-        "rate": 0.15789473684210525,
+        "played": 20,
+        "rate": 0.15,
         "fav": "איקס עיגול"
       },
       {
@@ -305,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798484151027,
+  "updatedAt": 1798484751161,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
