@@ -62,7 +62,18 @@ window.CAPY_DATA = {
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "giveaway:1587160914963071100",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "title": "הגרלה: הגרלה חדשה על משתמשי פורטנייט בדוקים",
+      "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
+      "emoji": "🎉",
+      "visibility": "public",
+      "auto": true
+    }
+  ],
   "arcade": {
     "top": [
       {
@@ -122,20 +133,20 @@ window.CAPY_DATA = {
         "fav": "עץ או פלי"
       },
       {
-        "name": "itskreMb0",
-        "avatar": "https://cdn.discordapp.com/avatars/1139175544353730660/6db1bcd5e9dda8d8b1f89fd32a320563.png?size=128",
-        "wins": 1,
-        "played": 3,
-        "rate": 0.3333333333333333,
-        "fav": "איקס עיגול"
-      },
-      {
         "name": "FR | ƳARIƝØS🔥",
         "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
         "wins": 1,
         "played": 6,
         "rate": 0.16666666666666666,
         "fav": "עץ או פלי"
+      },
+      {
+        "name": "itskreMb0",
+        "avatar": "https://cdn.discordapp.com/avatars/1139175544353730660/6db1bcd5e9dda8d8b1f89fd32a320563.png?size=128",
+        "wins": 1,
+        "played": 12,
+        "rate": 0.08333333333333333,
+        "fav": "איקס עיגול"
       },
       {
         "name": "MR | Noam_E",
@@ -294,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798478750984,
+  "updatedAt": 1798479351238,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -606,7 +617,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-28",
-      "messages": 35,
+      "messages": 39,
       "voice": 0,
       "joins": 0,
       "members": 34
@@ -699,7 +710,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 35,
     "giveaways": 16,
-    "totalXp": 1000049612
+    "totalXp": 1000049874
   },
   "leaderboard": [
     {
@@ -736,7 +747,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 11,
-      "progress": 0.155,
+      "progress": 0.167,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -770,6 +781,13 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "itskreMb0",
+      "avatar": "https://cdn.discordapp.com/avatars/1139175544353730660/6db1bcd5e9dda8d8b1f89fd32a320563.png?size=128",
+      "level": 1,
+      "progress": 0,
+      "levelRole": null
+    },
+    {
       "name": "Mr. Bean",
       "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/29afc10e90c89b9c8efed89ceeebfbf1.png?size=128",
       "level": 0,
@@ -781,13 +799,6 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/6b2e1bf5142248a8f156e3950214c927.png?size=128",
       "level": 0,
       "progress": 0.818,
-      "levelRole": null
-    },
-    {
-      "name": "AR | Nil",
-      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/e2823082ce93a9a6eb53f981302645a2.png?size=128",
-      "level": 0,
-      "progress": 0.784,
       "levelRole": null
     }
   ],
