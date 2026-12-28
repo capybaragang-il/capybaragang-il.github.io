@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798455951618,
+  "updatedAt": 1798456551346,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -580,36 +580,36 @@ window.CAPY_DATA = {
       "date": "2026-12-24",
       "messages": 47,
       "voice": 11,
-      "joins": 4,
-      "members": 34
+      "joins": 3,
+      "members": 33
     },
     {
       "date": "2026-12-25",
       "messages": 1,
       "voice": 0,
       "joins": 0,
-      "members": 34
+      "members": 33
     },
     {
       "date": "2026-12-26",
       "messages": 66,
       "voice": 0,
       "joins": 1,
-      "members": 35
+      "members": 34
     },
     {
       "date": "2026-12-27",
       "messages": 14,
       "voice": 0,
       "joins": 1,
-      "members": 36
+      "members": 35
     },
     {
       "date": "2026-12-28",
       "messages": 1,
       "voice": 0,
       "joins": 0,
-      "members": 36
+      "members": 35
     }
   ],
   "application": {
@@ -689,8 +689,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 37,
-    "humans": 36,
+    "members": 36,
+    "humans": 35,
     "boosts": 0,
     "boostTier": 0,
     "createdAt": 1792932931413,
@@ -915,15 +915,6 @@ window.CAPY_DATA = {
     {
       "kind": "giveaway",
       "title": "הגרלה",
-      "prize": "הגרלה חדשה על מיליון משתמשי פורטנייט לא בדוקים",
-      "names": [
-        "ZENØX"
-      ],
-      "at": 1798403334630
-    },
-    {
-      "kind": "giveaway",
-      "title": "הגרלה",
       "prize": "10 אלף קודים לא בדוקים לנייטרו",
       "names": [
         "alinnn"
@@ -984,6 +975,15 @@ window.CAPY_DATA = {
         "YT | ELX_IL"
       ],
       "at": 1797339512546
+    },
+    {
+      "kind": "giveaway",
+      "title": "הגרלה",
+      "prize": "הגרלה חדשה על  10 אלף XP🎉",
+      "names": [
+        "VM | Dor The Boss"
+      ],
+      "at": 1796923338421
     }
   ]
 };
