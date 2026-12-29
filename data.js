@@ -305,7 +305,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798565151107,
+  "updatedAt": 1798565751049,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -617,7 +617,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-29",
-      "messages": 4,
+      "messages": 15,
       "voice": 0,
       "joins": 0,
       "members": 34
@@ -708,9 +708,9 @@ window.CAPY_DATA = {
     "staffCount": 11
   },
   "stats": {
-    "drops": 35,
+    "drops": 36,
     "giveaways": 16,
-    "totalXp": 1000050386
+    "totalXp": 1000050404
   },
   "leaderboard": [
     {
@@ -747,7 +747,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 11,
-      "progress": 0.417,
+      "progress": 0.432,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -925,6 +925,15 @@ window.CAPY_DATA = {
   "winners": [
     {
       "kind": "drop",
+      "title": "לחיצה ראשונה",
+      "prize": "5 אלף קודים לא בדוקים לנייטרו",
+      "names": [
+        "gavriel3"
+      ],
+      "at": 1798565491596
+    },
+    {
+      "kind": "drop",
       "title": "מילת זכייה",
       "prize": "מיליון משתשי פורטנייט לא בדוקים",
       "names": [
@@ -986,15 +995,6 @@ window.CAPY_DATA = {
         "OW | teom"
       ],
       "at": 1797590045328
-    },
-    {
-      "kind": "giveaway",
-      "title": "הגרלה",
-      "prize": "הגרלה חדשה על משתמש נטפליקס",
-      "names": [
-        "YT | ELX_IL"
-      ],
-      "at": 1797339512546
     }
   ]
 };
