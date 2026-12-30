@@ -62,18 +62,7 @@ window.CAPY_DATA = {
       "url": "https://discord.com/channels/1563898806955937922/1563920309525024878/1577309631779176599"
     }
   ],
-  "events": [
-    {
-      "id": "giveaway:1587160914963071100",
-      "date": "2026-12-30",
-      "time": "19:30",
-      "title": "הגרלה: הגרלה חדשה על משתמשי פורטנייט בדוקים",
-      "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
-      "emoji": "🎉",
-      "visibility": "public",
-      "auto": true
-    }
-  ],
+  "events": [],
   "arcade": {
     "top": [
       {
@@ -305,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798651551330,
+  "updatedAt": 1798652152032,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -617,7 +606,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-30",
-      "messages": 3,
+      "messages": 18,
       "voice": 0,
       "joins": 0,
       "members": 34
@@ -709,8 +698,8 @@ window.CAPY_DATA = {
   },
   "stats": {
     "drops": 36,
-    "giveaways": 16,
-    "totalXp": 1000050422
+    "giveaways": 17,
+    "totalXp": 1000050440
   },
   "leaderboard": [
     {
@@ -747,7 +736,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 11,
-      "progress": 0.438,
+      "progress": 0.456,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -924,6 +913,15 @@ window.CAPY_DATA = {
   ],
   "winners": [
     {
+      "kind": "giveaway",
+      "title": "הגרלה",
+      "prize": "הגרלה חדשה על משתמשי פורטנייט בדוקים",
+      "names": [
+        "VM | Dor The Boss"
+      ],
+      "at": 1798651850465
+    },
+    {
       "kind": "drop",
       "title": "לחיצה ראשונה",
       "prize": "5 אלף קודים לא בדוקים לנייטרו",
@@ -986,15 +984,6 @@ window.CAPY_DATA = {
         "alinnn"
       ],
       "at": 1797590264926
-    },
-    {
-      "kind": "drop",
-      "title": "הכפתור הנכון",
-      "prize": "10 אלף קודים לא בדוקים לנייטרו",
-      "names": [
-        "OW | teom"
-      ],
-      "at": 1797590045328
     }
   ]
 };
