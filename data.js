@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798658151290,
+  "updatedAt": 1798658751363,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -606,7 +606,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-30",
-      "messages": 20,
+      "messages": 22,
       "voice": 0,
       "joins": 0,
       "members": 34
@@ -691,7 +691,7 @@ window.CAPY_DATA = {
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
     "members": 35,
     "humans": 34,
-    "boosts": 0,
+    "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
     "staffCount": 11
@@ -699,7 +699,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 36,
     "giveaways": 17,
-    "totalXp": 1000050693
+    "totalXp": 1000060949
   },
   "leaderboard": [
     {
@@ -715,11 +715,11 @@ window.CAPY_DATA = {
     {
       "name": "VM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/eb8cc74ea85fbe09b5cc0946bc08dd53.png?size=128",
-      "level": 15,
-      "progress": 0.071,
+      "level": 24,
+      "progress": 0.2616,
       "levelRole": {
-        "name": "Lvl 10 | קפיברה אלפא",
-        "color": "#178eb0"
+        "name": "Lvl 20 | איש הקפיברות",
+        "color": "#fa070b"
       }
     },
     {
