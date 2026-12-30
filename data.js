@@ -294,26 +294,18 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798667751309,
+  "updatedAt": 1798668351252,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
   "birthdays": [
-    {
-      "name": "FR | ƳARIƝØS🔥",
-      "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
-      "text": "30 בדצמבר",
-      "day": 30,
-      "month": 12,
-      "daysLeft": 0
-    },
     {
       "name": "yanyan_2014",
       "avatar": "https://cdn.discordapp.com/avatars/1487480007843643565/db6b2dbac17bdbf295ebfa58f6041cf9.png?size=128",
       "text": "13 ביוני",
       "day": 13,
       "month": 6,
-      "daysLeft": 165
+      "daysLeft": 164
     },
     {
       "name": "VM | Dor The Boss",
@@ -321,7 +313,7 @@ window.CAPY_DATA = {
       "text": "23 ביוני",
       "day": 23,
       "month": 6,
-      "daysLeft": 175
+      "daysLeft": 174
     },
     {
       "name": "OW | teom",
@@ -329,7 +321,7 @@ window.CAPY_DATA = {
       "text": "17 בספטמבר",
       "day": 17,
       "month": 9,
-      "daysLeft": 261
+      "daysLeft": 260
     },
     {
       "name": "OW | Amitos836",
@@ -337,7 +329,7 @@ window.CAPY_DATA = {
       "text": "29 באוקטובר",
       "day": 29,
       "month": 10,
-      "daysLeft": 303
+      "daysLeft": 302
     },
     {
       "name": "Mr. Bean",
@@ -345,16 +337,18 @@ window.CAPY_DATA = {
       "text": "10 בדצמבר",
       "day": 10,
       "month": 12,
-      "daysLeft": 345
+      "daysLeft": 344
+    },
+    {
+      "name": "FR | ƳARIƝØS🔥",
+      "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=128",
+      "text": "30 בדצמבר",
+      "day": 30,
+      "month": 12,
+      "daysLeft": 364
     }
   ],
   "calendarBirthdays": [
-    {
-      "name": "FR | ƳARIƝØS🔥",
-      "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=64",
-      "day": 30,
-      "month": 12
-    },
     {
       "name": "yanyan_2014",
       "avatar": "https://cdn.discordapp.com/avatars/1487480007843643565/db6b2dbac17bdbf295ebfa58f6041cf9.png?size=64",
@@ -384,16 +378,15 @@ window.CAPY_DATA = {
       "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/29afc10e90c89b9c8efed89ceeebfbf1.png?size=64",
       "day": 10,
       "month": 12
+    },
+    {
+      "name": "FR | ƳARIƝØS🔥",
+      "avatar": "https://cdn.discordapp.com/avatars/1513899371962302465/7944c7a6e7e963b37b41edb6c132e9fd.png?size=64",
+      "day": 30,
+      "month": 12
     }
   ],
   "charts": [
-    {
-      "date": "2026-12-01",
-      "messages": 16,
-      "voice": 1215,
-      "joins": 0,
-      "members": 13
-    },
     {
       "date": "2026-12-02",
       "messages": 44,
@@ -593,6 +586,13 @@ window.CAPY_DATA = {
     {
       "date": "2026-12-30",
       "messages": 25,
+      "voice": 0,
+      "joins": 0,
+      "members": 33
+    },
+    {
+      "date": "2026-12-31",
+      "messages": 0,
       "voice": 0,
       "joins": 0,
       "members": 33
