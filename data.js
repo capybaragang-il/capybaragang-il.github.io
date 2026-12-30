@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798665351254,
+  "updatedAt": 1798665951269,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -346,14 +346,6 @@ window.CAPY_DATA = {
       "day": 10,
       "month": 12,
       "daysLeft": 345
-    },
-    {
-      "name": "alinnn",
-      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/c225a853c438a5aeaddbcdb0ba2695e5.png?size=128",
-      "text": "14 בדצמבר",
-      "day": 14,
-      "month": 12,
-      "daysLeft": 349
     }
   ],
   "calendarBirthdays": [
@@ -391,12 +383,6 @@ window.CAPY_DATA = {
       "name": "Mr. Bean",
       "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/29afc10e90c89b9c8efed89ceeebfbf1.png?size=64",
       "day": 10,
-      "month": 12
-    },
-    {
-      "name": "alinnn",
-      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/c225a853c438a5aeaddbcdb0ba2695e5.png?size=64",
-      "day": 14,
       "month": 12
     }
   ],
@@ -566,50 +552,50 @@ window.CAPY_DATA = {
       "date": "2026-12-24",
       "messages": 47,
       "voice": 11,
-      "joins": 3,
-      "members": 33
+      "joins": 2,
+      "members": 32
     },
     {
       "date": "2026-12-25",
       "messages": 1,
       "voice": 0,
       "joins": 0,
-      "members": 33
+      "members": 32
     },
     {
       "date": "2026-12-26",
       "messages": 66,
       "voice": 0,
       "joins": 1,
-      "members": 34
+      "members": 33
     },
     {
       "date": "2026-12-27",
       "messages": 14,
       "voice": 0,
       "joins": 0,
-      "members": 34
+      "members": 33
     },
     {
       "date": "2026-12-28",
       "messages": 39,
       "voice": 0,
       "joins": 0,
-      "members": 34
+      "members": 33
     },
     {
       "date": "2026-12-29",
       "messages": 19,
       "voice": 0,
       "joins": 0,
-      "members": 34
+      "members": 33
     },
     {
       "date": "2026-12-30",
       "messages": 25,
       "voice": 0,
       "joins": 0,
-      "members": 34
+      "members": 33
     }
   ],
   "application": {
@@ -689,8 +675,8 @@ window.CAPY_DATA = {
   "guild": {
     "name": "Capybara Gang",
     "icon": "https://cdn.discordapp.com/icons/1563898806955937922/b33c321c35663961a750e305f569efef.png?size=256",
-    "members": 35,
-    "humans": 34,
+    "members": 34,
+    "humans": 33,
     "boosts": 1,
     "boostTier": 0,
     "createdAt": 1792932931413,
@@ -784,10 +770,10 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
-      "name": "alinnn",
-      "avatar": "https://cdn.discordapp.com/avatars/1410623296789282919/c225a853c438a5aeaddbcdb0ba2695e5.png?size=128",
+      "name": "AR | Nil",
+      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/e2823082ce93a9a6eb53f981302645a2.png?size=128",
       "level": 0,
-      "progress": 0.818,
+      "progress": 0.784,
       "levelRole": null
     }
   ],
@@ -942,15 +928,6 @@ window.CAPY_DATA = {
     {
       "kind": "giveaway",
       "title": "הגרלה",
-      "prize": "10 אלף קודים לא בדוקים לנייטרו",
-      "names": [
-        "alinnn"
-      ],
-      "at": 1798136485611
-    },
-    {
-      "kind": "giveaway",
-      "title": "הגרלה",
       "prize": "משתמש פורטנייט עובד",
       "names": [
         "IN | NADPRO"
@@ -978,12 +955,21 @@ window.CAPY_DATA = {
     },
     {
       "kind": "drop",
-      "title": "שאלה ותשובות",
+      "title": "הכפתור הנכון",
       "prize": "10 אלף קודים לא בדוקים לנייטרו",
       "names": [
-        "alinnn"
+        "OW | teom"
       ],
-      "at": 1797590264926
+      "at": 1797590045328
+    },
+    {
+      "kind": "giveaway",
+      "title": "הגרלה",
+      "prize": "הגרלה חדשה על משתמש נטפליקס",
+      "names": [
+        "YT | ELX_IL"
+      ],
+      "at": 1797339512546
     }
   ]
 };
