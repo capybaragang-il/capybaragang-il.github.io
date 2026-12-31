@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798712751296,
+  "updatedAt": 1798713352031,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -685,7 +685,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 36,
     "giveaways": 17,
-    "totalXp": 1000060964
+    "totalXp": 1000062239
   },
   "leaderboard": [
     {
@@ -702,7 +702,7 @@ window.CAPY_DATA = {
       "name": "VM | Dor The Boss",
       "avatar": "https://cdn.discordapp.com/avatars/1450195079875530804/eb8cc74ea85fbe09b5cc0946bc08dd53.png?size=128",
       "level": 24,
-      "progress": 0.2616,
+      "progress": 0.5816,
       "levelRole": {
         "name": "Lvl 20 | איש הקפיברות",
         "color": "#fa070b"
@@ -721,8 +721,8 @@ window.CAPY_DATA = {
     {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
-      "level": 11,
-      "progress": 0.715,
+      "level": 12,
+      "progress": 0.265,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
@@ -763,17 +763,17 @@ window.CAPY_DATA = {
       "levelRole": null
     },
     {
+      "name": "HR | Yam",
+      "avatar": "https://cdn.discordapp.com/avatars/1314213645672251454/03772efc80644df8bfb2d941ee47f687.png?size=128",
+      "level": 1,
+      "progress": 0.07,
+      "levelRole": null
+    },
+    {
       "name": "Mr. Bean",
       "avatar": "https://cdn.discordapp.com/avatars/1468618085056516194/29afc10e90c89b9c8efed89ceeebfbf1.png?size=128",
       "level": 0,
       "progress": 0.818,
-      "levelRole": null
-    },
-    {
-      "name": "AR | Nil",
-      "avatar": "https://cdn.discordapp.com/avatars/1464975246778961995/e2823082ce93a9a6eb53f981302645a2.png?size=128",
-      "level": 0,
-      "progress": 0.784,
       "levelRole": null
     }
   ],
