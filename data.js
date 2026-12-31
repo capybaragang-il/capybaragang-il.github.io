@@ -294,7 +294,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798742751231,
+  "updatedAt": 1798743351316,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -592,7 +592,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2026-12-31",
-      "messages": 4,
+      "messages": 5,
       "voice": 12,
       "joins": 0,
       "members": 33
@@ -685,7 +685,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 36,
     "giveaways": 17,
-    "totalXp": 1000062245
+    "totalXp": 1000062248
   },
   "leaderboard": [
     {
@@ -722,7 +722,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 12,
-      "progress": 0.265,
+      "progress": 0.268,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
