@@ -66,7 +66,7 @@ window.CAPY_DATA = {
     {
       "id": "giveaway:1588271633217359903",
       "date": "2027-01-01",
-      "time": "21:04",
+      "time": "14:03",
       "title": "הגרלה: 5 אלף קודים לא בדוקים לנייטרו",
       "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
       "emoji": "🎉",
@@ -105,8 +105,8 @@ window.CAPY_DATA = {
     },
     {
       "id": "giveaway:1588272764178014349",
-      "date": "2027-01-01",
-      "time": "21:08",
+      "date": "2027-01-02",
+      "time": "18:33",
       "title": "הגרלה: 100 אלף משתמשי פורטנייט לא בדוקים",
       "description": "ההגרלה מסתיימת. נרשמים בחדר ההגרלות!",
       "emoji": "🎉",
@@ -345,7 +345,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798802751413,
+  "updatedAt": 1798803351308,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -643,8 +643,8 @@ window.CAPY_DATA = {
     },
     {
       "date": "2027-01-01",
-      "messages": 1,
-      "voice": 0,
+      "messages": 5,
+      "voice": 1,
       "joins": 0,
       "members": 33
     }
@@ -736,7 +736,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 36,
     "giveaways": 17,
-    "totalXp": 1000062299
+    "totalXp": 1000062311
   },
   "leaderboard": [
     {
@@ -773,7 +773,7 @@ window.CAPY_DATA = {
       "name": "OW | teom",
       "avatar": "https://cdn.discordapp.com/avatars/1492448814852997312/f48a3027b64ffc64f772aab1ddb7570d.png?size=128",
       "level": 12,
-      "progress": 0.292,
+      "progress": 0.301,
       "levelRole": {
         "name": "Lvl 10 | קפיברה אלפא",
         "color": "#178eb0"
