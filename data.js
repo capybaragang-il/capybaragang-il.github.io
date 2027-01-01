@@ -345,7 +345,7 @@ window.CAPY_DATA = {
       "a": "💡 **יש לכם רעיון לשרת?** שולחים אותו בטופס \"הצעה לשרת\" באזור האישי באתר (עד 3 ביום), או בכפתור בחדר ההצעות בשרת."
     }
   ],
-  "updatedAt": 1798761351496,
+  "updatedAt": 1798761951633,
   "invite": "https://discord.gg/w8H8GUQJgv",
   "apiUrl": null,
   "clientId": "1563896983662366722",
@@ -643,7 +643,7 @@ window.CAPY_DATA = {
     },
     {
       "date": "2027-01-01",
-      "messages": 0,
+      "messages": 1,
       "voice": 0,
       "joins": 0,
       "members": 33
@@ -736,7 +736,7 @@ window.CAPY_DATA = {
   "stats": {
     "drops": 36,
     "giveaways": 17,
-    "totalXp": 1000062296
+    "totalXp": 1000062299
   },
   "leaderboard": [
     {
@@ -817,7 +817,7 @@ window.CAPY_DATA = {
       "name": "HR | Yam",
       "avatar": "https://cdn.discordapp.com/avatars/1314213645672251454/03772efc80644df8bfb2d941ee47f687.png?size=128",
       "level": 1,
-      "progress": 0.082,
+      "progress": 0.088,
       "levelRole": null
     },
     {
